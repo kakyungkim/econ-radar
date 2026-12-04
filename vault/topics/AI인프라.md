@@ -2,7 +2,7 @@
 type: moc
 tags: [AI, AI인프라, 반도체, 투자테마]
 timestamp: 2026-06-21T10:20:47+00:00
-updated: 2026-11-29
+updated: 2026-11-30
 publish: true
 ---
 # 🗂 AI 인프라 — 주제 지도(MOC)
@@ -23,6 +23,9 @@ publish: true
 - **Q4 AWS 성장률 40% 돌파 여부가 다음 데이터포인트**: Azure 대비 수익화 시계 차이가 언제 좁혀지느냐가 밸류에이션 재평가 타이밍.
 
 ## 타임라인
+### 2026-11-30 [[daily/2026-11-30]]
+- 현대차·기아가 30일 한국원자력환경공단에 이동 로봇 플랫폼 모베드의 양산 1호 제품을 인도했다. 공단의 지상지원시설에서 안전관리 실증에 쓴다. [현대자동차그룹 인도 발표](https://www.hyundaimotorgroup.com/ko/news/hyundai-motor-company-kia-mobed-mobile-robot-platform-first-delivery)
+
 ### 2026-11-29 [[daily/2026-11-29]]
 - 한국경제는 네이버가 LG유플러스의 파주 데이터센터 한 동을 빌리는 계약을 마쳤다고 29일 보도했다. 보도에 나온 임차 용량은 약 50MW다. [한국경제 취재](https://www.hankyung.com/article/2026112972031) | [LG유플러스 시설투자 공시](https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119800399)
 

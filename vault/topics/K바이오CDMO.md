@@ -2,7 +2,7 @@
 type: moc
 tags: [바이오제약, K바이오CDMO, 투자테마, 글로벌]
 timestamp: 2026-06-21T10:20:47+00:00
-updated: 2026-10-17
+updated: 2026-11-30
 publish: true
 ---
 # 🗂 K바이오 CDMO — 주제 지도(MOC)
@@ -16,6 +16,9 @@ publish: true
 - **다음 관전 포인트**: 삼성바이오-PolyPeptide 주주총회·경쟁당국 승인 완료, PolyPeptide 펩타이드 생산 역량 삼성 CDMO 포트폴리오 통합 시점.
 
 ## 타임라인
+### 2026-11-30 [[daily/2026-11-30]]
+- 삼일제약은 베트남 호찌민 공장에서 생산하는 일회용 레바케이뉴점안액이 국내 품목허가를 받았다고 30일 밝혔다. 성분은 레바미피드다. [삼일제약 보도자료 153번](https://www.samil-pharm.com/front/story/pressRelease/KR) | [히트뉴스](https://www.hitnews.co.kr/news/articleView.html?idxno=81206)
+
 ### 2026-10-18 [[daily/2026-10-18]]
 - [[daily/2026-10-18]] — 삼성바이오로직스 PolyPeptide 인수 연말 종결 향해 진행 중. 후속 딜 공시 없음. 주주총회·경쟁당국 승인이 남은 절차. ESMO ADC 데이터(Takeda TAK-921) 긍정 결과 시 ADC CDMO 수주 기대 간접 영향 가능 → [[topics/바이오제약]] [[topics/투자테마]]
 
