@@ -2,7 +2,7 @@
 type: moc
 tags: [AI, AI인프라, 반도체, 투자테마]
 timestamp: 2026-06-21T10:20:47+00:00
-updated: 2026-11-25
+updated: 2026-11-28
 publish: true
 ---
 # 🗂 AI 인프라 — 주제 지도(MOC)
@@ -23,6 +23,9 @@ publish: true
 - **Q4 AWS 성장률 40% 돌파 여부가 다음 데이터포인트**: Azure 대비 수익화 시계 차이가 언제 좁혀지느냐가 밸류에이션 재평가 타이밍.
 
 ## 타임라인
+### 2026-11-28 [[daily/2026-11-28]]
+- GS그룹이 28일 동해 북평제2일반산업단지에서 AI 데이터센터 착공식을 열었다. 그룹이 구상하는 총 2.4기가와트(GW) 중 동해에서 짓는 1단계 규모는 1.2GW다. [GS 착공 발표](https://www.gs.co.kr/ko/news/view?bbsSq=931)
+
 ### 2026-11-25 [[daily/2026-11-25]]
 - 델테크놀로지스가 미국 현지 24일 발표한 2027회계연도 3분기 매출은 549억 달러로 전년 동기보다 103% 늘었다. AI 최적화 서버 매출은 220억 달러였다. 분기 말 AI 수주잔고는 1,323억 달러다. 델은 주문을 받을 때 고객의 자금과 부지, 전력 확보 여부를 점검한다고 밝혔다. [원문](https://www.dell.com/en-us/newsroom/announcements/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results/)
 
