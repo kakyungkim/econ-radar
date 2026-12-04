@@ -2,7 +2,7 @@
 type: moc
 tags: [AI, AI인프라, 반도체, 투자테마]
 timestamp: 2026-06-21T10:20:47+00:00
-updated: 2026-12-01
+updated: 2026-12-02
 publish: true
 ---
 # 🗂 AI 인프라 — 주제 지도(MOC)
@@ -23,6 +23,9 @@ publish: true
 - **Q4 AWS 성장률 40% 돌파 여부가 다음 데이터포인트**: Azure 대비 수익화 시계 차이가 언제 좁혀지느냐가 밸류에이션 재평가 타이밍.
 
 ## 타임라인
+### 2026-12-02 [[daily/2026-12-02]]
+- 호주 통계청이 2일 발표한 3분기 실질 국내총생산은 전분기보다 0.3%, 전년 동기보다 1.9% 늘었다. 두 수치는 모두 계절조정 기준이다. 다음 분기 국민계정에서 설비투자와 수입 증가를 함께 살핀다. [원문](https://www.abs.gov.au/media-centre/media-releases/australian-economy-grew-03-september-quarter) [[topics/거시정책]]
+
 ### 2026-12-01 [[daily/2026-12-01]]
 - 포항시는 1일 네오AI클라우드와 우리은행 등 8개사와 투자협약을 맺었다. 광명일반산업단지에서 공사 중인 40MW 시설에 260MW를 추가하는 2단계 사업이다. 2단계의 착공과 전력 연결 일정을 확인한다. [원문](https://www1.pohang.go.kr/mayor/board/post/view.do?bcIdx=644&idx=1022487&mid=0301050000) [[topics/에너지]]
 
