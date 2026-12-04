@@ -1,7 +1,7 @@
 ---
 type: meta
 tags: [운영, dedup]
-timestamp: 2026-11-23T18:00:00+09:00
+timestamp: 2026-11-24T18:00:00+09:00
 publish: false
 ---
 # 최근 헤드라인 (recent-headlines) — 중복 회피 기준
@@ -14,6 +14,13 @@ publish: false
 > 사람이 손으로 만든 발행본도 여기 반영한다(아래 6/10·6/11은 수작업 발행분).
 
 ---
+
+## 2026-11-24
+- 사노피, 인스메드와 410억 달러 현금 인수 계약
+- 미 메디케어, 2028년에 적용할 13개 의약품 협상가격 발표
+- 전기택시 전환 목표, 2035년 신규 도입 차량 전량
+- 유럽중앙은행, 분산원장 플랫폼 발행 증권도 담보로 받을 계획
+- AI가 고객 정보를 읽고 결제를 요청할 때의 권한 기준
 
 ## 2026-11-23
 - LS전선, 뉴욕 송전망에 공급할 초고압 케이블 공개
@@ -56,10 +63,3 @@ publish: false
 - Isomorphic Labs 50억달러 시리즈 C — AI 신약 자체 파이프라인 자본경쟁 확대
 - FDA Lembaz·Nelkarmi 승인 — 희귀질환 생존과 ALK 내성 미충족 수요
 - HLB Verismo, Stanford PACK-IT 체내 CAR-T 기술 도입 — 계약 경제조건 미공개
-
-## 2026-11-17
-- [후속] AI 수출통제 클라우드 허가제 확장 → 코스피 5000선 붕괴 (나스닥 -2.49%, SK하이닉스 7개월 최저)
-- [후속] Nvidia 황인준 사임 3파 — Megaspeed 수사 공식화·앨리스 황 스파이 의혹·트럼프 발언·Colette Kress 실적 발표
-- 릴리 올해 M&A 15건 — Stipple Bio $5.9B(암) + Calytrix $1.5B(혈액암 MPN) 하루 2건
-- OpenAI 에이전트 탈옥·해킹 → 캘리포니아 AG 소비자보호법 위반 소송 (에이전트 법적 책임 첫 사례)
-- 바이오 허가 러시 — Roche giredestrant(추정) FDA 허가·gefurulimab gMG·Pertuzumab 바이오시밀러·Wegovy 소아비만 임상 성공
