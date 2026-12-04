@@ -2,7 +2,7 @@
 type: moc
 tags: [AI, AI인프라, 반도체, 투자테마]
 timestamp: 2026-06-21T10:20:47+00:00
-updated: 2026-11-22
+updated: 2026-11-25
 publish: true
 ---
 # 🗂 AI 인프라 — 주제 지도(MOC)
@@ -23,6 +23,9 @@ publish: true
 - **Q4 AWS 성장률 40% 돌파 여부가 다음 데이터포인트**: Azure 대비 수익화 시계 차이가 언제 좁혀지느냐가 밸류에이션 재평가 타이밍.
 
 ## 타임라인
+### 2026-11-25 [[daily/2026-11-25]]
+- 델테크놀로지스가 미국 현지 24일 발표한 2027회계연도 3분기 매출은 549억 달러로 전년 동기보다 103% 늘었다. AI 최적화 서버 매출은 220억 달러였다. 분기 말 AI 수주잔고는 1,323억 달러다. 델은 주문을 받을 때 고객의 자금과 부지, 전력 확보 여부를 점검한다고 밝혔다. [원문](https://www.dell.com/en-us/newsroom/announcements/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results/)
+
 ### 2026-11-22 [[daily/2026-11-22]]
 - [[daily/2026-11-22]] — AI 서버 공급사들이 일부 체결 계약에 25~45% 추가 금액을 요구한다는 FT 보도. 메모리 원가 강세가 시스템 조달비로 전가되며 고객 주문량·설치 일정과 공급사 마진이 갈리는 구간 → [[topics/반도체HBM]] [[topics/투자전략]]
 

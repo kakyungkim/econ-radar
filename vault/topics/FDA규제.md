@@ -1,7 +1,7 @@
 ---
 type: moc
 tags: [FDA규제, 바이오제약, 신약개발전략]
-updated: 2026-08-21
+updated: 2026-11-25
 ---
 # 🗂 FDA 규제 — 주제 지도(MOC)
 
@@ -14,6 +14,9 @@ updated: 2026-08-21
 - **가속 승인 제도 구조(Today's Topic 정리)**: surrogate endpoint 기반 조건부 허가 → 확증 임상 의무 → 미달 시 철회 가능. 지불자는 완전 승인 전까지 급여 설정을 보류하는 경우 많다. 희귀질환에서 사실상 기본값이 됐다.
 
 ## 타임라인
+### 2026-11-25 [[daily/2026-11-25]]
+- 미국 식품의약국(FDA)이 현지 23일 가속승인 의약품의 환자용 설명서에 승인 경로를 명시한다고 밝혔다. 이전까지 이 정보는 주로 의료진이 보는 전문 처방정보에 실렸다. 가속승인은 중대한 질환에서 치료 이익을 예측할 수 있는 대리 지표 등을 근거로 먼저 판매를 허용하는 절차다. 제조사는 후속 연구로 임상적 이익을 확인해야 한다. [원문](https://www.fda.gov/drugs/drug-alerts-and-statements/fda-start-including-accelerated-approval-program-information-patient-labeling)
+
 ### 2026-08-21 [[daily/2026-08-21]]
 - [[daily/2026-08-21]] GENGLYCOS FDA 가속 승인(8/19 확정) — G6Pase 활성도 surrogate endpoint 인정·PRV 획득. 가속 승인→확증 임상→완전 승인 전환 경로의 최신 사례. 2022~23년 철회 선례와 함께 필독 → [[topics/바이오제약]] [[topics/신약개발전략]]
 - [[daily/2026-08-21]] deramiocel PDUFA D-1(8/22) — AdCom 3-9 부결 후 FDA 24시간 독자 결정. "미충족 수요 우선" vs "데이터 신뢰성 우선" 기준이 알로제닉 세포치료 규제 선례 결정 → [[topics/바이오제약]] [[topics/신약개발전략]]

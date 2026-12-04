@@ -2,7 +2,7 @@
 type: moc
 tags: [AI, AI에이전트]
 aliases: [AI-agent-platform]
-updated: 2026-11-24
+updated: 2026-11-25
 ---
 # 🗂 AI 에이전트 — 주제 지도(MOC)
 
@@ -16,6 +16,9 @@ updated: 2026-11-24
 - **기존 흐름(유지)**: Anthropic Inference Hooks 베타, 엔터프라이즈 거버넌스 vs 비용 효율 분화, Meta Hatch 소비자 구독 실험은 후속 관찰 대상으로 남긴다.
 
 ## 타임라인
+### 2026-11-25 [[daily/2026-11-25]]
+- 월마트는 미국 현지 24일부터 메타의 AI 비서 뮤즈로 자사 블랙프라이데이 상품을 찾고 장바구니를 구성해 구매할 수 있다고 밝혔다. 뮤즈가 쇼핑 목록을 월마트의 주문 연동 시스템으로 넘기면 이용자가 월마트 상품을 고를 수 있다. [원문](https://corporate.walmart.com/news/2026/11/black-friday-deals-with-meta-muse)
+
 ### 2026-11-24 [[daily/2026-11-24]]
 - 한국인터넷진흥원이 23일 공개하고 24일 보도된 보안수칙은 업무용 AI 에이전트가 할 수 있는 일을 사전에 좁혀 두라고 권고한다. 업무에 필요한 만큼만 권한을 부여하고 허용 범위를 넓힐 때는 사람이 승인한다. 수행 기록을 남기고 이상 동작을 중지할 수 있게 하는 원칙도 담겼다. [원문](https://www.krcert.or.kr/kr/bbs/view.do?bbsId=B0000127&menuNo=205021&nttId=72323)
 
