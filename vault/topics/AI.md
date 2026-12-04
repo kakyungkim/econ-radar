@@ -2,7 +2,7 @@
 type: moc
 tags: [AI]
 timestamp: 2026-06-13T01:38:06+09:00
-updated: 2026-12-02
+updated: 2026-12-03
 publish: true
 ---
 # 🗂 AI — 주제 지도(MOC)
@@ -13,6 +13,10 @@ publish: true
 - **한국 AI 거버넌스 위기 — 세무사 수석 AI 부정행위**: 국가자격시험 감독 프로토콜 재설계 불가피. AI 탐지 솔루션 수요 급등 예상.
 
 ## 타임라인
+### 2026-12-03 [[daily/2026-12-03]]
+- 세일즈포스가 미국 현지 2일 10월 말에 끝난 2027회계연도 3분기 실적을 발표했다. 매출은 116억 달러로 전년 동기보다 13% 늘었다. 구독 갱신과 인수 효과를 분리해 다음 분기 매출을 읽는다. [원문](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx) [[topics/유망기업]]
+- 메타가 미국 태평양시 2일 오전, 한국시간 3일 새벽에 인스타그램과 페이스북의 AI 콘텐츠 표시 정책을 갱신했다. 실제처럼 보이는 AI 콘텐츠에 표시가 없으면 추천 대상에서 제외하기 시작한다. 표시를 보완한 게시물의 추천 자격 회복과 도달 변화를 지켜본다. [원문](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/) [[topics/AI규제]]
+
 ### 2026-12-02 [[daily/2026-12-02]]
 - 식품의약품안전처가 2일 심사 보조시스템 ‘심비’를 가동했다. 의약품 허가를 신청할 때 내는 서류를 검색·요약하고 기존 자료와 비교해 심사자가 검토서 초안을 작성하도록 돕는다. 검토서 수정률, 신청자료 보완 요청과 실제 심사 기간을 살핀다. [원문](https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791852) [[topics/바이오제약]]
 
