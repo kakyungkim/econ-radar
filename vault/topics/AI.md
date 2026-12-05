@@ -2,17 +2,21 @@
 type: moc
 tags: [AI]
 timestamp: 2026-06-13T01:38:06+09:00
-updated: 2026-12-03
+updated: 2026-12-04
 publish: true
 ---
 # 🗂 AI — 주제 지도(MOC)
 
 ## 핵심 흐름
-- **Anthropic IPO 로드쇼 진행 중 — 사상 최대 IPO 가능성**: 월스트리트 투자은행들이 투자자 로드쇼 진행 중. 창업자 7인 각 $2.5억 현금화 확정.
+- **앤트로픽 상장 이후**: 나스닥은 앤트로픽을 12월 정기 변경 때 나스닥100에 편입한다고 발표했다. [나스닥 지수 편입 공지](https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december)
 - **Nvidia 복귀 압력 — 머스크·115,000명 황인준 복귀 청원**: 이사회 의도적 리더십 탐색 촉구. AI 인프라 관련주 $4.2조 증발.
 - **한국 AI 거버넌스 위기 — 세무사 수석 AI 부정행위**: 국가자격시험 감독 프로토콜 재설계 불가피. AI 탐지 솔루션 수요 급등 예상.
 
 ## 타임라인
+
+### 2026-12-04 [[daily/2026-12-04]]
+- KT가 2027년 조직개편에서 기업용 AI 플랫폼과 솔루션에 각각 전담 사업본부를 두고 기업 고객을 위한 AX컨설팅본부를 신설했다. [한국경제 KT 조직개편 보도](https://www.hankyung.com/article/202612040061g) → [[topics/유망기업]]
+
 ### 2026-12-03 [[daily/2026-12-03]]
 - 세일즈포스가 미국 현지 2일 10월 말에 끝난 2027회계연도 3분기 실적을 발표했다. 매출은 116억 달러로 전년 동기보다 13% 늘었다. 구독 갱신과 인수 효과를 분리해 다음 분기 매출을 읽는다. [원문](https://investor.salesforce.com/news/news-details/2026/Salesforce-Delivers-Record-Third-Quarter-Fiscal-2027-Results/default.aspx) [[topics/유망기업]]
 - 메타가 미국 태평양시 2일 오전, 한국시간 3일 새벽에 인스타그램과 페이스북의 AI 콘텐츠 표시 정책을 갱신했다. 실제처럼 보이는 AI 콘텐츠에 표시가 없으면 추천 대상에서 제외하기 시작한다. 표시를 보완한 게시물의 추천 자격 회복과 도달 변화를 지켜본다. [원문](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/) [[topics/AI규제]]
