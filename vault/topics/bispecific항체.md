@@ -1,7 +1,7 @@
 ---
 type: moc
 tags: [바이오제약, 신약개발전략]
-updated: 2026-12-08
+updated: 2026-12-09
 ---
 # 🗂 bispecific 항체 — 주제 지도(MOC)
 
@@ -13,6 +13,9 @@ updated: 2026-12-08
 - **amivantamab(EGFR×MET) 두경부암 가속승인 — 같은 플랫폼의 종양학 적응증 범용성 확인(11/7)**: NSCLC에 이어 화학요법·면역항암제 치료 후 재발한 두경부암까지 적응증이 넓어졌다. 가속승인이라 확증 임상(보통 OS 데이터) 완료가 다음 과제다.
 
 ## 타임라인
+### 2026-12-09 [[daily/2026-12-09]]
+- 에나라바이오가 ENA101의 임상 개발과 후속 후보 연구에 쓸 시리즈 C 자금 1억 1,700만 달러를 조달했다. 회사는 첫 환자 투여를 2027년 초로 예상했다. [에나라바이오 발표](https://rss.globenewswire.com/news-release/2026/12/09/3417986/0/en/enara-bio-announces-117-million-series-c-financing-to-advance-first-in-class-darkfox-targeting-bispecific-t-cell-engager-into-clinical-development.html) → [[topics/면역항암제]]
+
 ### 2026-12-08 [[daily/2026-12-08]]
 - 에이비엘바이오가 7일 게재된 ABL103 비임상 논문을 8일 소개했다. 영장류 독성시험에서 100 mg/kg까지 간 효소 수치의 유의한 상승은 관찰되지 않았다. [연구 논문](https://doi.org/10.3389/fimmu.2026.2027818) → [[topics/면역항암제]]
 
