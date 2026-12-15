@@ -1,5 +1,6 @@
 ---
 type: moc
+updated: 2026-12-11
 tags: [바이오제약, RNA치료제, 신약개발전략]
 timestamp: 2026-06-24T00:00:00+00:00
 publish: true
@@ -9,12 +10,16 @@ publish: true
 > 범위: ASO·siRNA·mRNA·RNA 편집(trans-splicing 리보자임)·AOC 등 RNA를 표적하거나 RNA로 작용하는 모달리티. 전달체(LNP·GalNAc·항체) 경쟁, 적응증 확장(희귀질환→대형 만성질환), 승인·파트너링 이정표를 추적한다.
 
 ## 핵심 흐름
+- 알지노믹스가 AI로 RNA 구조를 예측하고 실험으로 검증하는 연구를 아론티어와 추진한다.
 - **Merck KGaA, Silence Therapeutics EV $1.1B(ADS $20·130% 프리미엄) 인수 합의(10/19)** — GalNAc-siRNA 플랫폼 M&A, 핵심 자산 divesiran(진성다혈증 PV) Phase 2 완료·Phase 3 2027H1 개시 예정. 플랫폼 미보유 중대형 파마 M&A 압력 패턴 재확인(Alnylam→AZ-Dicerna→Merck KGaA-Silence 순).
 - **GalNAc-siRNA 간 표적 전달**: 간세포 ASGR 수용체를 통해 siRNA를 간에 정밀 배달, 6~12주 피하주사 한 번으로 수개월간 효과. 간 기반 질환(혈전·지질·혈액 대사) 적응증 확장 지속. 간 외 조직은 별도 기술(LNP·AOC) 필요.
 - **ZANVASTRO(zilganersen, Ionis) 9/3 FDA 승인 — ASO 희귀 CNS 두 번째 상업 허가**: Alexander disease(AxD) 첫 질환 수정 치료제. nusinersen(SMA)에 이어 Ionis ASO 플랫폼 CNS 희귀질환 확장 경로 재확인.
 - **전달체 경쟁**: GalNAc(간)·LNP(백신·간)·AOC(근육) 3트랙. 노바티스 AOC 플랫폼 FSHD 임상 검증으로 근육 특이 전달 첫 돌파.
 
 ## 타임라인
+### 2026-12-11 [[daily/2026-12-11]]
+- 알지노믹스와 아론티어가 RNA 치환효소와 원형 RNA에 AI 설계 기술을 적용하는 업무협약을 발표했다. → [[topics/AI신약]]
+
 ### 2026-10-20 [[daily/2026-10-20]]
 - [[daily/2026-10-20]] — Merck KGaA, Silence Therapeutics EV $1.1B(130% 프리미엄) 인수 합의: GalNAc-siRNA 플랫폼 내재화, 핵심 자산 divesiran(PV, Phase 2 완료·88% vs 19% 사혈 응답률) Phase 3 2027H1 개시 예정. 플랫폼 미보유 빅파마 M&A 압력 패턴 반복 확인 → [[topics/신약개발전략]] [[topics/바이오제약]]
 
