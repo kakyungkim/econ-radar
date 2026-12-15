@@ -1,0 +1,30 @@
+**2026-12-10 데일리 작성 완료** — Codex 공통 계약 검증 통과.
+
+### 생성 파일
+- [조사 노트](vault/raw/news-2026-12-10.md)
+- [시장 분석](vault/analysis/market-2026-12-10.md)
+- [기업 분석](vault/analysis/company-2026-12-10.md)
+- [데일리 원고](vault/daily/2026-12-10.md)
+
+기존 주제 문서 5개, 최근 7일 헤드라인, 데일리 색인도 갱신했습니다.
+
+### 확인한 핵심 수치
+
+| 항목 | 확인 결과 |
+|---|---|
+| [미 연준](https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm) | 0.25%p 인상, 연 4.00~4.25% |
+| [브로드컴](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm) | AI 반도체 매출 223억 달러, 245% 증가 |
+| [TSMC](https://pr.tsmc.com/english/news/3361) | 11월 매출 전년 대비 63.5% 증가 |
+| [네이버](https://www.navercorp.com/media/pressReleasesDetail?seq=10034989) | 2027년 말 서울 전역 배송 확대 목표 |
+| [익수다](https://www.iksuda.com/news-views/iksuda-presents-positive-clinical-data-at-sabcs-for-iks014-in-patients-with-her2plus-breast-cancer-who-have-previously-received-enhertu) | 15명 중 7명 부분반응, 미확정 포함 47% |
+
+### 확인 불가 항목
+브로드컴 실제 선급금 지급액, TSMC AI 제품별 매출, 네이버 지역별 시행일, IKS014 확정 반응률.
+
+렌더링·Git·배포·외부 발송은 실행하지 않았습니다.
+
+date=2026-12-10
+provider=codex
+started_at=2026-12-15T02:38:08.363501+00:00
+finished_at=2026-12-15T02:42:18.774454+00:00
+returncode=0

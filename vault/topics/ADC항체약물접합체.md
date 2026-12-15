@@ -3,7 +3,7 @@ type: moc
 tags: [바이오제약, 투자테마]
 publish: false
 aliases: [ADC, ADC-항체약물결합체, ADC플랫폼, ADC모달리티]
-updated: 2026-11-21
+updated: 2026-12-10
 ---
 # 🗂 ADC 항체약물접합체 — 주제 지도(MOC)
 
@@ -11,6 +11,7 @@ updated: 2026-11-21
 > ADC 플랫폼·페이로드 기술·딜 구조는 [[topics/ADC모달리티]] 참조.
 
 ## 핵심 흐름
+- 엔허투 투여 후 다른 항체약물접합체로 치료한 환자들의 초기 반응이 나왔다. 익수다의 후속 평가에서 확정 반응과 지속기간을 살핀다.
 - **sac-TMT 위식도선암 글로벌 3상 OS 달성·PFS 미달**: TroFuse-015 473명에서 3차 이상 치료 OS 1차 평가변수 달성. 독립검토 PFS는 실패했고 OS HR·중앙값·상세 안전성은 미공개. 탑라인 성공보다 OS 효과 크기와 PFS 불일치 해석이 허가·급여의 다음 관문.
 - **sac-TMT(Trop-2) ESMO 2026 완결 — 4개 적응증 Phase 3 패키지 완성**: 자궁내막암(TroFuse-005 OS HR 0.68, PDUFA 2027/6/15)·EGFR-m NSCLC Final OS(HR 0.69)·PD-L1 음성 NSCLC 1차(Lung06 PFS HR ~0.49)·Lung04까지 4개 Phase 3 완결. 화학요법을 제거하고 ADC+ICI 단독으로 1차 치료 PD-L1 음성 NSCLC Phase 3 양성을 낸 첫 사례.
 - **B7-H3 ADC(Ris-Rez) ARTEMIS-011 골육종 Phase 3 양성** — PFS HR 0.33, ORR 15% vs 2%, DCR 76% vs 33%. 소아·청소년 고형암에서 ADC Phase 3 첫 양성. B7-H3 플랫폼 ARTEMIS-008(ES-SCLC OS HR 0.46) 이후 두 번째 Phase 3.
@@ -20,6 +21,9 @@ updated: 2026-11-21
 - **ESMO 2026 ADC 확증 데이터 주간**: TroFuse-005 sac-TMT(자궁내막암, 10/26), B7-H3 ADC Ris-Rez LBA9(골육종, 10/26), sac-TMT Lung04·Lung06(NSCLC, 10/25). TROP2·B7-H3·CLDN18.2 세 표적 ADC Phase 3 HR 이번 주 동시 공개.
 
 ## 타임라인
+### 2026-12-10 [[daily/2026-12-10]]
+- 리가켐바이오가 10일 전한 익수다의 미국 현지 9일 학회 발표다. IKS014 임상 1상에서 엔허투 투여 이력이 있는 HER2 양성 유방암 환자의 객관적 반응률은 미확정 부분반응을 포함해 47%였다. [리가켐바이오 발표를 전한 뉴스1](https://www.news1.kr/bio/pharmaceutical-bio/6382186) | [익수다 임상 발표](https://www.iksuda.com/news-views/iksuda-presents-positive-clinical-data-at-sabcs-for-iks014-in-patients-with-her2plus-breast-cancer-who-have-previously-received-enhertu) → [[topics/한국바이오]]
+
 ### 2026-11-21 [[daily/2026-11-21]]
 - [[daily/2026-11-21]] — Merck sac-TMT TroFuse-015(N=473) 3차 이상 위식도선암 3상 OS 달성, PFS 미달. OS HR·중앙값·상세 독성은 미공개라 전체 데이터와 규제 제출 일정이 가치 판단 기준 → [[topics/신약개발전략]] [[topics/유망기업]]
 

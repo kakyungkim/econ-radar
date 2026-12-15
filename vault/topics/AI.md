@@ -2,17 +2,21 @@
 type: moc
 tags: [AI]
 timestamp: 2026-06-13T01:38:06+09:00
-updated: 2026-12-04
+updated: 2026-12-10
 publish: true
 ---
 # 🗂 AI — 주제 지도(MOC)
 
 ## 핵심 흐름
+- 네이버는 지역별 수요 예측을 물류센터 입지와 상품 배치에 활용할 계획이다.
 - **앤트로픽 상장 이후**: 나스닥은 앤트로픽을 12월 정기 변경 때 나스닥100에 편입한다고 발표했다. [나스닥 지수 편입 공지](https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december)
 - **Nvidia 복귀 압력 — 머스크·115,000명 황인준 복귀 청원**: 이사회 의도적 리더십 탐색 촉구. AI 인프라 관련주 $4.2조 증발.
 - **한국 AI 거버넌스 위기 — 세무사 수석 AI 부정행위**: 국가자격시험 감독 프로토콜 재설계 불가피. AI 탐지 솔루션 수요 급등 예상.
 
 ## 타임라인
+
+### 2026-12-10 [[daily/2026-12-10]]
+- 10일 네이버가 내년 새벽배송 주문 마감을 자정으로, 오늘배송 마감을 정오로 늦릴 계획을 밝혔다. 지역별 수요 예측에 AI를 활용한다. [네이버 물류 계획](https://www.navercorp.com/media/pressReleasesDetail?seq=10034989) → [[topics/유망기업]]
 
 ### 2026-12-04 [[daily/2026-12-04]]
 - KT가 2027년 조직개편에서 기업용 AI 플랫폼과 솔루션에 각각 전담 사업본부를 두고 기업 고객을 위한 AX컨설팅본부를 신설했다. [한국경제 KT 조직개편 보도](https://www.hankyung.com/article/202612040061g) → [[topics/유망기업]]
