@@ -14,9 +14,17 @@ ROOT = Path(__file__).resolve().parents[1]
 DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
 
 
-def run(*cmd: str, check: bool = True) -> subprocess.CompletedProcess[str]:
+def run(*cmd: str, check: bool = True, env=None) -> subprocess.CompletedProcess[str]:
     print("+", " ".join(cmd), flush=True)
-    return subprocess.run(cmd, cwd=ROOT, text=True, check=check)
+    return subprocess.run(cmd, cwd=ROOT, text=True, check=check, env=env)
+
+
+def provider_env(provider: str) -> dict[str, str]:
+    """Keep CI credentials out of collection, rendering and tests."""
+    keys = {"codex": "CODEX_API_KEY", "claude": "ANTHROPIC_API_KEY"}
+    values = {key: os.environ.pop(key, "") for key in keys.values()}
+    selected = keys[provider]
+    return {**os.environ, **({selected: values[selected]} if values[selected] else {})}
 
 
 def record_provider(daily: Path, provider: str) -> None:
@@ -54,6 +62,7 @@ def main() -> int:
     if daily.exists() and not args.force:
         print(f"이미 존재하여 건너뜀: {daily.relative_to(ROOT)}")
         return 0
+    ai_env = provider_env(args.provider)
     feed = ROOT / "vault" / "raw" / f"feed-{args.date}.json"
     if not feed.exists() and not args.dry_run:
         run("python3", "scripts/collect_news.py", args.date)
@@ -63,7 +72,7 @@ def main() -> int:
         provider_cmd.append("--dry-run")
         run(*provider_cmd)
         return 0
-    run(*provider_cmd)
+    run(*provider_cmd, env=ai_env)
 
     if not daily.exists() or daily.stat().st_size == 0:
         print(f"필수 산출물 누락: {daily.relative_to(ROOT)}", file=sys.stderr)

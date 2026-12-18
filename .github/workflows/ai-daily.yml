@@ -24,19 +24,20 @@ concurrency:
 
 permissions:
   contents: write
+  actions: write
 
 jobs:
   generate:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 90
     env:
-      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
     steps:
       - uses: actions/checkout@v4
         with:
           fetch-depth: 0
+          persist-credentials: false
 
       - uses: actions/setup-python@v5
         with:
@@ -58,19 +59,16 @@ jobs:
         run: |
           DATE="$INPUT_DATE"
           PROVIDER="$INPUT_PROVIDER"
+          if [ -z "$DATE" ] && [ "$GITHUB_EVENT_NAME" = schedule ]; then
+            # Delayed evening runs still target the previous issue until noon KST.
+            DATE=$(TZ=Asia/Seoul date -d '12 hours ago' +%F)
+          fi
           [ -n "$DATE" ] || DATE=$(TZ=Asia/Seoul date +%F)
+          [[ "$DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]] && [ "$(date -d "$DATE" +%F)" = "$DATE" ] || exit 2
           [ -n "$PROVIDER" ] || PROVIDER="${DEFAULT_PROVIDER:-codex}"
           case "$PROVIDER" in codex|claude) ;; *) echo "지원하지 않는 provider: $PROVIDER"; exit 2;; esac
           echo "date=$DATE" >> "$GITHUB_OUTPUT"
           echo "provider=$PROVIDER" >> "$GITHUB_OUTPUT"
-          if [ "$PROVIDER" = "codex" ] && [ -n "$OPENAI_API_KEY" ]; then
-            echo "enabled=true" >> "$GITHUB_OUTPUT"
-          elif [ "$PROVIDER" = "claude" ] && [ -n "$ANTHROPIC_API_KEY" ]; then
-            echo "enabled=true" >> "$GITHUB_OUTPUT"
-          else
-            echo "enabled=false" >> "$GITHUB_OUTPUT"
-            echo "선택한 제공자의 API secret이 없습니다. GitHub 러너는 구독 로그인 세션을 사용할 수 없습니다. 로컬 구독은 docs/AI-PROVIDER.md를 참고하세요."
-          fi
 
       - name: Skip if already generated
         id: existing
@@ -83,36 +81,61 @@ jobs:
           fi
 
       - name: Install selected AI CLI
-        if: steps.config.outputs.enabled == 'true' && steps.existing.outputs.skip != 'true'
+        if: steps.existing.outputs.skip != 'true'
         run: |
           if [ "${{ steps.config.outputs.provider }}" = "codex" ]; then
-            test -n "$OPENAI_API_KEY" || { echo "OPENAI_API_KEY secret 필요"; exit 1; }
             npm install -g @openai/codex
           else
-            test -n "$ANTHROPIC_API_KEY" || { echo "ANTHROPIC_API_KEY secret 필요"; exit 1; }
             npm install -g @anthropic-ai/claude-code
           fi
 
       - name: Generate and validate
-        if: steps.config.outputs.enabled == 'true' && steps.existing.outputs.skip != 'true'
+        if: steps.existing.outputs.skip != 'true'
         env:
+          CODEX_API_KEY: ${{ steps.config.outputs.provider == 'codex' && secrets.OPENAI_API_KEY || '' }}
+          ANTHROPIC_API_KEY: ${{ steps.config.outputs.provider == 'claude' && secrets.ANTHROPIC_API_KEY || '' }}
+          AI_MODEL: ${{ vars.AI_MODEL }}
           AI_PROVIDER: ${{ steps.config.outputs.provider }}
           FORCE: ${{ github.event.inputs.force }}
         run: |
+          if [ "$AI_PROVIDER" = codex ]; then
+            : "${CODEX_API_KEY:?OPENAI_API_KEY secret 필요}"
+          else
+            : "${ANTHROPIC_API_KEY:?ANTHROPIC_API_KEY secret 필요}"
+          fi
           ARGS=("${{ steps.config.outputs.date }}" --provider "$AI_PROVIDER")
           [ "$FORCE" = "true" ] && ARGS+=(--force)
           python3 scripts/run_daily_pipeline.py "${ARGS[@]}"
 
       - name: Commit and push
-        if: steps.config.outputs.enabled == 'true' && steps.existing.outputs.skip != 'true'
+        id: publish
+        if: steps.existing.outputs.skip != 'true'
         env:
           DATE: ${{ steps.config.outputs.date }}
+          GH_TOKEN: ${{ github.token }}
           PROVIDER: ${{ steps.config.outputs.provider }}
         run: |
+          gh auth setup-git
           git config user.name "econ-radar bot"
           git config user.email "bot@econ-radar.local"
-          git add vault/raw vault/analysis vault/daily vault/html vault/push vault/email vault/topics artifacts/runs
+          git add vault/raw vault/analysis vault/daily vault/html vault/push vault/email vault/topics vault/_meta/recent-headlines.md artifacts/runs
           if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
           git commit -m "econ-radar: $DATE 데일리 생성 ($PROVIDER)"
-          git pull --rebase origin main
+          git pull --rebase --autostash origin main
           git push origin HEAD:main
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
+
+      # A GITHUB_TOKEN push does not trigger downstream push workflows.
+      - name: Publish new daily to all channels
+        if: steps.publish.outputs.pushed == 'true' && inputs.force != true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          DATE: ${{ steps.config.outputs.date }}
+          SEND: ${{ vars.EMAIL_SEND }}
+        run: |
+          status=0
+          gh workflow run daily-checks.yml --ref main -f date="$DATE" || status=1
+          gh workflow run daily-blog-publish.yml --ref main -f date="$DATE" || status=1
+          gh workflow run telegram-push.yml --ref main -f date="$DATE" || status=1
+          gh workflow run email-push.yml --ref main -f date="$DATE" -f send="${SEND:-draft}" || status=1
+          exit "$status"
