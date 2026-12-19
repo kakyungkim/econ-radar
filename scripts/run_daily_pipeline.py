@@ -47,6 +47,23 @@ def record_provider(daily: Path, provider: str) -> None:
     daily.write_text(text, encoding="utf-8")
 
 
+def validate_draft(daily, date, provider, provider_cmd, ai_env):
+    for attempt in range(2):
+        if daily.is_file() and daily.stat().st_size:
+            try:
+                record_provider(daily, provider)
+            except ValueError as exc:
+                print(exc, file=sys.stderr)
+        contract = run("python3", "scripts/validate_daily_contract.py", date,
+                       "--provider", provider, check=False)
+        if not contract.returncode and not run(
+                "python3", "scripts/check_daily_layout.py", date, check=False).returncode:
+            return True
+        if attempt == 0:
+            run(*provider_cmd, "--template", "scripts/prompts/daily-repair.md", env=ai_env)
+    return False
+
+
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("date", help="YYYY-MM-DD")
@@ -74,17 +91,9 @@ def main() -> int:
         return 0
     run(*provider_cmd, env=ai_env)
 
-    if not daily.exists() or daily.stat().st_size == 0:
-        print(f"필수 산출물 누락: {daily.relative_to(ROOT)}", file=sys.stderr)
+    if not validate_draft(daily, args.date, args.provider, provider_cmd, ai_env):
+        print("보완 후에도 데일리 검증 실패", file=sys.stderr)
         return 3
-    try:
-        record_provider(daily, args.provider)
-    except ValueError as exc:
-        print(str(exc), file=sys.stderr)
-        return 4
-    run("python3", "scripts/validate_daily_contract.py", args.date,
-        "--provider", args.provider)
-    run("python3", "scripts/check_daily_layout.py", args.date)
     run("python3", "scripts/render_html.py", args.date)
     run("python3", "scripts/validate_daily_contract.py", args.date,
         "--provider", args.provider, "--require-rendered")

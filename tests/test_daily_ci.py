@@ -33,3 +33,15 @@ def test_layout_checks_renderer_output():
     assert check_layout(text.replace('**At a Glance**', '## 요약'))
     assert check_layout(text.replace('### 5.', '5.'))
     assert check_layout(text.replace('출처:', '참고'))
+
+
+def test_repair_once_and_revalidate(monkeypatch, tmp_path):
+    from scripts import run_daily_pipeline as pipeline
+    from unittest.mock import Mock
+    from types import SimpleNamespace
+    for codes, expected, attempts in [([0, 0], True, 0), ([1, 0, 0, 0], True, 1),
+                                      ([0, 1, 0, 0, 1], False, 1), ([1, 0, 1], False, 1)]:
+        runner = Mock(side_effect=[SimpleNamespace(returncode=c) for c in codes])
+        monkeypatch.setattr(pipeline, 'run', runner)
+        assert pipeline.validate_draft(tmp_path/'draft', '2026-12-18', 'codex', ['generate'], {}) is expected
+        assert sum('--template' in call.args for call in runner.call_args_list) == attempts

@@ -24,3 +24,7 @@
 ```sh
 python3 scripts/check_daily_layout.py {{DATE}}
 ```
+마지막으로 아래 명령으로 필수 4개 파일이 실제 저장됐는지 확인한다. 하나라도 누락됐으면 완성하고 재검사한다.
+```sh
+wc -c vault/raw/news-{{DATE}}.md vault/analysis/market-{{DATE}}.md vault/analysis/company-{{DATE}}.md vault/daily/{{DATE}}.md
+```
