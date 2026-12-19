@@ -45,7 +45,7 @@
   },
   "Korea Times business": {
    "fetched": 1,
-   "kept": 1,
+   "kept": 0,
    "error": ""
   },
   "한국은행 보도자료": {
@@ -80,7 +80,7 @@
   },
   "CNBC technology": {
    "fetched": 30,
-   "kept": 4,
+   "kept": 5,
    "error": ""
   },
   "MarketWatch top stories": {
@@ -94,7 +94,7 @@
    "error": ""
   },
   "FT home": {
-   "fetched": 9,
+   "fetched": 8,
    "kept": 5,
    "error": ""
   },
@@ -201,6 +201,72 @@
  },
  "items": [
   {
+   "title": "장재인, '사랑이 온다' OST 가창..오늘(19일) '눈빛' 발매",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 18:00 KST",
+   "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/G4YTOZTDGAZWIMJUMU3DEOBRME/",
+   "summary": "싱어송라이터 장재인이 연말 안방을 감미로운 보이스와 풍부한 감정 표현으로 물들인다.장재인은 19일 오후 6시 각종 온라인 음원사이트를 통해 KBS2 주말드라마 ‘사랑이 온다’ OST ‘눈빛’을 발매했다.‘눈빛’은 사랑하는 사람이 견뎌온 하루와 미처 꺼내지 못한 아픔을 헤아리며 말없이도 서로의 위로가 되어주고 싶은 마음을 담은 곡이다.담백한 피아노 선율과 따",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "'유부남' 하정우, 와인에 유부초밥 페어링이라니...♥차정원도 못 바꾼 유머센스",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 17:50 KST",
+   "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GRSGEZJQG42GIMLCGUYDOMBTGQ/",
+   "summary": "배우 하정우가 유부남이 된 기념으로 와인에 유부초밥을 페어링, 그만의 센스를 드러냈다.하정우는 19일 자신의 SNS에 \"12월 23일 세븐일레뷰\"라며 최근 참가한 와인 팝업스토어 행사의 모습을 담은 사진을 공개했다.사진에는 지난 18일 서울 성동구에서 열린 하정우의 아트와인 브랜드 팝업 스토어 현장이 담겼다. 이 현장은 하정우가 결혼하고 5일 만에 열린 첫",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[사진]날아오른 사쿠라",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 17:47 KST",
+   "url": "https://biz.chosun.com/sports/sports_photo/2026/12/19/G5SDINJTGUYTINJVGVSTQZTCG4/",
+   "summary": "19일 오후 인천 도원체육관에서 KB스타뱅킹 2026~2027 여자프로농구 인천 신한은행과 청주 KB스타즈의 경기가 열렸다.신한은행은 8승 5패로 리그 1위를 KB스타즈는 7승 6패로 2위를 기록 중이다.4쿼터 신한은행 사쿠라가 슛을 시도하고 있다. 2026.12.19 [OSEN=인천, 조은정 기자]",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "'안세영 57연승 박살낸 바로 그 선수' 벌써 15점제 적응 중이다! 왕즈이, 44분 혈투 끝 2-1 대역전승...내년이 더 무섭다",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 17:41 KST",
+   "url": "https://biz.chosun.com/sports/sports_general/2026/12/19/GE2GCMDGGBSWKYTEMRRDKNDGHA/",
+   "summary": "올해 안세영(24)에게 유일하게 패배를 안긴 왕즈이(26, 중국)가 일찌감치 15점제 실전 경험을 쌓고 있다.중국 '시나스포츠'는 18일(이하 한국시간) \"왕즈이가 중국 쑤저우 올림픽스포츠센터에서 열린 2026-2027시즌 중국 배드민턴 슈퍼리그에서 캐나다 국가대표 미셸 리를 상대로 역전승을 거뒀다\"라고 전했다.루이창 리닝 배드민턴 아카데미 유니폼을 입고",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[사진]김지영 '박지수를 뚫어라'",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 17:41 KST",
+   "url": "https://biz.chosun.com/sports/sports_photo/2026/12/19/GYZGIYJUMU2WKZBWGY4GIMBVGQ/",
+   "summary": "19일 오후 인천 도원체육관에서 KB스타뱅킹 2026~2027 여자프로농구 인천 신한은행과 청주 KB스타즈의 경기가 열렸다.신한은행은 8승 5패로 리그 1위를 KB스타즈는 7승 6패로 2위를 기록 중이다.4쿼터 신한은행 김지영이 슛을 시도하고 있다. 2026.12.19 [OSEN=인천, 조은정 기자]",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[부고] 오미영(한국주택금융공사 전 부실장)씨 부친상",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 17:39 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261219054600002",
+   "summary": "▲ 오운섭(향년 94세)씨 별세, 오미영(한국주택금융공사 전 부실장)씨 부친상= 19일 오전 9시 13분, 서울성모병원장례식장 22호실(20일 ...",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "[단독] AI 대응 예산 3.5배로 늘렸는데…해킹에 뚫린 금융보안원",
    "source": "매일경제 경제",
    "lang": "ko",
@@ -212,6 +278,116 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "李대통령 모교 중앙대도 '대법원장 탄핵 규탄' 학생총회 예정",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 17:09 KST",
+   "url": "https://www.mt.co.kr/society/2026/12/19/2026121917063165510",
+   "summary": "고려대 '탄핵소추 규탄안' 의결 이후 연세대·서울대·이화여대·경희대 등 움직임 확산 이재명 대통령의 모교인 중앙대가 오는 21일 조희대 대법원장 탄핵소추를 규탄하는 학생총회를 개최할 예정이다. 경희대도 국회의 탄핵소추 규탄을 논의하기 위한 학생총회 소집 움직임이 일고 있다. 19일 뉴스1에 따르면 중앙대 서울캠퍼스 총학생회는 오는 21일 오후5시30분 서울캠퍼스 101관 앞 잔디광장에서 학생총회를 개최할 예정이다. 중앙대 서울캠퍼스 중앙운영위원회(중운위)는 이날 제3차 임시회의를 열고 '대법원장 탄핵소추안 가결 관련 학생총회 개최 요구' 안건을 가결했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "'전참시' 강주은, 연 매출 600억 '홈쇼핑계 제니'의 본업 현장 大공개",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 17:05 KST",
+   "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121917057252377",
+   "summary": "'연 매출 600억 원'에 빛나는 '홈쇼핑계 제니' 강주은의 본업이 '전지적 참견 시점'에서 공개된다. 19일 오후 방송되는 MBC 예능 프로그램 '전지적 참견 시점'(이하 '전참시') 429회에서는 10년 차 베테랑 쇼호스트로 활약 중인 강주은의 하루가 공개된다. 홈쇼핑 방송국에 출근한 강주은은 철저한 사전 준비와 남다른 프로 의식을 보여준다. 그는 생방송 전부터 상품의 특징과 핵심 포인트를 꼼꼼히 확인하고 회의에 임하는 것은 물론, 스태프들과도 세심하게 호흡을 맞추며 베테랑다운 면모를 드러낸다. 현장을 압도하는 카리스마와 우아한 자세까지 더해지며 '연 매출 600억 원' 신화를 쓴 '홈쇼핑계 제니'의 존재감을 실감케 한다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "리센느 원이, 건강 이상으로 팬사인회 불참…\"휴식 필요\"",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 16:45 KST",
+   "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121916203979466",
+   "summary": "그룹 리센느 원이(22)가 건강 이상으로 예정된 일정에 불참한다. 리센느 소속사 더뮤즈엔터테인먼트는 19일 원이가 이날 예정된 팬 사인회에 불참한다고 알렸다. 소속사 측은 \"원이는 어제부터 이어진 감기 및 발열 증세로 병원을 방문했고, 의료진으로부터 충분한 휴식이 필요하다는 소견을 받았다\"고 알렸다. 이어 \"의료진 소견과 아티스트의 컨디션 등을 종합적으로 고려해 원이는 이날 예정된 팬 사인회에 불참한다\"고 밝혔다. 그러면서 \"갑작스러운 소식으로 팬 여러분께 심려를 끼쳐드린 점 너른 양해 부탁드린다\"며 \"원이가 다시 건강하게 팬 여러분을 만날 수 있도록 최선을 다해 지원하겠다\"고 덧붙였다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "윤봉길 의사 암장지에 '살인범' 낙서...보훈부 \"경위 파악 중\"",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 16:45 KST",
+   "url": "https://www.mt.co.kr/society/2026/12/19/2026121916261951641",
+   "summary": "일본 이시카와현 공동묘지 윤봉길의사 안내판 훼손 \"훼손된 안내판 재정비, 현지당국과 긴밀 협의\" 국가보훈부가 일본 이사카와현 가나자와시 노다야마 공동묘지 내 윤봉길 의사 암장지 안내판이 훼손된 데 대해 경위를 파악 중이라고 19일 밝혔다. 안내판 재정비, 현지 당국과의 긴밀한 협의를 통해 국외 소재 독립운동 사적지를 철저히 관리하겠다는 방침이다. 보훈부는 이날 보도설명자료를 내고 \"윤봉길 의사 암장지 안내판 훼손과 관련해 현장 확인과 필요 조치 등 최선의 노력을 다하겠다\"고 밝혔다. 현재 보훈부는 외교부·재외공관·민간단체를 통해 정확한 훼손 경위와 현장의 추가 피해 여부를 파악 중이다. 보훈부는 \"훼손된 안내판에 대한 재정비를 추진할 것\"이라며 \"현지 관계 당국과 긴밀히 협의해 유사 사례 재발 방지 요청 등 관리 체계를 더 공고히 하겠다\"고 했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "한은 노조, 정부·여당에 \"지방 이전 공개 토론 촉구\"",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 16:28 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261219050600002",
+   "summary": "(서울=연합뉴스) 한지훈 기자 = 한국은행 노동조합은 19일 정부와 여당을 향해 \"다음 주 중앙은행 지방 이전을 발표하기 전에 노조와 공개 토론...",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "코스피 한 달째 못 뚫은 '이 선'…증권가가 긴장한 이유 [분석+]",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-19 16:27 KST",
+   "url": "https://www.hankyung.com/article/2026121893846",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "부산 KCC-윌비플레이, 연고지역 엘리트 유소년 선수들에 3000만원 상당 물품 후원",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 16:25 KST",
+   "url": "https://www.mt.co.kr/sports/2026/12/19/2026121916231958799",
+   "summary": "부산 KCC이지스 프로농구단이 연고지역 유소년 농구 유망주들의 성장을 돕기 위해 팔을 걷어붙였다. 부산 KCC이지스는 19일 홈경기에 앞서 공식 후원사인 윌비플레이와 함께 부산 지역 초·중·고 엘리트 유소년 농구 선수들을 대상으로 후원 물품 전달식을 개최했다고 밝혔다. 이번 행사는 구단이 연고지역 초·중·고 엘리트 농구 선수들을 대상으로 처음 마련한 공식 후원 활동이라는 점에서 의미를 더했다. KCC이지스와 윌비플레이는 유소년 선수들의 훈련 환경 개선과 기량 향상을 위해 트레이닝복과 양말 등 약 3,000만 원 상당의 의류 및 농구 용품을 전달했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Is it still affordable to study in Bristol?",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-19 16:20 KST",
+   "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+   "summary": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "도공, 여주휴게소 청년창업 매장에 '사라다빵'…공개 경연 선정",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 16:18 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261219049900053",
+   "summary": "(김천=연합뉴스) 윤관식 기자 = 한국도로공사는 여주휴게소 청년창업 매장 공개 경연을 통해 입점 업체를 선정했다고 19일 밝혔다.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Flat owners complain about 'unfair' service charges",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-19 16:12 KST",
+   "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+   "summary": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "상종 지정 앞두고 커지는 우려…지역 안배에 진료 역량 뒷전?",
    "source": "청년의사",
    "lang": "ko",
@@ -219,6 +395,28 @@
    "published": "2026-12-19 16:00 KST",
    "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045618",
    "summary": "제6기 상급종합병원 지정을 앞두고 정부의 지역의료 육성정책이 자칫 기존 중증질환 진료체계를 약화시킬 수 있다는 우려가 나오고 있다. 지역별 의료 접근성을 높이는 것도 중요하지만 실제 중증질환 진료 역량을 충분히 고려하지 않은 의료기관 지정은 오히려 환자 진료에 악영향을 미칠 수 있다는 지적이다.보건복지부가 지난 14일 행정예고한 ‘진료권역별 상급종합병원의 소요병상수’ 개정고시안에 따르면 6기 상급종합병원 지정에 적용되는 전국 소요병상수는 4만6,281병상으로 제5기보다 2,293병상 줄었다.특히 제주권 분리 등으로 서울권 소요병상수",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "\"다니던 회사 폐업했는데\"…잊고 지낸 퇴직연금 받을 수 있을까",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 16:00 KST",
+   "url": "https://www.hankyung.com/article/202612114789i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "장애인 자녀에 5억 증여해도 세금 '0원'…내년엔 10억까지",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 16:00 KST",
+   "url": "https://www.hankyung.com/article/202612114433i",
+   "summary": "",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -241,6 +439,17 @@
    "published": "2026-12-19 15:51 KST",
    "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045626",
    "summary": "국내 급성심근경색증 환자 9만1,000여명의 데이터를 축적하고 500편 이상의 논문을 탄생시킨 한국인 급성심근경색증 등록연구(KAMIR)가 새로운 단계로 진입한다.지난 13년간 KAMIR를 중심으로 연구 성과를 쌓아온 심근경색연구회가 독립 학회로 출범하면서, 환자등록을 넘어 임상시험과 한국형 진료지침 개발, 국가정책 제안까지 역할을 확대한다.대한심근경색학회는 지난 18일 창립 기자간담회를 열고 학회 출범 배경과 향후 중점 사업을 발표했다.학회는 새롭게 시작한 KAMIR-VII에 전국 80개 기관의 급성심근경색증 환자 2만명을 등록하",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "What's your total Christmas present spend?",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-19 15:39 KST",
+   "url": "https://www.bbc.co.uk/news/videos/cm7022x65ex8o?at_medium=RSS&at_campaign=rss",
+   "summary": "Many of us are busy buying Christmas presents, but do you know how much other people spend?",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -333,6 +542,17 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "\"AI 체르노빌 터질수도\"…구글 핵심 연구원의 섬뜩한 경고",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-19 15:04 KST",
+   "url": "https://www.hankyung.com/article/2026121902957",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "9만명 환자 데이터로 한국형 심근경색 약물치료법 만든다",
    "source": "히트뉴스",
    "lang": "ko",
@@ -340,6 +560,39 @@
    "published": "2026-12-19 15:04 KST",
    "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81860",
    "summary": "[히트뉴스=최선 기자] 국내 급성심근경색 연구를 이끌어 온 심근경색연구회가 독립 학회로 새롭게 출범했다. 2005년부터 자체 레지스트리(환자 데이터 축적 데이터베이스) 연구를 진행한 심근경색연구회가 독립 학회로 출범한 만큼 국내 환자 특성에 맞는 약물치료 근거 생산에도 속도가 붙을 전망이다. 특히 9만명 이상의 환자 데이터를 축적한 한국인 급성심근경색 등록연구를 기반으로 약물치료 전략의 변화를 이끌 연구 플랫폼을 구축, 한국형 진료지침 제정과 국가 심뇌혈관 정책 수립까지 주도한다는 구상이다.대한심근경색학회는 18일 유나이티드 갤러리",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "하이닉스에 꽂혔던 개미 변심…5조 넘게 몰린 '새 투자처' [이수의 ETF줌인]",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-19 15:00 KST",
+   "url": "https://www.hankyung.com/article/2026121883486",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "아디다스 신발 사러 갔다가 '깜짝'…강남 매장에 무슨 일이 [강윤지의 유통 체크인]",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-19 15:00 KST",
+   "url": "https://www.hankyung.com/article/202612189133i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+   "source": "CNBC top news",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-19 15:00 KST",
+   "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
+   "summary": "Nuclear is back in fashion — and governments are turning to cheaper, quicker small modular reactors.",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -355,29 +608,18 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "P&G Korea pivots to bet on people in AI era",
-   "source": "Korea Times business",
-   "lang": "en",
-   "section": "korea",
-   "published": "2026-12-19 14:12 KST",
-   "url": "https://www.koreatimes.co.kr/business/companies/20261219/pg-korea-pivots-to-bet-on-people-in-ai-era?utm_source=rss",
-   "summary": "Rohini Venkateswaran, who took the helm of P&G Korea in August, is still familiarizing herself with the country’s consumer market and Korean culture. With 22 years of experience at the global household product company and a career of leadership at regional offices in India, the United States and Dubai, she understands how to cope with different environments and set guidelines for local employees of different backgrounds. Artificial intelligence (AI), meanwhile, has further complicated her view t",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "'또' 이강인 아틀레티코 대위기, '대체불가 핵심' 단 1개월 안에 떠나나... \"PSG·첼시 관심 표명\"",
-   "source": "머니투데이",
+   "title": "BIS, 한은 이전 논란에 \"중앙은행 독립성이 통화정책 보호\"",
+   "source": "연합뉴스 경제",
    "lang": "ko",
    "section": "korea",
-   "published": "2026-12-19 14:04 KST",
-   "url": "https://www.mt.co.kr/sports/2026/12/19/2026121913065545917",
-   "summary": "이강인(25·아틀레티코 마드리드)의 핵심 공격 파트너로 꼽히는 훌리안 알바레스(26)의 겨울 이적시장 이탈 가능성이 다시 수면 위로 떠올랐다. 팀의 주포인 알바레스가 오는 1월에 팀을 떠날 경우 아틀레티코 공격진의 파괴력 약화는 물론이고 이강인의 입지와 시너지 효과에도 큰 타격이 불가피할 전망이다. 영국 매체 '스포츠몰'은 18일(한국시간) \"프랑스 파리 생제르맹(PSG)이 오는 1월 겨울 이적시장에서 공격 보강을 노리고 있다\"며 \"PSG가 아틀레티코의 공격수 알바레스 영입에 대한 관심을 표하고 있다\"고 보도했다. 매체는 프랑스 현지 보도를 인용해 PSG가 알바레스를 다시 노리는 배경을 짚었다. 현재 PSG는 주축 윙어인 데지레 두에와 흐비차 크바라츠헬리아가 나란히 무릎 십자인대 파열 부상을 당해 2026~2027 남은 경기에 나설 수 없는 상황이다. 이에 PSG는 두 선수가 복귀한 뒤에도 스쿼드에서 제 역할을 해줄 다재다능한 공격수를 찾고 있다....",
+   "published": "2026-12-19 14:45 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261219044600002",
+   "summary": "(서울=연합뉴스) 한지훈 기자 = 국제결제은행(BIS)은 19일 \"중앙은행의 독립성은 통화정책을 부당한 영향력으로부터 보호하기 위해 마련된 것\"...",
    "text": "",
    "text_status": "not_fetched"
   },
   {
-   "title": "로켓 1·2단 모두 잡을까…스페이스X, 세계 최초 '더블 캐치' 재도전",
+   "title": "스페이스X, 또 일내나…세계 최초 로켓 1·2단 회수 재도전",
    "source": "한국경제 증권",
    "lang": "ko",
    "section": "markets",
@@ -388,101 +630,46 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "[오피셜] '역시는 역시네' GS칼텍스 실바 과반 득표, V리그 2R MVP 등극... 남자부는 '2R 득점-서브 1위' OK저축은행 러셀",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 14:03 KST",
-   "url": "https://www.mt.co.kr/sports/2026/12/19/2026121913465199816",
-   "summary": "부산 OK저축은행의 주포 카일 러셀(등록명 러셀)과 서울 GS칼텍스의 에이스 지젤 실바(등록명 실바)가 'HK흥국금융 2026-2027 V리그' 2라운드 최고의 별로 우뚝 섰다. 한국배구연맹(KOVO)은 19일 러셀과 실바가 남녀부 2라운드 최우수선수(MVP)로 선정됐다고 발표했다. 여자부 주인공은 기자단 투표 34표 중 절반인 17표를 휩쓴 실바였다. 빅토리아(IBK기업은행·9표)와 모마(한국도로공사·6표) 등을 여유 있게 따돌린 실바는 2024-2025시즌 6라운드와 지난 시즌 1·5·6라운드에 이어 개인 통산 다섯 번째 라운드 MVP 타이틀을 손에 넣었다....",
+   "title": "Santa Claude is coming to town. No more checking it twice",
+   "source": "FT home",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-19 14:00 KST",
+   "url": "https://www.ft.com/content/7b1ee53f-9ab6-4ac1-a88d-46a024da71a3?syn-25a6b1a6=1",
+   "summary": "The end of having to fill in online forms is AI’s greatest gift to us",
    "text": "",
    "text_status": "not_fetched"
   },
   {
-   "title": "경기고 학생회장, 헌재소장에게 “탄핵소추는 정치적 압박 수단 아니다”",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 14:03 KST",
-   "url": "https://biz.chosun.com/topics/law_firm/2026/12/19/NROPLGQ74BGQPCUGDOFSI2QA3U/",
-   "summary": "김상환 헌법재판소장이 19일 중·고등학생들과 만나 까다로운 질문을 들었다. 학생들은 더불어민주당 주도로 조희대 대법원장 탄핵소추안을 가결시킨 것과 관련한 질문을 했다. 김 소장은 조 대법원장 탄핵심판 사건 재판장이다. 김 소장은 이날 정근식 서울시교육감과 함께 서울 종로구 헌재 대강당에서 서울시교육청이 주최한 토크콘서트에 참석했다. 주제는 ‘헌법, 우리 곁에’였다. 토크콘서트에는 서울 시내 중·고등학생 100명이 자리했다. 김 소장은 모두 발언에서 “민주공화국인 대한민국을 건물에 비유하면, 그 건물을 튼튼하게 받쳐주는 주춧돌이 우리 헌법”이라면서 “이 말을 머리가 아니라 가슴으로 느끼게 된 경험이 있다”고 했다. 이어 “제가 대학교 4학년 때인 1987년 6월 항쟁으로 평가되는 엄청난 집회와 시위가 있었다”며 “우리가 속한 공동체를 위해 한마음으로 외쳤던 구호가 바로 헌법을 바꾸자는 것이었다”고 말했다. 김 소장은 “여러분 중에는 ‘그건 소장님 세대의 일이잖아요. 저희는 그런 경험을",
+   "title": "Gabriel Attal takes aim at French pensioners in bid for presidency",
+   "source": "FT home",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-19 14:00 KST",
+   "url": "https://www.ft.com/content/202cfe5f-3def-45c1-9deb-e1f3fe1e5642?syn-25a6b1a6=1",
+   "summary": "Former premier says nation risks being a ‘gerontocracy’ unless it limits spending on pensions",
    "text": "",
    "text_status": "not_fetched"
   },
   {
-   "title": "[속보]靑 \"핵잠 등 한미 간 안보협의는 내년 초 재개 가능하리라 봐\"",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 13:57 KST",
-   "url": "https://www.mt.co.kr/politics/2026/12/19/2026121913564998927",
-   "summary": "[the300] 18일(현지시간) 청와대 고위관계자, 미국 마이애미 프레스센터....",
+   "title": "Be a Buffett of ideas",
+   "source": "FT home",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-19 14:00 KST",
+   "url": "https://www.ft.com/content/a6e21723-1d79-45e6-90d9-bf56e62b7efb?syn-25a6b1a6=1",
+   "summary": "Contempt for novelty is even more important in intellectual life than in investment",
    "text": "",
    "text_status": "not_fetched"
   },
   {
-   "title": "[속보]靑, 트럼프 무역적자 주장에 \"반도체 이미 투자했고 신규 계획도…협의 지속\"",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 13:55 KST",
-   "url": "https://www.mt.co.kr/politics/2026/12/19/2026121913543316051",
-   "summary": "[the300] 18일(현지시간) 청와대 고위관계자, 미국 마이애미 프레스센터....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "[속보]靑 \"한미회담서 전작권 논의…정상 간에도 문제 공유키로, 성과\"",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 13:53 KST",
-   "url": "https://www.mt.co.kr/politics/2026/12/19/2026121913521558714",
-   "summary": "[the300] 18일(현지시간) 청와대 고위 관계자, 미국 마이애미 프레스센터....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "'민폐 육아' 황보라, 깜깜이 훈육 논란 후 반전..\"예뻐하는 마음 보여\" 지인 등장",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 13:53 KST",
-   "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/MY3TAMJRGI3DCYJUGJRDIYJTMI/",
-   "summary": "배우 황보라가 자녀 훈육 문제로 뭇매를 맞은 가운데 미담이 전해졌다.최근 하정우, 황보라의 지인은 SNS에 하정우의 아트와인 브랜드 팝업스토어 초청 행사에 참석한 뒤 두 사람과 함께 찍은 사진과 영상들을 공개해싿.하정우는 지난 18일 서울 성동구 성수동에서 아트와인 브랜드 팝업스토어를 열었다. 이번에 하정우는 자신의 결혼식 답례품으로 전달한 웨딩 콘셉트의",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "‘굿파트너2’ 장나라, 박해진에 일갈..권해효와 은밀한 만남 포착",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 13:49 KST",
-   "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/19/GZQTMNJSGZRTQYJYGAYDMZLBGE/",
-   "summary": "‘굿파트너2’ 장나라와 김혜윤이 거대 로펌을 상대로 또 한 번의 벼랑 끝 승부를 예고했다.SBS 금토드라마 ‘굿파트너2’(연출 서민정, 극본 최유나, 기획 스튜디오S·스튜디오앤뉴·아티스트컴퍼니) 측은 19일 방송되는 10회를 앞두고 의뢰인을 격려하는 차은경(장나라 분)과 강혜성(김혜윤 분)의 스틸컷을 공개했다. 이와 함께 늦은 밤 박태수(박해진 분)와 김석",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "\"일본에서 하던 대로는 한국에 전혀 안 통한다\" 한일전 1-3 완패에 충격받은 日 특급 유망주...실력 차이 인정",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 13:48 KST",
-   "url": "https://biz.chosun.com/sports/baseball/2026/12/19/MI3TKZDBMVSDGMBRGUYTOMJRG4/",
-   "summary": "\"일본에서 하던 대로 해서는 전혀 맞설 수 없겠다는 생각이 들었다.\"한일전에서 완패한 일본의 유망주 와타나베 리타가 한국 선수들을 직접 상대하면서 느낀 차이를 털어놨다.일본 축구 전문 매체 '사커다이제스트'는 18일(이하 한국시간) \"요코하마 FC 입단이 내정된 와타나베 리타에게 한국과 치른 대회 첫 경기는 자신의 현주소를 확인하는 기회가 됐다\"라며 경기",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "트럼프 “적자 지속 땐 주한미군 철수” 李 “우리 스스로 방어”",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 13:42 KST",
-   "url": "https://biz.chosun.com/policy/politics/president_office/2026/12/19/CCZZL6WKHFEOHLLQZDU5CFKIKE/",
-   "summary": "이재명 대통령은 18일(현지시각) 미국 플로리다주 마러라고 리조트에서 도널드 트럼프 미국 대통령과 정상회담을 갖고 전시작전권 전환·방위비 분담금 문제 등 안보 문제를 논의했다. 이 대통령 취임 후 네 번째 한미 정상회담이었다. 이날 회담은 트럼프 대통령이 겨울을 보내는 마러라고 리조트에서 진행됐다. 현지 시간으로 오후 4시 8분부터 오후 6시까지 2시간에 걸쳐 진행됐다. 이날 정상회담은 시작부터 양측의 기싸움이 펼쳐졌다. 정상회담을 앞두고 기자들과 만난 트럼프 대통령은 양국 관계가 불공정한 상태로 방치돼 있다고 주장했다. 그는 한국과의 무역에서 미국의 적자가 900억달러(약 121조원)에 달한다고 했다. 그는 “사실상 한국이 무상으로 군사적 지원을 받아왔고, 미국을 상대로 막대한 무역 흑자를 기록했다”며 “이런 상황에서는 비즈니스를 더 이상 할 수 없다”고 했다. 이어 “미국이 일방적으로 당할 수만은 없다. 한국전쟁 이후 10년, 15년, 20년이 계속 지났는데 한국은 군사 지원을 ",
+   "title": "The big cultural quiz of 2026",
+   "source": "FT home",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-19 14:00 KST",
+   "url": "https://www.ft.com/content/2f6caf55-1b77-4907-af05-e55d350cd152?syn-25a6b1a6=1",
+   "summary": "From AI to ET, Dylan to ‘Devil Woman’, SZA to Spider-Man: how well do you remember this year’s art, books, movies and music?",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -531,7 +718,7 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "아이폰→ 갤럭시, 맥도날드→버거킹…무신사도 작정했다 [권용훈의 트렌드워치]",
+   "title": "\"맥도날드 가면 버거킹 와퍼가 13원\"…무신사도 작정했다 [권용훈의 트렌드워치]",
    "source": "한국경제 경제",
    "lang": "ko",
    "section": "korea",
@@ -548,72 +735,6 @@
    "section": "markets",
    "published": "2026-12-19 11:13 KST",
    "url": "https://www.hankyung.com/article/202612190129i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "[부고] 정성두(검사, 금융위원회 자본시장조사단 파견)씨 부친상",
-   "source": "연합뉴스 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 10:50 KST",
-   "url": "https://www.yna.co.kr/view/AKR20261219031400002",
-   "summary": "▲ 정용식(변호사, 전 검사·향년 86세)씨 별세, 최영숙씨 남편상, 정혜인(SK텔레콤 AI 정책연구원 수석연구원)·정윤이(공인회계사)·정지연(...",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
-   "source": "연합뉴스 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 10:30 KST",
-   "url": "https://www.yna.co.kr/view/AKR20261219029800011",
-   "summary": "■ 李대통령, 전작권 \"스스로 방어\"…트럼프 \"적자지속되면 미군철수\"",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "단기 고용 잦은 기업에 고용보험료 최대 40% 할증…법사위 통과",
-   "source": "연합뉴스 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 10:23 KST",
-   "url": "https://www.yna.co.kr/view/AKR20261219029700530",
-   "summary": "(서울=연합뉴스) 옥성구 기자 = 단기 고용을 반복하거나 해고가 잦아 실업급여 수급자가 많이 발생하는 사업장에 고용보험료율을 최대 40% 더 부...",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "\"한달 만에 3배 급등\"…삼성전자 대신 고수들이 픽한 ○○○ [액티브 ETF로 보는 최신 트렌드]",
-   "source": "한국경제 증권",
-   "lang": "ko",
-   "section": "markets",
-   "published": "2026-12-19 10:00 KST",
-   "url": "https://www.hankyung.com/article/202612189036i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "[다음주 경제] 정부 내년 경제 전망은…한은 금융안정 점검도",
-   "source": "연합뉴스 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 09:31 KST",
-   "url": "https://www.yna.co.kr/view/AKR20261218177800002",
-   "summary": "(서울·세종=연합뉴스) 이세원 한지훈 배영경 기자 = 다음주(21∼25일)에는 정부의 내년 경제정책방향이 윤곽을 드러낸다. 한국은행은 국내 금융...",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "\"저력 믿는다\" 53만전자 기다리는 개미들…내년 역대급 전망 [강경주의 테크X]",
-   "source": "한국경제 증권",
-   "lang": "ko",
-   "section": "markets",
-   "published": "2026-12-19 09:30 KST",
-   "url": "https://www.hankyung.com/article/2026121885806",
    "summary": "",
    "text": "",
    "text_status": "not_fetched"
@@ -652,17 +773,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "Trump holds meeting with feuding cabinet members Lutnick and Bessent",
-   "source": "FT home",
-   "lang": "en",
-   "section": "macro",
-   "published": "2026-12-19 08:46 KST",
-   "url": "https://www.ft.com/content/e7b56fbc-fd69-45ad-8f92-1772ee2c8e9b?syn-25a6b1a6=1",
-   "summary": "Tensions between the commerce and Treasury secretaries have spilled into the open over the Nvidia scandal",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "source": "MarketWatch top stories",
    "lang": "en",
@@ -681,17 +791,6 @@
    "published": "2026-12-19 08:43 KST",
    "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
    "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "야데니 \"바닥 찾았다\"…산타 랠리에 'FOMO' 가세 [김현석의 월스트리트나우]",
-   "source": "한국경제 증권",
-   "lang": "ko",
-   "section": "markets",
-   "published": "2026-12-19 08:39 KST",
-   "url": "https://www.hankyung.com/article/202612199903i",
-   "summary": "",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -773,39 +872,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "Late Christmas shopping surge 'essential' says retail association",
-   "source": "BBC Business",
-   "lang": "en",
-   "section": "macro",
-   "published": "2026-12-19 08:01 KST",
-   "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-   "summary": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "자동 거래는 규제 제외... 디파이 어디까지 허용되나[디지털자산법 대해부·끝]",
-   "source": "한국경제 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 08:00 KST",
-   "url": "https://www.hankyung.com/article/202612164232i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Luigi Mangione sentenced to 35 years over killing of UnitedHealthcare chief",
-   "source": "FT home",
-   "lang": "en",
-   "section": "macro",
-   "published": "2026-12-19 07:58 KST",
-   "url": "https://www.ft.com/content/d0759818-9e46-4a9e-9f31-a156aa89bf61?syn-25a6b1a6=1",
-   "summary": "Murder of Brian Thompson has become a flashpoint for public anger over the US healthcare system",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
    "source": "CNBC top news",
    "lang": "en",
@@ -824,17 +890,6 @@
    "published": "2026-12-19 07:37 KST",
    "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
    "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported […]",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Cambridge university chancellor investigated over sexual misconduct allegations",
-   "source": "FT home",
-   "lang": "en",
-   "section": "macro",
-   "published": "2026-12-19 07:25 KST",
-   "url": "https://www.ft.com/content/a1911d95-dba4-4042-a1d8-c72cb88084d8?syn-25a6b1a6=1",
-   "summary": "Lord Chris Smith has been under investigation about an incident at Pembroke College in 2018",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -894,39 +949,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "\"이 동네 곧 뜹니다\"…남들보다 먼저 움직인 '핫플 감별사'",
-   "source": "한국경제 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 07:00 KST",
-   "url": "https://www.hankyung.com/article/2026121894491",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "\"12월 지나면 늦어요\"…이렇게 해야 앉아서 돈 번다 [고정삼의 절세GPT]",
-   "source": "한국경제 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-19 07:00 KST",
-   "url": "https://www.hankyung.com/article/2026121892196",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-   "source": "CNBC top news",
-   "lang": "en",
-   "section": "markets",
-   "published": "2026-12-19 06:47 KST",
-   "url": "https://www.cnbc.com/2026/12/18/trump-lawsuit-lake-ontario-america-canada.html",
-   "summary": "The order changing the name of Lake Ontario came amid a flare-up in tensions with Canada, with which Trump has waged a trade war throughout his second term.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
    "source": "NYT Business",
    "lang": "en",
@@ -978,17 +1000,6 @@
    "published": "2026-12-19 05:48 KST",
    "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
    "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Kevin Warsh’s battle against inflation spells ‘tough love’ for Wall Street",
-   "source": "FT home",
-   "lang": "en",
-   "section": "macro",
-   "published": "2026-12-19 05:44 KST",
-   "url": "https://www.ft.com/content/4f679adc-05fb-4b87-9aa0-c8f300a2cbb9?syn-25a6b1a6=1",
-   "summary": "Fed chair has demonstrated he is prepared to fight inflation even if it rankles Wall Street and Donald Trump",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -1169,17 +1180,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "Bee Network fares frozen for whole of 2027",
-   "source": "BBC Business",
-   "lang": "en",
-   "section": "macro",
-   "published": "2026-12-19 00:54 KST",
-   "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss",
-   "summary": "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "This week in charts: Which biotech VCs team up the most?",
    "source": "BioPharma Dive",
    "lang": "en",
@@ -1334,17 +1334,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "Free activities for families over Christmas",
-   "source": "BBC Business",
-   "lang": "en",
-   "section": "macro",
-   "published": "2026-12-18 22:30 KST",
-   "url": "https://www.bbc.co.uk/news/articles/cmvg28n15nl4o?at_medium=RSS&at_campaign=rss",
-   "summary": "Almost 100 activities are on offer across Hull for free or at low cost for families.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
    "source": "CNBC technology",
    "lang": "en",
@@ -1451,6 +1440,17 @@
    "published": "2026-12-18 21:00 KST",
    "url": "https://www.hankyung.com/article/202612189100g",
    "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
+   "source": "CNBC technology",
+   "lang": "en",
+   "section": "ai",
+   "published": "2026-12-18 20:51 KST",
+   "url": "https://www.cnbc.com/2026/12/18/cd-sales-us-physical-music-revival.html",
+   "summary": "\"Gen Z have a greater mistrust of the streaming services,\" Flashback Records owner Mark Burgess told CNBC regarding the rise of physical music sales.",
    "text": "",
    "text_status": "not_fetched"
   },
