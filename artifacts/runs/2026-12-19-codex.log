@@ -1,0 +1,23 @@
+**2026-12-19 데일리 작성 완료.** 레이아웃 검사와 필수 파일 저장 확인을 통과했습니다.
+
+| 생성 파일 | 크기 |
+|---|---:|
+| `vault/raw/news-2026-12-19.md` | 4,378B |
+| `vault/analysis/market-2026-12-19.md` | 1,778B |
+| `vault/analysis/company-2026-12-19.md` | 1,265B |
+| `vault/daily/2026-12-19.md` | 14,122B |
+
+주제 노트 5개와 최근 7일 헤드라인, 데일리 인덱스도 갱신했습니다.
+
+**확인한 핵심 수치**
+- 미국 IPO 275건, 공모액 1,774억 달러 초과, 전년 동기 대비 256% 증가. [SEC](https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings)
+- 미국 주문 체결 규정 개정은 연방관보 게재 180일 후 발효. [SEC](https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e)
+- 심근경색 등록 환자 9만 명 이상, 고령 환자 비교 연구 대상 약 3,500명. [히트뉴스](https://www.hitnews.co.kr/news/articleView.html?idxno=81860)
+
+**확인 불가 항목**은 옵디보 급여 최종 시행일, 심근경색 비교 연구 결과, SEC 규정의 실제 발효일입니다. 원고에 미확인 상태를 표시했습니다.
+
+date=2026-12-19
+provider=codex
+started_at=2026-12-19T11:59:52.243078+00:00
+finished_at=2026-12-19T12:03:21.125015+00:00
+returncode=0
