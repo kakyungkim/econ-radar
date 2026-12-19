@@ -23,3 +23,13 @@ def test_publish_after_push_only():
     publish = generate.split("steps.publish.outputs.pushed == 'true' && inputs.force != true")[1]
     for channel in ('daily-blog-publish', 'telegram-push', 'email-push'):
         assert f'gh workflow run {channel}.yml --ref main -f date="$DATE"' in publish
+
+
+def test_layout_checks_renderer_output():
+    from scripts.check_daily_layout import check_layout
+    text = "**At a Glance**\n요약\n\n## Today's Top 5\n" + "".join(
+        f"### {i}. 제목\n기사 본문\n출처: [기관](https://example.org/{i})\n" for i in range(1, 6))
+    assert not check_layout(text)
+    assert check_layout(text.replace('**At a Glance**', '## 요약'))
+    assert check_layout(text.replace('### 5.', '5.'))
+    assert check_layout(text.replace('출처:', '참고'))

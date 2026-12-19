@@ -84,6 +84,7 @@ def main() -> int:
         return 4
     run("python3", "scripts/validate_daily_contract.py", args.date,
         "--provider", args.provider)
+    run("python3", "scripts/check_daily_layout.py", args.date)
     run("python3", "scripts/render_html.py", args.date)
     run("python3", "scripts/validate_daily_contract.py", args.date,
         "--provider", args.provider, "--require-rendered")
