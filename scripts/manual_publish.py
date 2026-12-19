@@ -138,12 +138,17 @@ def commit_and_push(wt: Path, paths: list[str], message: str, no_push: bool) -> 
     if no_push:
         return None
     sh("git", "fetch", "-q", "origin", cwd=wt)
+    for path in paths:
+        if re.fullmatch(r"vault/daily/\d{4}-\d{2}-\d{2}\.md", path) and sh(
+                "git", "ls-tree", "--name-only", "origin/main", "--", path, cwd=wt):
+            print(f"원격에 이미 발행된 원고입니다. 전송을 건너뜁니다: {path}")
+            return None
     behind = subprocess.run(["git", "merge-base", "--is-ancestor", "origin/main", "HEAD"], cwd=wt).returncode != 0
     if behind:  # 원격에 새 커밋(후보 수집 등)이 있을 때만 rebase
         left = [p for s, p in status_entries(wt) if s != "??"]
-        if left:
+        if set(left) - {"HANDOFF.md", "TODO.md"}:
             raise SystemExit(f"원격에 새 커밋이 있는데 추적 파일 변경이 남아 rebase 할 수 없습니다: {left}")
-        sh("git", "rebase", "-q", "origin/main", cwd=wt)
+        sh("git", "rebase", "-q", "--autostash", "origin/main", cwd=wt)
     sh("git", "push", "origin", "HEAD:main", cwd=wt)
     return sh("git", "rev-parse", "HEAD", cwd=wt).strip()
 

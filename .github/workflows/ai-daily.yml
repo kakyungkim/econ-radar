@@ -30,7 +30,7 @@ jobs:
   generate:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 30
     env:
       FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: true
     steps:
@@ -90,6 +90,7 @@ jobs:
           fi
 
       - name: Generate and validate
+        timeout-minutes: 20
         if: steps.existing.outputs.skip != 'true'
         env:
           CODEX_API_KEY: ${{ steps.config.outputs.provider == 'codex' && secrets.OPENAI_API_KEY || '' }}
@@ -121,7 +122,12 @@ jobs:
           git add vault/raw vault/analysis vault/daily vault/html vault/push vault/email vault/topics vault/_meta/recent-headlines.md artifacts/runs
           if git diff --cached --quiet; then echo "변경 없음"; exit 0; fi
           git commit -m "econ-radar: $DATE 데일리 생성 ($PROVIDER)"
-          git pull --rebase --autostash origin main
+          git fetch origin main
+          if [ "${{ inputs.force }}" != "true" ] && git cat-file -e "origin/main:vault/daily/$DATE.md" 2>/dev/null; then
+            echo "다른 실행이 $DATE 원고를 먼저 올려 배포를 건너뜁니다."
+            exit 0
+          fi
+          git rebase --autostash origin/main
           git push origin HEAD:main
           echo "pushed=true" >> "$GITHUB_OUTPUT"
 
