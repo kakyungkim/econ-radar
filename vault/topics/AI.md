@@ -2,7 +2,7 @@
 type: moc
 tags: [AI]
 timestamp: 2026-06-13T01:38:06+09:00
-updated: 2026-12-21
+updated: 2026-12-22
 publish: true
 ---
 # 🗂 AI — 주제 지도(MOC)
@@ -19,6 +19,9 @@ publish: true
 - **한국 AI 거버넌스 위기 — 세무사 수석 AI 부정행위**: 국가자격시험 감독 프로토콜 재설계 불가피. AI 탐지 솔루션 수요 급등 예상.
 
 ## 타임라인
+
+### 2026-12-22 [[daily/2026-12-22]]
+- 에잇퍼센트가 9월부터 11월까지 매달 영업흑자를 냈다고 밝혔다. 자체 채널 대출 취급액은 전년보다 55% 늘었다. [머니투데이](https://www.mt.co.kr/finance/2026/12/22/2026122215333836326) → [[topics/유망기업]]
 
 ### 2026-12-21 [[daily/2026-12-21]]
 - 네이버가 K팝 가수의 이름이나 사진을 무단으로 쓴 상품 게시물 약 16만 건을 차단했다고 밝혔다. [코리아타임스](https://www.koreatimes.co.kr/business/companies/20261221/naver-blocks-160000-unauthorized-k-pop-merchandise-listings-using-ai) → [[topics/유망기업]]
