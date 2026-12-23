@@ -72,3 +72,47 @@ def test_real_git_feed_update_and_same_day_race(tmp_path):
     assert git(remote, "show", "main:"+path) == "first"
     assert git(remote, "show", "main:TODO.md") == "base"
     assert (tmp_path/"first/TODO.md").read_text() == "local"
+
+
+def fetch_failure(message="Could not resolve host: github.com"):
+    return subprocess.CalledProcessError(128, ["git", "fetch"], stderr=message)
+
+
+@pytest.mark.parametrize("reason", ["Could not resolve host: github.com",
+                                    "Network is unreachable", "Connection timed out"])
+def test_wake_retry(monkeypatch, reason):
+    sleep = Mock()
+    monkeypatch.setattr(backup.time, "sleep", sleep)
+    runner = Mock(side_effect=[fetch_failure(reason), None])
+    monkeypatch.setattr(subprocess, "run", runner)
+    backup.fetch_main(Path.cwd())
+    sleep.assert_called_once_with(30)
+    assert runner.call_count == 2
+
+
+@pytest.mark.parametrize("reason, attempts", [
+    ("Authentication failed", 1), ("SSL certificate problem", 1),
+    ("Could not resolve host: github.com", 4)])
+def test_fetch_failure_limit(monkeypatch, reason, attempts):
+    sleep = Mock()
+    monkeypatch.setattr(backup.time, "sleep", sleep)
+    runner = Mock(side_effect=fetch_failure(reason))
+    monkeypatch.setattr(subprocess, "run", runner)
+    with pytest.raises(subprocess.CalledProcessError):
+        backup.fetch_main(Path.cwd())
+    assert runner.call_count == attempts
+    assert sleep.call_count == attempts - 1
+
+
+def test_retry_after_render_never_regenerates_or_resends(monkeypatch, tmp_path):
+    monkeypatch.setattr(Path, "home", lambda: tmp_path)
+    monkeypatch.setattr(backup, "due", lambda now: "2026-12-23")
+    monkeypatch.setattr(backup, "has_issue", Mock(side_effect=[False, False, True]))
+    monkeypatch.setattr(subprocess, "check_output", Mock(return_value="origin"))
+    monkeypatch.setattr(backup.time, "sleep", Mock())
+    runner = Mock(side_effect=[None, None, None, None, fetch_failure(), None])
+    monkeypatch.setattr(subprocess, "run", runner)
+    backup.main()
+    calls = [c.args[0] for c in runner.call_args_list]
+    assert sum("scripts/run_daily_pipeline.py" in cmd for cmd in calls) == 1
+    assert not any("scripts/manual_publish.py" in cmd for cmd in calls)

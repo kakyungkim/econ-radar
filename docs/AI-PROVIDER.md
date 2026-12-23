@@ -78,6 +78,8 @@ python3 scripts/run_ai_provider.py 2026-11-18 --provider codex --template script
 
 GitHub에서 18시 30분과 20시 30분에 생성을 시도한다. 생성과 검증에는 실행당 20분을 배정한다. GitHub 예약은 늦어질 수 있다. Mac에서 로그인한 상태라면 launchd가 한국 시각 21시 30분과 22시 30분에 scripts/daily_fallback.py를 실행한다. 잠자기 후 다음 날 아침에 깨어나면 지난 호를 소급 발송하지 않는다.
 
+Mac은 원고 생성 전과 검증 후에 git fetch를 실행한다. 일시적인 DNS 오류나 네트워크 단절, 시간 초과가 발생하면 30초 간격으로 최대 세 번 더 조회한다. 한 번의 조회는 60초로 제한한다. 인증 오류와 인증서 오류는 즉시 중단한다. 이 재시도는 원고 생성, 푸시, 발송에는 적용하지 않는다.
+
 Mac은 origin/main에 당일 원고나 채널용 파일이 하나라도 있으면 발행을 건너뛴다. 일부 채널만 실패했다면 아래의 채널별 복구 절차를 따른다. 모든 파일이 없을 때만 임시 복제본에서 로컬 Codex 구독으로 생성하고 검증한다. 발행 직전 원격에 같은 호가 있는지 다시 확인한다. GitHub와 Mac 모두 강제 푸시를 사용하지 않는다. Mac의 GitHub 로그인과 Codex 구독 로그인이 필요하다.
 
 예약 파일은 ~/Library/LaunchAgents/com.kkkim.econ-radar-publish.plist에 있다. 상태와 로그는 다음 명령으로 확인한다.
