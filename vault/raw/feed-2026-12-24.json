@@ -5,47 +5,47 @@
  "feeds": {
   "연합뉴스 경제": {
    "fetched": 120,
-   "kept": 5,
+   "kept": 6,
    "error": ""
   },
   "한국경제 경제": {
    "fetched": 50,
-   "kept": 5,
+   "kept": 6,
    "error": ""
   },
   "한국경제 IT": {
    "fetched": 50,
-   "kept": 5,
+   "kept": 6,
    "error": ""
   },
   "한국경제 증권": {
    "fetched": 50,
-   "kept": 5,
+   "kept": 6,
    "error": ""
   },
   "매일경제 경제": {
    "fetched": 50,
-   "kept": 5,
+   "kept": 6,
    "error": ""
   },
   "매일경제 증권": {
    "fetched": 50,
-   "kept": 5,
+   "kept": 6,
    "error": ""
   },
   "머니투데이": {
    "fetched": 100,
-   "kept": 5,
+   "kept": 6,
    "error": ""
   },
   "조선비즈": {
    "fetched": 100,
-   "kept": 5,
+   "kept": 1,
    "error": ""
   },
   "Korea Times business": {
-   "fetched": 9,
-   "kept": 5,
+   "fetched": 14,
+   "kept": 0,
    "error": ""
   },
   "한국은행 보도자료": {
@@ -55,7 +55,7 @@
   },
   "히트뉴스": {
    "fetched": 50,
-   "kept": 5,
+   "kept": 6,
    "error": ""
   },
   "청년의사": {
@@ -65,12 +65,12 @@
   },
   "CNBC top news": {
    "fetched": 30,
-   "kept": 5,
+   "kept": 6,
    "error": ""
   },
   "CNBC economy": {
    "fetched": 30,
-   "kept": 2,
+   "kept": 1,
    "error": ""
   },
   "CNBC health": {
@@ -80,12 +80,12 @@
   },
   "CNBC technology": {
    "fetched": 30,
-   "kept": 4,
+   "kept": 5,
    "error": ""
   },
   "MarketWatch top stories": {
    "fetched": 10,
-   "kept": 5,
+   "kept": 0,
    "error": ""
   },
   "MarketWatch MarketPulse": {
@@ -115,12 +115,12 @@
   },
   "BBC Business": {
    "fetched": 50,
-   "kept": 5,
+   "kept": 6,
    "error": ""
   },
   "NYT Business": {
    "fetched": 50,
-   "kept": 5,
+   "kept": 6,
    "error": ""
   },
   "Economist finance": {
@@ -135,7 +135,7 @@
   },
   "ECB press": {
    "fetched": 15,
-   "kept": 0,
+   "kept": 1,
    "error": ""
   },
   "SEC press": {
@@ -165,7 +165,7 @@
   },
   "pharmaphorum": {
    "fetched": 10,
-   "kept": 4,
+   "kept": 6,
    "error": ""
   },
   "OncLive": {
@@ -201,6 +201,83 @@
  },
  "items": [
   {
+   "title": "14차 최고가격, 휘발유 1724원·경유 1713원 동결…정유사 손실보전 1조원 확정",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 18:00 KST",
+   "url": "https://www.mt.co.kr/economy/2026/12/24/2026122414525840309",
+   "summary": "향후 2주간 적용될 휘발유·경유 최고가격이 1700원 초반대로 동결됐다. 최근 안정적인 흐름을 보이고 있는 국제유가 추이를 반영한 조치다. 정부는 최고가격제 시행에 따른 올해 3분기 정유사 손실보전액을 약 1조원으로 확정한 한편 최고가격제의 단계적 정상화도 검토한다는 계획이다. 산업통상부는 14차 석유 최고가격을 동결한다고 24일 밝혔다. 유종별 최고가격은 △휘발유 1724원(이하 리터당) △경유 1713원 △등유 1320원이다. 14차 최고가격은 오는 25일부터 2주간 적용된다. 앞서 13차 최고가격은 이전 차수 대비 유종별로 60원씩 인하됐다. 최근 안정세를 보이고 있는 국제유가 추이와 민생안정 등을 고려해서다. 이후 2주동안 국제유가는 배럴당 90달러대(브렌트유 기준)로 큰 변동이 없었고 국제 석유제품가격도 9~11월 대비 하락한 수준에서 비교적 안정적인 흐름을 이어가는 중이다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "14차 석유 최고가격 동결… 정유사 3분기 손실보전금 1조78억원",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 18:00 KST",
+   "url": "https://biz.chosun.com/policy/policy_sub/2026/12/24/5OXTT27QA5C5LJVKG4NMLIBZI4/",
+   "summary": "정부가 자정부터 2주간 적용할 석유 최고가격을 현행 수준에서 동결하기로 했다. 이에 따라 최고가는 정유사 공급 가격 기준 휘발유 리터(L)당 1724원, 경유 1713원, 등유 1320원이다. 또 석유 최고가격제로 손실을 본 정유사에 지급할 3분기분 손실보전금을 1조78억원으로 확정했다. 손실보전금은 최고가격제 적용으로 정유사들이 판매 과정에서 입은 손해를 메워주는 돈이다. 산업통상부는 24일 “최근 국제유가 및 국제 석유제품 가격이 큰 변동 없이 유지되고 있는 점을 감안해 14차 최고가격을 지난번과 같은 수준으로 동결하기로 했다”고 밝혔다. 최근 호르무즈 해협 인근 선박 피격 등 중동 지역 긴장이 이어지고 있지만 국제유가는 배럴당 90달러대 초반을 유지하고 있다. 지난 23일 기준 브렌트유는 배럴당 91달러로 13차 최고가격 결정 당시인 지난 10일(90달러)과 비슷한 수준이다. 국제제품 가격도 휘발유 배럴당 97달러, 경유 123달러, 등유 121달러로 큰 변동이 없었다. 정부는",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "암 치료받으려 비행기까지 탔는데…제주도민에 새해 '희소식'",
+   "source": "한국경제 IT",
+   "lang": "ko",
+   "section": "ai",
+   "published": "2026-12-24 17:59 KST",
+   "url": "https://www.hankyung.com/article/2026122413471",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "배달비에 주문 포기·변경 68%…수수료 상한제에 매출 감소 우려도",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:59 KST",
+   "url": "https://www.hankyung.com/article/202612241432i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Dompé wins breakthrough status for rare eye disease therapy",
+   "source": "pharmaphorum",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-24 17:58 KST",
+   "url": "https://pharmaphorum.com/news/dompe-wins-breakthrough-status-rare-eye-disease-therapy",
+   "summary": "Dompé wins breakthrough status for rare eye disease therapy Phil.Taylor Thu, 24/12/2026 - 08:58",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "앱 접속하자 의원·의사 목록 한눈에…진료 1분, 약국 처방까지 1시간",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:58 KST",
+   "url": "https://www.hankyung.com/article/2026122413481",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "CES 2027이 찍은 로봇·자율주행 [한경 프리미엄9 TODAY]",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-24 17:57 KST",
+   "url": "https://www.hankyung.com/article/2026122413461",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "시지메드텍 \"동종진피 주입형 의료기기 내년 임상 추진\"",
    "source": "히트뉴스",
    "lang": "ko",
@@ -212,6 +289,72 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "[인사] 농협중앙회·NH농협은행·농협경제지주 충북본부",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:54 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261224158600064",
+   "summary": "◇ M급 승진",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "'72년생 행장' 발탁한 국민은행, 60년대생 부행장 3분의 2 교체",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:53 KST",
+   "url": "https://www.mt.co.kr/finance/2026/12/24/2026122417461717721",
+   "summary": "부행장 22명→19명으로 축소…지주 '시너지담당' 신설, 'One KB' 실행력 높인다 KB금융그룹이 이재근 회장과 서기원 차기 KB국민은행장 인선에 이어 은행 부행장단 인사에서도 세대교체에 나섰다. 기존 1960년대생 부행장 9명 중 6명이 물러나고 3명은 유임됐다. 지주는 이 회장이 강조해 온 '원(One) KB' 실현과 '리딩 플랫폼' 도약을 위해 사업부문 중심으로 경영체계를 재편했다. KB금융은 2027년 지주·은행 조직개편과 경영진 인사를 단행했다고 24일 밝혔다. 국민은행은 이원종 부행장을 이사부행장으로 승진시키고 공영환·김대근·김원식·박명화·장문자·조호진 등 6명을 신임 부행장으로 발탁했다. 기존 부행장 4명은 보직을 변경했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "韓 과학기술 이끌 17人…'국가과학자' 14년만에 부활",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:51 KST",
+   "url": "https://www.hankyung.com/article/2026122413961",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "SK그룹, 이웃사랑 성금 400억 기탁",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:50 KST",
+   "url": "https://www.hankyung.com/article/2026122414081",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "'통일교 정교유착' 한학자 2심 징역 2년4개월…형 늘어난 이유는",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:49 KST",
+   "url": "https://www.mt.co.kr/society/2026/12/24/2026122414275914017",
+   "summary": "(상보) 통일교·정치권 유착 의혹으로 1심에서 징역 2년을 선고받은 한학자 세계평화통일가정연합(통일교) 총재가 2심에서 징역 2년4개월을 선고받았다. 재판부는 재판과정에서 이뤄진 공소장 변경과 양형 요소를 반영해 일부 파기하면서도, 특검 수사 대상을 벗어난다며 공소기각 한 원심 판단은 그대로 유지했다. 서울고법 형사13부(고법판사 김무신·이우희·유동균)는 24일 오후 3시 한 총재의 정치자금법 위반 혐의에 대해 징역 1년 2개월을, 청탁금지법 위반·업무상 횡령 등 나머지 혐의에 대해 징역 1년 2개월을 각 선고했다. 총 2년 4개월로 1심 징역 2년보다 4개월 늘어났다. 1심에서 일부 혐의에 대해 공소기각한 판단은 유지했다. 앞서 김건희 특검팀(특별검사 민중기)은 지난달 30일 한 총재에게 징역 13년을 구형했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "선물 고르는 게 제일 어려웠는데…10조 시장에 뛰어든 기업들",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:48 KST",
+   "url": "https://www.hankyung.com/article/2026122413531",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "HEM파마, 암웨이와 개발한 프로바이오틱스 첫 美수출",
    "source": "히트뉴스",
    "lang": "ko",
@@ -219,6 +362,72 @@
    "published": "2026-12-24 17:47 KST",
    "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82004",
    "summary": "[히트뉴스=김동우 기자] HEM파마가 글로벌 헬스케어 기업 암웨이와 공동개발한 프로바이오틱스 제품을 미국에 공급하기 시작했다.HEM파마(대표 지요셉)는 미국으로 수출하는 '뉴트리라이트 프로바이오틱스(Nutrilite Probiotics)'의 초도 물량 선적을 완료했다고 24일 밝혔다.이번에 선적한 물량은 30포 구성 제품 10만세트로 내년 1월 미국에 도착 후 3월 현지에서 출시될 예정이다. 구체적인 공급 금액은 공개되지 않았다.이 제품은 양사가 장내 미생물 데이터 11만건 이상을 활용해 공동개발한 프로바이오틱스다. 자체 특허 기반",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "SKY 대신 지방의대?...수시 최초합격자 2540명 등록 포기 '6년새 최고'",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:46 KST",
+   "url": "https://www.mt.co.kr/policy/2026/12/24/2026122417355690242",
+   "summary": "2027학년도 서울대·연세대·고려대(SKY) 수시모집에서 최초합격자 중 2540명이 등록을 포기한 것으로 나타났다. 최근 6년 새 가장 많은 규모다. 올해 신설된 '지역의사제'로 의과대학 중복합격이 늘어난 결과로 풀이된다. 24일 종로학원이 2027학년도 SKY 수시 최초합격자 등록포기 현황을 분석한 결과 3개 대학 전체 등록포기 인원은 2540명으로 집계됐다. 직전 연도(2415명)보다 125명(5.2%) 늘었다. 전체 수시 선발 인원(7154명) 대비 등록포기 비율은 35.5%로 인원과 비율 모두 최근 6년 새 최고치를 기록했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "\"10년 남았다\" 다급한 경고…한국에 찾아온 마지막 기회",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:44 KST",
+   "url": "https://www.hankyung.com/article/2026122413211",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "이현재 시장, 국토부에 기업 유치·교통망 확충 등 5대 현안 전달",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:44 KST",
+   "url": "https://www.mt.co.kr/policy/2026/12/24/2026122417255196276",
+   "summary": "신규 공공주택지구 자족도시 조성 건의 장기임대주택 비율 조정·시민 우선공급 확대 및 생활SOC 적기 조성 요청 이현재 경기 하남시장이 24일 국토교통부를 찾아 신규 공공주택지구 조성과 관련한 지역 현안을 전달하고, 자족기능 확보와 광역교통망 확충 등 5대 분야의 대책 마련을 요청했다. 먼저 미사 K컬처지구와 감일2지구를 기업 유치를 통한 자족도시로 조성해야 한다고 강조했다. 미사 K컬처지구에는 K컬처 복합단지의 성공적인 추진을 위한 구체적인 사업화 방안을 마련하고, 공업지역 물량 배정과 도시첨단산업단지 지정을 통해 기업 유치 기반을 확보해 달라고 요청했다. 감일2지구 역시 기존 감일지구까지 아우르는 자족모델도시로 조성해야 한다는 입장을 전했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "쇼츠로 상품상담 등 직무화법·스킬↑…크디랩, 쇼츠 클래스 출시",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:44 KST",
+   "url": "https://www.mt.co.kr/future/2026/12/24/2026122416504565221",
+   "summary": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 '데이터랩'에서 볼 수 있습니다.] AI(인공지능) 기반 커뮤니케이션 교육기업 크디랩이 직무 화법 코칭 플랫폼 '쏘카인드(Sokind)'의 신규 교육 기능 '쇼츠 클래스'를 출시했다고 24일 밝혔다. 쇼츠 클래스는 기존 AI 롤플레이에 숏폼 강의를 접목한 기업 맞춤형 교육 기능이다. 보험사는 신상품 출시나 영업 전략 변화에 따라 설계사의 상담 화법 교육을 수시로 개편해야 하는데, 쇼츠 클래스는 이런 교육 수요에 맞춰 짧은 강의와 실습을 결합했다. 교육 과정은 1~2분 분량의 AI 강사 영상과 상담 상황별 실습으로 구성된다. 영상 학습 후에는 강의 내용과 연계된 △AI 롤플레이 △듣고 따라하기 △키워드 말하기 등의 실습을 곧바로 진행할 수 있다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "주가 뛰는 날엔 어김없이 등장…개미들 애타게 만드는 손님",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-24 17:37 KST",
+   "url": "https://www.hankyung.com/article/2026122413121",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "삼성전자만 8000억 쓸어담았다…증권가 주목한 '큰손' 정체",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-24 17:36 KST",
+   "url": "https://www.hankyung.com/article/2026122413131",
+   "summary": "",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -256,6 +465,72 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "올해 자사주 산 상장사 임원, 10명 중 7명이 손실",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-24 17:30 KST",
+   "url": "https://www.hankyung.com/article/2026122412981",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[인사] KB금융지주·KB국민은행",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:29 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261224152100002",
+   "summary": "<KB금융지주>",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "내년 1월 국고채 15조5천억원 발행…재정증권은 미발행",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:29 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261224153100002",
+   "summary": "(세종=연합뉴스) 안채원 기자 = 재정경제부는 내년 1월 15조5천억원 규모 국고채를 전문딜러(PD)가 참여하는 경쟁입찰 방식으로 발행한다고 2...",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "현대건설, 디에이치 반포124 갤러리 개관…내년 1월 분양",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:17 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261224150300003",
+   "summary": "(서울=연합뉴스) 임기창 기자 = 현대건설이 분양가상한제 적용 최고 분양가로 관심을 끈 서울 서초구 '디에이치 반포124'(반포주공1단지 1·2...",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[인사] KB캐피탈",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:16 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261224151700002",
+   "summary": "◇ 승진",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "KB금융, 최고포용금융책임자 지정…정보보호 조직도 강화",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 17:16 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261224150100002",
+   "summary": "(서울=연합뉴스) 채새롬 기자 = KB금융그룹이 포용·생산적금융 확대와 정보보호 역량 강화에 초점을 맞춰 조직을 개편했다.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "“내년 원가 부담 줄고 수익성 개선”…키움증권, 롯데칠성 목표가 16만원 유지",
    "source": "매일경제 증권",
    "lang": "ko",
@@ -263,6 +538,50 @@
    "published": "2026-12-24 17:11 KST",
    "url": "https://www.mk.co.kr/news/stock/12241903",
    "summary": "키움증권은 24일 롯데칠성이 내년 국제 유가와 알루미늄 가격 안정에 따른 원가 부담 완화에 힘입어 두 자릿수 영업이익 증가율을 기록할 것으로 전망했다. 목표주가 16만원과 투자의견..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "\"암 조직검사 결과 하루 만에\"…31년 만에 상급종합병원 된 분당차병원의 비결",
+   "source": "한국경제 IT",
+   "lang": "ko",
+   "section": "ai",
+   "published": "2026-12-24 17:00 KST",
+   "url": "https://www.hankyung.com/article/202612241205i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "외국인 던지고 기관 받았다…코스피 좌우하는 수급의 힘",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-24 17:00 KST",
+   "url": "https://www.hankyung.com/article/202612241062i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "'Isolating' but 'hopeful': Making the most of Christmas without a job",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-24 16:51 KST",
+   "url": "https://www.bbc.co.uk/news/articles/cr62p6vgvjyxo?at_medium=RSS&at_campaign=rss",
+   "summary": "Christmas comes with new challenges and opportunities for young people not in employment or education.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "이부진 94억·곽동신 69억 손실…자사주 투자, 회장님도 물렸다",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-24 16:41 KST",
+   "url": "https://www.hankyung.com/article/202612241125i",
+   "summary": "",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -278,6 +597,61 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "다임바이오, 릴리와 손잡고 알츠하이머 신약 美 임상 추진",
+   "source": "한국경제 IT",
+   "lang": "ko",
+   "section": "ai",
+   "published": "2026-12-24 16:19 KST",
+   "url": "https://www.hankyung.com/article/202612241107i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "HEM파마, 암웨이와 개발한 유산균 美 첫 수출…올해 수주 145억",
+   "source": "한국경제 IT",
+   "lang": "ko",
+   "section": "ai",
+   "published": "2026-12-24 16:16 KST",
+   "url": "https://www.hankyung.com/article/202612241104i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Isabel Schnabel: Interview with Frankfurter Allgemeine Zeitung",
+   "source": "ECB press",
+   "lang": "en",
+   "section": "policy",
+   "published": "2026-12-24 16:00 KST",
+   "url": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261224~e2c981aef6.en.html",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "source": "CNBC top news",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-24 15:41 KST",
+   "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "U.S. and China Extend Trade Truce to July",
+   "source": "NYT Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-24 15:37 KST",
+   "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+   "summary": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "“주식창 열었다가 조용히 배달앱 닫았습니다”…석 달째 꺾이는 소비심리",
    "source": "매일경제 경제",
    "lang": "ko",
@@ -289,6 +663,17 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "Almost four out of 10 pints are short measures",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-24 15:25 KST",
+   "url": "https://www.bbc.co.uk/news/articles/cq8jj7497jw9o?at_medium=RSS&at_campaign=rss",
+   "summary": "Some customers were found to be missing out on up to 70p worth of beer per pint, a council says.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "[칼럼] 3분 진료실의 어긋난 신호를 맞추는 법",
    "source": "청년의사",
    "lang": "ko",
@@ -296,6 +681,17 @@
    "published": "2026-12-24 15:23 KST",
    "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045689",
    "summary": "외래 진료실 문이 열리고 닫히는 짧은 시간 동안, 의사와 환자는 각기 다른 구조적 부담을 안고 마주 앉는다. 환자는 자신의 몸 상태를 가장 잘 알지만, 낯선 공간과 시간 압박 앞에서 \"이런 사소한 걸 말해도 될까\"라며 스스로 말을 검열한다. 의사는 병력을 파악하고 처방을 내리며 방어적 기록까지 남겨야 하는 환경 속에서, 의학적 불확실성이나 치료 대안별 트레이드오프를 충분히 풀어내지 못한 채 단정적이고 짧은 통보로 진료를 마무리하기 쉽다.이처럼 진료실에서 반복되는 의사-환자 소통의 간극은 개인의 공감 능력이나 태도 부족에서 비롯되지",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Record numbers juggling two jobs, university says",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-24 15:22 KST",
+   "url": "https://www.bbc.co.uk/news/articles/c9gkk75zevkko?at_medium=RSS&at_campaign=rss",
+   "summary": "Research suggests more people than ever are taking on two jobs to sustain reasonable living costs.",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -333,6 +729,17 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "Foodbank welcomes Christmas vouchers to help families",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-24 15:13 KST",
+   "url": "https://www.bbc.co.uk/news/articles/cxr554yl58nzo?at_medium=RSS&at_campaign=rss",
+   "summary": "North Tyneside families can apply for £50 vouchers to help with the cost of food over Christmas.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "\"환자복·침구류 관리 기준 강화해야\"…의료기관 감염관리 부담 '과제'",
    "source": "청년의사",
    "lang": "ko",
@@ -355,6 +762,17 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+   "source": "CNBC top news",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-24 15:07 KST",
+   "url": "https://www.cnbc.com/2026/12/24/rosebank-oil-field-uk-approval-north-sea.html",
+   "summary": "Rosebank oil field in the North Sea has become a test of how governments balance the economy and climate change.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "심평원, 약제 업무 이원화…신약·산정약제 분리 전망",
    "source": "히트뉴스",
    "lang": "ko",
@@ -362,50 +780,6 @@
    "published": "2026-12-24 15:07 KST",
    "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81663",
    "summary": "[히트뉴스=이현주 기자] 건강보험심사평가원이 약제 관련 업무를 신약과 산정약제 중심으로 이원화하는 조직개편이 단행된다. 약제관리실의 신약등재 및 항암제 급여기준 업무는 희귀·중증질환성과평가실로 이관될 전망이다.관련 업계에 따르면 심평원은 지난 22일 이사회를 열고 건강보험혁신센터 산하 희귀·중증질환성과평가실(TF)을 보험수가상임이사 소관으로 옮기고 약제관리실과 업무를 재조정하는 방안을 결정했다. 현재 약제관리실은 △약제 급여 결정 및 조정 △급여기준 설정과 관리 △기등재 의약품 목록정비 및 재평가 △위험분담제 운영 등 약제 급여 전",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "앤트로픽 AI, 자기들끼리 '수천만건' 떠들고 지시…인간은 버겁다",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 15:06 KST",
-   "url": "https://www.mt.co.kr/world/2026/12/24/2026122414000445023",
-   "summary": "하루 레딧 댓글급 대화·에이전트 간 지시 45%로 급증…인간 통제 한계 우려 AI 업계 \"통제 불능 커질라\" 규제 촉구 '클로드' 개발사인 미 인공지능(AI) 기업 앤트로픽에서 AI 에이전트들이 하루 수천만 건씩 대화하며 인간 연구자들보다 더 빠르게 협업 중인 걸로 나타났다. 앤트로픽의 연구개발(R&D) 업무도 절반가량 AI가 주도하는 가운데 인간 통제를 결국 벗어날 수 있단 우려가 나온다. 월스트리트저널(WSJ)은 23일(현지시간) 앤트로픽 AI 에이전트들의 규모와 작업 속도가 인간 연구자들 감독 능력을 앞서고 있다고 보도했다. 비영리 AI 평가기관 METR이 앤트로픽에 연구자를 파견해 조사한 결과다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "\"첫 등굣길에 언어 장벽 없게\" 전남광주교육청, 다문화 취학 지원 총력",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 15:06 KST",
-   "url": "https://www.mt.co.kr/policy/2026/12/24/2026122414521999234",
-   "summary": "외국 국적 아동 242명에 '13개국어' 초등 입학 안내문 발송…안정적 학교생활 지원 전남광주교육청과 전남광주시가 정보 부족과 언어 장벽으로 초등학교 입학 기회를 놓치는 외국 국적 아동이 없도록 손을 맞잡았다. 전남광주교육청은 24일 전남광주시와 협력해 2027학년도 초등학교 입학 대상 외국 국적 아동의 보호자를 대상으로 취학 절차를 안내한다고 밝혔다. 양 기관은 지난달 25일 영암군에서 열린 다문화교육 유관기관 협의회에서 해당 사업을 협력 사례로 소개하고 추진 현황을 공유했다. 현행법상 외국 국적 아동은 주민등록이 없어 취학 통지 대상에서 제외되지만, '초·중등교육법 시행령' 제19조에 따라 보호자가 거주지 학구의 초등학교에 직접 입학을 신청할 수 있다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "치매 노인 찾으러 갔다가…야산서 숨진 여고생 발견 '수사 착수'",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 15:06 KST",
-   "url": "https://www.mt.co.kr/society/2026/12/24/2026122415035062970",
-   "summary": "충북 청주에서 실종된 치매 노인을 수색하던 경찰이 숨진 여고생을 발견해 수사에 나섰다. 24일 뉴스1에 따르면 이날 오전 2시50분쯤 청주시 서원구의 한 야산에서 10대 여고생 A양이 숨진 채 발견됐다. 당시 경찰은 치매 노인이 실종됐다는 신고를 받고 일대를 수색하던 중 A양을 발견했다. 발견 당시 A양의 몸에는 상처가 있었던 것으로 전해졌다. 조사 결과 A양은 전날 오후 5시쯤 집을 나서 홀로 야산으로 향한 것으로 파악됐다. A양에 대한 별도의 실종 신고는 접수되지 않은 상태였다. 경찰은 현재까지 범죄 혐의점은 없는 것으로 보고 있다. 경찰은 국립과학수사연구원에 부검을 의뢰하는 한편 모든 가능성을 열어두고 정확한 사망 원인과 경위를 조사할 방침이다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "\"신혼부부에 시세보다 40% 싸게\"…SH, 미리내집 86가구 공급",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 15:06 KST",
-   "url": "https://www.mt.co.kr/estate/2026/12/24/2026122414501618891",
-   "summary": "서울주택도시개발공사(SH)가 신혼부부 등에게 주변 시세보다 30~40% 저렴한 임대료로 거주할 수 있는 '일반주택형 미리내집' 86가구를 공급한다. SH는 올해 제2차 일반주택형 미리내집(신혼·신생아 매입임대주택Ⅱ) 입주자를 모집한다고 24일 밝혔다. 신규 공급 55가구와 기존 공실 31가구 등 총 86가구로, 시세의 60~70% 수준 임대료로 공급한다. 일반주택형 미리내집은 SH가 매입한 주택을 무주택 신혼부부와 예비 신혼부부, 혼인 가구, 신생아 가구, 한부모가족 등에 저렴하게 임대하는 공공임대주택이다. 입주자가 거주 중 자녀를 출산하면 10년 거주 후 장기전세주택Ⅱ으로 우선 이주할 수 있는 신청 기회도 제공한다....",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -421,68 +795,13 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "시흥도시공사, 직원 처우 예산 삭감 논란…내년 추경서 복원될까",
-   "source": "머니투데이",
+   "title": "당뇨병에서도 'GLP-1 천하' 재확인…인슐린보다 우선 권고",
+   "source": "히트뉴스",
    "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 15:04 KST",
-   "url": "https://www.mt.co.kr/policy/2026/12/24/2026122414484488950",
-   "summary": "자체평가급 삭감 반발…내년 추경 반영 촉구 노조, 시시의회에 예산 반영 촉구…우선 반영 협조 답변에도 실제 편성이 관건 경기 시흥도시공사 직원들의 급여성 예산이 시흥시의회 심의 과정에서 삭감되자 공사 노동조합이 예산 복원을 요구하며 대응에 나섰다. 24일 시흥도시공사에 따르면 공사 노동조합은 지난 21일 시흥시의회 본회의에 앞서 시의회 의장과 부의장 등을 만나 예산 삭감의 문제점을 전달하고 관련 예산 반영을 요구했다. 노조가 문제 삼은 것은 예산결산특별위원회 심의 과정에서 이뤄진 자체평가급 예산 전액 삭감이다. 노조는 소관 상임위원회에서는 별다른 이견 없이 통과된 예산이 예결특위에서 삭감됐다며, 심의 과정과 결정의 적정성에 의문을 제기했다. 특히 서명범 예결위원장의 독단적인 결정으로 삭감이 강행됐다고 주장했다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "韓国の革新型製薬企業、57社に拡大 10社を新規認証",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 15:03 KST",
-   "url": "https://biz.chosun.com/jp/jp-science/2026/12/24/GMAXOAWJFNEXHD55EW5LS3SCOM/",
-   "summary": "韓国政府は14年ぶりに革新型製薬企業認証制度を全面的に見直してから初めて、新規認証の結果を公表した。##大熊製薬##とサムスンバイオエピス（##サムスンエピスホールディングス##）、##Chong Kun Dang pharmaceutical##など10社が新たに認証を受け、革新型製薬企業は計57社に増えた。韓国政府は研究開発への投資余力がまだ不足している有望なバイオベンチャー向けに、別途指定制度の導入も進める。 韓国保健福祉省は製薬産業育成・支援委員会の審議・議決を経て、10社を革新型製薬企業に新規認証し、24日に告示したと発表した。今回の認証により、従来47社だった革新型製薬企業は計57社に拡大した。新規認証企業の有効期間は2026年12月24日から2029年12月23日までの3年間だ。 新規認証企業は一般の製薬企業8社と外資系製薬企業2社だ。一般の製薬企業には大熊製薬、サムスンバイオエピス、##Samjin Pharmaceutical##、##一洋薬品##、Chong Kun Dang pharmaceutical、##韓国ユナイテッド製薬##、##ヒューオンス##、##JW",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "혁신형 제약기업 57곳으로 확대…대웅·삼성바이오에피스 등 10곳 신규 인증",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 15:03 KST",
-   "url": "https://biz.chosun.com/science-chosun/bio/2026/12/24/T4I2ZXMNKFEOPAHTDJKZZCDCSE/",
-   "summary": "정부가 14년 만에 혁신형 제약기업 인증제도를 전면 개편한 뒤 첫 신규 인증 결과를 내놨다. ##대웅제약##과 삼성바이오에피스(##삼성에피스홀딩스##), ##종근당## 등 10개 기업이 새롭게 인증을 받으면서 혁신형 제약기업은 총 57곳으로 늘었다. 정부는 연구개발 투자 여력이 아직 부족한 유망 바이오벤처를 위한 별도 지정제도 도입도 추진한다. 보건복지부는 제약산업 육성·지원 위원회의 심의·의결을 거쳐 10개 기업을 혁신형 제약기업으로 신규 인증하고 24일 고시했다고 밝혔다. 이번 인증으로 기존 47개사였던 혁신형 제약기업은 총 57개사로 확대됐다. 신규 인증 기업의 유효기간은 2026년 12월 24일부터 2029년 12월 23일까지 3년이다. 신규 인증 기업은 일반 제약기업 8곳과 외국계 제약기업 2곳이다. 일반 제약기업에는 대웅제약, 삼성바이오에피스, ##삼진제약##, ##일양약품##, 종근당, ##한국유나이티드제약##, ##휴온스##, ##JW중외제약##이 포함됐다. 외국계 기",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "米SEC、Anthropicに「超知能」の用語使用迫る",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 15:03 KST",
-   "url": "https://biz.chosun.com/jp/jp-it/2026/12/24/3FSPQZSHXBFVVIQGBYOH7BZ4LE/",
-   "summary": "米証券取引委員会（SEC）が新規株式公開（IPO）を進めていたAnthropicに対し、人工知能（AI）の代わりにドナルド・トランプ米大統領が好む「超知能（SI・Super Intelligence）」という用語を使うよう圧力をかけていたことが明らかになった。 23日（現地時間）、米紙ワシントン・ポスト（WP）が新たに公開されたSECの書簡を引用して報じた。SECの企業金融局は先月6日、Anthropicのダリオ・アモデイ最高経営責任者（CEO）に宛てた書簡で、目論見書に「超知能」という用語を反映しなければ、投資家に混乱を招く恐れがあると指摘した。 当時、Anthropicが目論見書でSIを「システム統合（System Integration）」の略語として使っていた点も問題視した。SECはAnthropicと顧客企業が米政府機関と結んでいる関係も考慮する必要があると言及した。 Anthropicはその後、目論見書を修正して「超知能」と「SI」という表現を数十回追加し、AIと同じ意味で混用すると明記した。 これに先立ち、トランプ大統領は9月、連邦行政機関が公式文書などでAIの代わりに超",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "美당국, 앤트로픽에 AI 대신 트럼프식 ‘SI’ 표현 사용 압박",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 15:03 KST",
-   "url": "https://biz.chosun.com/it-science/ict/2026/12/24/DYTGAGDO7ZFABHTJ3MX2BDVND4/",
-   "summary": "미국 증권거래위원회(SEC)가 기업공개(IPO)를 추진 중이던 앤트로픽에 인공지능(AI) 대신 도널드 트럼프 미국 대통령이 선호하는 ‘초지능(SI·Super Intelligence)’이라는 용어를 사용하도록 압박한 것으로 드러났다. 23일(현지시각) 워싱턴포스트(WP)는 새로 공개된 SEC 서한을 인용해 이같이 보도했다. SEC 기업금융국은 지난달 6일 다리오 아모데이 앤트로픽 최고경영자(CEO)에게 보낸 서한에서 투자설명서에 ‘초지능’이라는 용어를 반영하지 않을 경우 투자자들에게 혼란을 줄 수 있다고 지적했다. 당시 앤트로픽이 투자설명서에서 SI를 ‘시스템 통합(System Integration)’의 약어로 사용한 점도 문제 삼았다. SEC는 앤트로픽과 고객사들이 미국 정부 기관과 맺고 있는 관계도 고려할 필요가 있다고 언급했다. 앤트로픽은 이후 투자설명서를 수정해 ‘초지능’과 ‘SI’라는 표현을 수십 차례 추가하고 AI와 같은 의미로 혼용한다고 명시했다. 앞서 트럼프 대통령은 지",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "[MM] 미래에셋·브레인 국민성장펀드 자펀드, 넥스플렉스 CB 300억 투자 검토",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 15:03 KST",
-   "url": "https://biz.chosun.com/moneymove/mindustry/2026/12/24/CAILDSTY3ZFCPFFVPB2MIAW7RI/",
-   "summary": "미래에셋벤처투자와 브레인자산운용이 운용하는 국민성장펀드 자펀드가 연성동박적층판(FCCL) 제조업체 넥스플렉스 인수 거래 참여를 검토한다. 사모펀드(PEF) 운용사 부산에쿼티파트너스가 넥스플렉스 인수를 위해 설립한 특수목적회사(SPC) 비이피고진이 발행하는 300억원 규모의 담보부 전환사채(CB) 인수하는 방식이다. 24일 투자은행(IB) 업계에 따르면 미래에셋브레인국민성장 제1호 사모투자합자회사는 비이피고진의 담보부 CB에 300억원을 출자하는 방안을 들여다보고 있다. 미래에셋브레인국민성장 제1호 사모투자합자회사는 미래에셋벤처투자와 브레인자산운용이 공동 운용하며 국민성장펀드 출자사업을 통해 결성된 자펀드다. 부산에쿼티파트너스는 지난달 MBK파트너스와 넥스플렉스 경영권 지분 83.13%를 6900억원에 인수하는 내용의 주식매매계약(SPA)을 체결했다. 인수대금 가운데 300억원을 미래에셋·브레인 펀드를 통해 마련할 계획인 것으로 전해졌다. 나머지 4500억원은 인수금융, 보통주 출자금",
+   "section": "bio",
+   "published": "2026-12-24 15:06 KST",
+   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81992",
+   "summary": "[히트뉴스=최선 기자] 미국당뇨병학회(ADA)가 당뇨병 약물치료의 중심축을 글루카곤유사펩타이드1(GLP-1) 계열로 더욱 끌어당겼다. 혈당 조절을 최우선으로 삼았던 기존 치료 접근에서 벗어나 체중감량과 심혈관·신장 보호, 간질환 개선까지 아우르는 심대사질환 통합 관리 전략을 구체화하면서다. 특히 중증 고혈당이 없는 제2형 당뇨병 환자에게 인슐린보다 GLP-1 수용체 작용제(GLP-1 RA)를 우선하도록 명시하고, 비만 동반 환자에게는 노보 노디스크제약의 세마글루타이드(오젬픽)와 한국릴리의 터제파타이드(마운자로)를 선호 약제로 제시했",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -498,72 +817,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "IMM Holdings to open Jeonju office to strengthen ties with institutional investors",
-   "source": "Korea Times business",
-   "lang": "en",
-   "section": "korea",
-   "published": "2026-12-24 15:02 KST",
-   "url": "https://www.koreatimes.co.kr/business/companies/20261224/imm-holdings-to-open-jeonju-office-to-strengthen-ties-with-institutional-investors?utm_source=rss",
-   "summary": "IMM Holdings will establish a regional presence in Jeonju, North Jeolla Province, as part of efforts to enhance services for institutional investors and contribute to the development of the local financial ecosystem, the firm said Thursday. The new office, scheduled to open on Jan. 6 near the headquarters of the National Pension Service (NPS), will provide a dedicated channel for regular engagement with pension funds, mutual aid associations and other institutional investors. IMM Holdings is a h",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "GTA6, Pokemon lead KREAM resale trends in second half of 2026",
-   "source": "Korea Times business",
-   "lang": "en",
-   "section": "korea",
-   "published": "2026-12-24 15:02 KST",
-   "url": "https://www.koreatimes.co.kr/business/companies/20261224/gta6-pokemon-lead-kream-resale-trends-in-second-half-of-2026?utm_source=rss",
-   "summary": "Pokemon trading cards drove sales on Korean resale platform KREAM in the second half of 2026, with their transaction value reaching 217 times that of the first half, the company said Thursday. KREAM, an affiliate of internet giant Naver, lets users buy and sell limited-edition sneakers, collectibles and other goods. Its semiannual report is based on transactions from July 1 to Nov. 4. Three of the five most-traded products released in the second half were Pokemon card items. A Japanese-language ",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "NH Financial taps FSS senior deputy governor as chairman, reappoints bank chief",
-   "source": "Korea Times business",
-   "lang": "en",
-   "section": "korea",
-   "published": "2026-12-24 15:02 KST",
-   "url": "https://www.koreatimes.co.kr/business/banking-finance/20261224/nh-financial-taps-fss-senior-deputy-governor-as-chairman-reappoints-bank-chief?utm_source=rss",
-   "summary": "NH NongHyup Financial Group has tapped Lee Se-hoon, a senior deputy governor at the Financial Supervisory Service (FSS), as its next chairman, while recommending incumbent NH NongHyup Bank CEO Kang Tae-young for a second term, the group said Thursday. The group's executive candidate recommendation committee selected Lee as its chairman nominee the previous day after interviewing three candidates, including incumbent Chairman Lee Chan-woo and former Korea Housing Finance Corp. President Choi Jun-",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Personal info of nearly 60,000 loan brokers leaked",
-   "source": "Korea Times business",
-   "lang": "en",
-   "section": "korea",
-   "published": "2026-12-24 15:02 KST",
-   "url": "https://www.koreatimes.co.kr/business/20261224/personal-info-of-nearly-60000-loan-brokers-leaked?utm_source=rss",
-   "summary": "Personal data of nearly 60,000 loan brokers has been leaked, a trade association said Thursday. According to the Korea Federation of Banks, the breached information included names, personal identification numbers, phone numbers and other sensitive details. The association said it will find any loopholes in its network systems and draw up measures to prevent similar cases from occurring. Earlier, several financial firms, including Hana Bank, KB Kookmin Bank and Shinhan Bank, suffered back-to-back",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "KakaoMap pilots real-time bus tracking service for year-end holiday season",
-   "source": "Korea Times business",
-   "lang": "en",
-   "section": "korea",
-   "published": "2026-12-24 15:02 KST",
-   "url": "https://www.koreatimes.co.kr/business/companies/20261224/kakaomap-pilots-real-time-bus-tracking-service-for-year-end-holiday-season?utm_source=rss",
-   "summary": "KakaoMap, Kakao's location-based platform, began piloting its ultraprecise bus tracking service in Seoul on Thursday to improve public transportation convenience during the year-end holiday season, when downtown areas are expected to draw larger crowds for Christmas celebrations and New Year's Eve events. The pilot will run through Jan. 4. This marks the second trial of the service, following an initial pilot in March that was introduced as part of emergency measures to improve transportation ef",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "합천군, 경남 첫 '청년기금' 설치…2030년까지 20억 조성",
-   "source": "연합뉴스 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 15:00 KST",
-   "url": "https://www.yna.co.kr/view/AKR20261224110200052",
-   "summary": "(합천=연합뉴스) 김동민 기자 = 경남 합천군은 도내 18개 시군 가운데 처음으로 '청년기금'을 설치해 청년정책의 안정적인 재원 마련에 나선다고...",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
    "source": "CNBC top news",
    "lang": "en",
@@ -575,90 +828,13 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "Community spirit helps people in need at Christmas",
-   "source": "BBC Business",
-   "lang": "en",
-   "section": "macro",
-   "published": "2026-12-24 14:58 KST",
-   "url": "https://www.bbc.co.uk/news/articles/c6y9949lz2w7o?at_medium=RSS&at_campaign=rss",
-   "summary": "Volunteers and organisations in Handsworth share meals, gifts and festive support with people in need.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "[게시판] 백승열 음저협 사무처장, 행정안전부 장관 표창",
-   "source": "연합뉴스 경제",
+   "title": "루닛, 백승욱 의장·서범석 대표 312억원 블록딜 추진에 급락",
+   "source": "한국경제 IT",
    "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 14:57 KST",
-   "url": "https://www.yna.co.kr/view/AKR20261224110500005",
-   "summary": "▲ 한국음악저작권협회(음저협)는 백승열 사무처장이 24일 국회 의원회관 제2소회의실에서 열린 '직능인 보호법 제정 선포식 및 직능인 공로 표창 ...",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "본그룹 \"랜섬웨어 공격 관련 개인정보 유출 없음 확인\"",
-   "source": "연합뉴스 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 14:54 KST",
-   "url": "https://www.yna.co.kr/view/AKR20261224109900030",
-   "summary": "(서울=연합뉴스) 한주홍 기자 = 본죽과 본도시락 등을 운영하는 한식 프랜차이즈 기업 본그룹은 12일 발생한 랜섬웨어 공격과 관련해 개인정보가 ...",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "한국거래소, 제53보병사단에 장병 위문금 3000만원 전달",
-   "source": "한국경제 증권",
-   "lang": "ko",
-   "section": "markets",
-   "published": "2026-12-24 14:49 KST",
-   "url": "https://www.hankyung.com/article/2026122408766",
+   "section": "ai",
+   "published": "2026-12-24 14:48 KST",
+   "url": "https://www.hankyung.com/article/202612240843i",
    "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "전남광주 소비자심리지수 6월이후 하락…이달 '100' 무너져",
-   "source": "연합뉴스 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 14:49 KST",
-   "url": "https://www.yna.co.kr/view/AKR20261224105500054",
-   "summary": "(전남광주=연합뉴스) 전승현 기자 = 전남광주 소비자심리지수가 6월 이후 전반적인 하락 기조를 보였다.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "거래소, 21개 증권사와 파생상품 시장조성계약",
-   "source": "한국경제 증권",
-   "lang": "ko",
-   "section": "markets",
-   "published": "2026-12-24 14:49 KST",
-   "url": "https://www.hankyung.com/article/2026122408746",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "[연합뉴스 이 시각 헤드라인] - 14:30",
-   "source": "연합뉴스 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 14:30 KST",
-   "url": "https://www.yna.co.kr/view/AKR20261224100200011",
-   "summary": "■ 윤석열, 김건희 이어 '명태균 여론조사 무상수수' 무죄 확정",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "US and China agree 6-month extension to trade truce",
-   "source": "FT home",
-   "lang": "en",
-   "section": "macro",
-   "published": "2026-12-24 14:28 KST",
-   "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
-   "summary": "Treasury secretary Scott Bessent says two nations agree to move Busan Agreement expiration to July",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -674,78 +850,12 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "[오후시황] 기관 1.1兆 순매수로 떠받친 코스피…5300선 뚫을까",
-   "source": "한국경제 증권",
-   "lang": "ko",
-   "section": "markets",
-   "published": "2026-12-24 14:25 KST",
-   "url": "https://www.hankyung.com/article/202612240733i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "AI 시대에 웬 원숭이?…마리당 3800만원, 월가가 눈독 들인 투자처",
-   "source": "한국경제 증권",
-   "lang": "ko",
-   "section": "markets",
-   "published": "2026-12-24 14:25 KST",
-   "url": "https://www.hankyung.com/article/202612240144i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "\"AI가 칩까지 설계\"…삼전닉스 '장기계약' 흔들리나 [빈난새의 빈틈없이 마켓]",
-   "source": "한국경제 증권",
-   "lang": "ko",
-   "section": "markets",
-   "published": "2026-12-24 14:22 KST",
-   "url": "https://www.hankyung.com/article/202612240098i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-   "source": "CNBC top news",
-   "lang": "en",
-   "section": "markets",
-   "published": "2026-12-24 14:17 KST",
-   "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
-   "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "전화 한 통이면 AI 쓸 수 있다…한국 '역발상'에 외신도 깜짝",
-   "source": "한국경제 IT",
-   "lang": "ko",
-   "section": "ai",
-   "published": "2026-12-24 14:13 KST",
-   "url": "https://www.hankyung.com/article/202612240349g",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "묶는 네이버 vs 쪼개는 카카오…엇갈린 'AI 생존법' [정지은의 테크킥]",
-   "source": "한국경제 IT",
-   "lang": "ko",
-   "section": "ai",
-   "published": "2026-12-24 14:03 KST",
-   "url": "https://www.hankyung.com/article/202612249270i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "The SpaceX moonshot | FT Film",
    "source": "FT home",
    "lang": "en",
    "section": "macro",
    "published": "2026-12-24 14:01 KST",
-   "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1",
+   "url": "https://www.ft.com/content/1e85e63f-dc8c-40a4-b47d-76f3ce231ca1?syn-25a6b1a6=1",
    "summary": "SpaceX’s $1.8tn IPO: can Musk deliver?",
    "text": "",
    "text_status": "not_fetched"
@@ -784,13 +894,13 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "[포토] \"지역균형발전 아닌 정치적 나눠 먹기\"…중앙회 이전 반대하는 노조원들",
-   "source": "한국경제 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 13:58 KST",
-   "url": "https://www.hankyung.com/article/202612240651i",
-   "summary": "",
+   "title": "Democrats acquire the ‘Jesus-speak secret sauce’",
+   "source": "FT home",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-24 14:00 KST",
+   "url": "https://www.ft.com/content/23cfee43-bc69-4a78-bbef-f0524f6ad4a6?syn-25a6b1a6=1",
+   "summary": "Party’s popularity with Christians comes after decades of ceding the faith’s voters to Republicans",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -817,39 +927,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "진료는 1분, 약국에 처방전 전달까지 1시간…비대면진료 첫날",
-   "source": "한국경제 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 13:08 KST",
-   "url": "https://www.hankyung.com/article/202612240421i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "'비싸도 아이폰은 산다?'…블프에도 폰 안 팔리더니 '반전'",
-   "source": "한국경제 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 13:08 KST",
-   "url": "https://www.hankyung.com/article/202612240564g",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "두 달 만에 30만명 몰렸다…10대까지 사로잡은 교통카드",
-   "source": "한국경제 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 13:05 KST",
-   "url": "https://www.hankyung.com/article/202612240229i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
    "source": "BBC Business",
    "lang": "en",
@@ -857,28 +934,6 @@
    "published": "2026-12-24 12:20 KST",
    "url": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
    "summary": "The ruling ends the SK Group chairman's nine-year legal battle with his ex-wife.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
-   "source": "MarketWatch top stories",
-   "lang": "en",
-   "section": "markets",
-   "published": "2026-12-24 11:52 KST",
-   "url": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
-   "summary": "As a new Congress prepares to take over, the OpenAI CEO outlined his vision for a federal agency that “will have to place limits on how smart AI can be relative to people.”",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "은행연합회 해킹…대출모집인 5만9000여명 개인정보 유출",
-   "source": "한국경제 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-24 11:51 KST",
-   "url": "https://www.hankyung.com/article/2026122404877",
-   "summary": "",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -894,61 +949,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "메드팩토, JP모건 헬스케어 참가…골질환·항암 신약 사업화 논의",
-   "source": "한국경제 IT",
-   "lang": "ko",
-   "section": "ai",
-   "published": "2026-12-24 10:50 KST",
-   "url": "https://www.hankyung.com/article/202612240317i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "샤페론, 아토피·안구건조증 신약 후보물질 일본 특허 등록 결정",
-   "source": "한국경제 IT",
-   "lang": "ko",
-   "section": "ai",
-   "published": "2026-12-24 10:48 KST",
-   "url": "https://www.hankyung.com/article/202612240307i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "source": "MarketWatch top stories",
-   "lang": "en",
-   "section": "markets",
-   "published": "2026-12-24 09:45 KST",
-   "url": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "summary": "“Her employer does not offer any retirement plan.”",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "source": "MarketWatch top stories",
-   "lang": "en",
-   "section": "markets",
-   "published": "2026-12-24 09:45 KST",
-   "url": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "summary": "“I have no other income beyond Social Security, which I started receiving at 62.”",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-   "source": "CNBC top news",
-   "lang": "en",
-   "section": "markets",
-   "published": "2026-12-24 09:40 KST",
-   "url": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-   "summary": "Bitmine is down about 51% this year, while ether is down 48%.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
    "source": "CNBC top news",
    "lang": "en",
@@ -960,10 +960,21 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-   "source": "CNBC top news",
-   "lang": "en",
+   "title": "회계사 수습 대란·AI 전환·감리주기 단축…올해 회계업계 10대 뉴스",
+   "source": "매일경제 증권",
+   "lang": "ko",
    "section": "markets",
+   "published": "2026-12-24 09:17 KST",
+   "url": "https://www.mk.co.kr/news/stock/12241801",
+   "summary": "한공회, 언론보도 7000여건 분석 회계부정 신고포상금 상한 폐지 중견 회계법인 대형사 감사 허용도 포함 올해의 인물엔 이승환 삼일 부대표공인회계사 시험 합격자들이 실무수습처를 구..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+   "source": "CNBC technology",
+   "lang": "en",
+   "section": "ai",
    "published": "2026-12-24 08:58 KST",
    "url": "https://www.cnbc.com/2026/12/24/inside-india-meta-openai-children-restriction.html",
    "summary": "Experts have warned that the proposed guidelines could be aligned with the Digital Personal Data Protection Act's penalties for children's data.",
@@ -982,17 +993,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "U.S. and China Extend Trade Truce to July",
-   "source": "NYT Business",
-   "lang": "en",
-   "section": "macro",
-   "published": "2026-12-24 07:40 KST",
-   "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-   "summary": "The Trump administration said it had agreed with Beijing to add six months, which could forestall potential Chinese retaliation against new U.S. curbs on chips.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "“중앙은행 독립 지켜라”…‘세종 이전’ 결정에 한은 노조, 삭발하고 청와대 행진",
    "source": "매일경제 경제",
    "lang": "ko",
@@ -1000,6 +1000,17 @@
    "published": "2026-12-24 07:28 KST",
    "url": "https://www.mk.co.kr/news/economy/12241757",
    "summary": "노조 추산 1000명 삭발식 이어 청와대까지 1시간20분 야간 행진 “상의 한마디 없었다” 반발 한은법 개정 필요해 향후 진통 예고한국은행 직원들이 정부의 본점 세종 이전 계획에 ..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "source": "CNBC top news",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-24 07:19 KST",
+   "url": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "summary": "Winners in the first farm bill since 2018 include ethanol, U.S. beef producers and SNAP food assistance recipients.",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -1026,35 +1037,24 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
-   "source": "MarketWatch top stories",
+   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "source": "CNBC top news",
    "lang": "en",
    "section": "markets",
-   "published": "2026-12-24 07:13 KST",
-   "url": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
-   "summary": "A five-year farm bill signed into law by President Donald Trump looks likely to help grocery chains and other food retailers, as it delays a plan to push more of the Supplemental Nutrition Assistance Program’s costs onto states.",
+   "published": "2026-12-24 07:12 KST",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "summary": "The U.S. and China agreed to extend their trade truce through July 10, as President Donald Trump weighs legislation tightening AI chip export controls.",
    "text": "",
    "text_status": "not_fetched"
   },
   {
-   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
-   "source": "MarketWatch top stories",
-   "lang": "en",
-   "section": "markets",
-   "published": "2026-12-24 07:03 KST",
-   "url": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "summary": "China is reportedly threatening to curb its rare-earth sales in the wake of Washington’s move to restrict chip exports.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
-   "source": "NYT Business",
-   "lang": "en",
-   "section": "macro",
-   "published": "2026-12-24 07:02 KST",
-   "url": "https://www.nytimes.com/2026/12/23/business/spacex-starlink-ukraine-drones.html",
-   "summary": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
+   "title": "하나금융, ‘3총괄’ 체제 도입…이호성 행장, 지주 부회장으로 시너지총괄 맡는다",
+   "source": "매일경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-24 06:08 KST",
+   "url": "https://www.mk.co.kr/news/economy/12241720",
+   "summary": "미래사업·생산적금융·시너지총괄 이은형·강성묵·이호성 3부회장 체제로 시너지총괄 아래 그룹손님본부 신설하나금융그룹이 사업 부문을 미래사업·생산적금융·시너지 등 ‘3총괄’ 체제로 재편..",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -1077,6 +1077,17 @@
    "published": "2026-12-24 05:34 KST",
    "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
    "summary": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era",
+   "source": "NYT Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-24 05:23 KST",
+   "url": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html",
+   "summary": "He was an auteur with an accountant’s temperament, a filmmaker Warner Bros. could afford to bet on over the long haul, giving him creative latitude.",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -1169,13 +1180,13 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "Christmas hamper scheme marks 15th anniversary",
-   "source": "BBC Business",
+   "title": "How the U.S. Blockade Has Crushed Iran’s Oil Exports",
+   "source": "NYT Business",
    "lang": "en",
    "section": "macro",
-   "published": "2026-12-24 02:15 KST",
-   "url": "https://www.bbc.co.uk/news/articles/c94ggrnglrp7o?at_medium=RSS&at_campaign=rss",
-   "summary": "Muslim and Christian women come together to pack and deliver Christmas hampers.",
+   "published": "2026-12-24 02:22 KST",
+   "url": "https://www.nytimes.com/2026/12/23/business/iran-oil-exports-blockade.html",
+   "summary": "U.S. efforts have stopped almost all of Iran’s crude sales, choking off billions of dollars, but Iran still has managed to get out a small amount of fuel products.",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -1286,28 +1297,6 @@
    "published": "2026-12-24 00:28 KST",
    "url": "https://www.statnews.com/pharmalot/2026/12/23/italian-regulator-finds-novartis-genentech-samsung-biogen-violated-antitrust-rules/?utm_campaign=rss",
    "summary": "Italian regulators found that four drugmakers reached illegal agreements to divide the U.S. and European markets for eye medications.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-   "source": "CNBC economy",
-   "lang": "en",
-   "section": "macro",
-   "published": "2026-12-24 00:16 KST",
-   "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html",
-   "summary": "Economists polled by Dow Jones expected November PCE inflation to be flat month over month but rise 3.7% year over year.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Pet owners given more information on vet costs as reforms kick in",
-   "source": "BBC Business",
-   "lang": "en",
-   "section": "macro",
-   "published": "2026-12-24 00:14 KST",
-   "url": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-   "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -1495,6 +1484,17 @@
    "published": "2026-12-23 20:06 KST",
    "url": "https://www.cnbc.com/2026/12/23/trump-ai-chip-exports-china-trade-war.html",
    "summary": "U.S. President Donald Trump has reportedly warned new legislation restricting the export of advanced AI chips to China could cause a \"large-scale trade war.\"",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Viatris' non-opioid painkiller Kladglo cleared in US",
+   "source": "pharmaphorum",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-23 20:06 KST",
+   "url": "https://pharmaphorum.com/news/viatris-non-opioid-painkiller-kladglo-cleared-us",
+   "summary": "Viatris' non-opioid painkiller Kladglo cleared in US Phil.Taylor Wed, 23/12/2026 - 11:06",
    "text": "",
    "text_status": "not_fetched"
   },
