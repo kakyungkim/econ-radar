@@ -1,0 +1,25 @@
+**2026-12-25 데일리 작성 완료.** 원고 형식과 공통 계약 검사를 모두 통과했습니다.
+
+| 생성 파일 | 크기 |
+|---|---:|
+| `vault/raw/news-2026-12-25.md` | 2,449바이트 |
+| `vault/analysis/market-2026-12-25.md` | 1,895바이트 |
+| `vault/analysis/company-2026-12-25.md` | 1,624바이트 |
+| `vault/daily/2026-12-25.md` | 14,655바이트 |
+
+기존 주제 노트 5개와 최근 7일 헤드라인, 데일리 인덱스도 갱신했습니다.
+
+**확인한 핵심 수치**
+- 비상금대출 한도 소진율 [62.4%](https://www.mk.co.kr/news/economy/12242696)
+- 관세청 개인정보 유출 추정 [약 86만 명](https://news.tf.co.kr/read/ptoday/2405637.htm)
+- 예금보험공사 합격자 [33명 중 6명 입사 포기](https://www.mk.co.kr/news/economy/12242691)
+- 국민연금 국내주식 상한 [전략적 24.8%](https://www.mk.co.kr/news/economy/12242659), [전술적 조정 포함 26.8%](https://www.mk.co.kr/news/stock/12242674)
+- 엑셀세라퓨틱스 [일반공모 24억 원, 제3자배정 40억 원](https://www.hitnews.co.kr/news/articleView.html?idxno=82035)
+
+**확인 불가 항목**은 개인정보 최종 유출 규모와 AI 사용 여부, 입사 포기 사유, 증자 실제 납입액, 일부 기관 원자료입니다. 원고에 확인 필요로 기록했습니다.
+
+date=2026-12-25
+provider=codex
+started_at=2026-12-25T13:41:32.170278+00:00
+finished_at=2026-12-25T13:46:42.001041+00:00
+returncode=0
