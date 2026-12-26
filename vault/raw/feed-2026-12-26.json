@@ -5,12 +5,12 @@
  "feeds": {
   "연합뉴스 경제": {
    "fetched": 120,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   },
   "한국경제 경제": {
    "fetched": 50,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   },
   "한국경제 IT": {
@@ -20,32 +20,32 @@
   },
   "한국경제 증권": {
    "fetched": 50,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   },
   "매일경제 경제": {
    "fetched": 50,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   },
   "매일경제 증권": {
    "fetched": 50,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   },
   "머니투데이": {
    "fetched": 100,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   },
   "조선비즈": {
    "fetched": 100,
-   "kept": 8,
+   "kept": 0,
    "error": ""
   },
   "Korea Times business": {
    "fetched": 1,
-   "kept": 1,
+   "kept": 0,
    "error": ""
   },
   "한국은행 보도자료": {
@@ -80,7 +80,7 @@
   },
   "CNBC technology": {
    "fetched": 30,
-   "kept": 0,
+   "kept": 1,
    "error": ""
   },
   "MarketWatch top stories": {
@@ -115,7 +115,7 @@
   },
   "BBC Business": {
    "fetched": 50,
-   "kept": 3,
+   "kept": 4,
    "error": ""
   },
   "NYT Business": {
@@ -170,7 +170,7 @@
   },
   "OncLive": {
    "fetched": 30,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   },
   "BioPharma Dive": {
@@ -201,6 +201,105 @@
  },
  "items": [
   {
+   "title": "[내일 날씨] 최저 -16도 '강추위' 계속…오후부터 전국 눈·비",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-26 18:00 KST",
+   "url": "https://www.mt.co.kr/society/2026/12/26/2026122617442642621",
+   "summary": "일요일인 내일(27일)은 아침 기온이 최저 -16도까지 떨어지는 등 강추위가 이어지겠다. 오후부터는 전국 곳곳에 눈이나 비가 내리겠다. 26일 기상청은 내일 아침 최저기온을 -16~-4도, 낮 최고기온을 -4~3도로 예보했다. 북서쪽에서 내려오는 찬 공기의 영향으로 평년보다 추운 날씨가 이어지는 가운데 아침 기온은 영하 10도 이상 떨어지는 곳이 있겠다. 중부지방과 전북내륙, 경북권내륙을 중심으론 낮 기온도 영하권에 들어 매우 춥겠다. 주요 도시별 예상 최저기온은 △서울 -12도 △인천 -12도 △강릉 -8도 △대전 -11도 △전주 -9도 △광주 -8도 △대구 -10도 △부산 -6도 △제주 1도다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "예보 노조, 공공기관 지방이전 관련 공개토론회 요청",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-26 17:46 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261226044200002",
+   "summary": "(서울=연합뉴스) 배영경 기자 = 예금보험공사 노동조합은 26일 정부의 2차 공공기관 지방 이전 계획과 관련해 이전 대상 기관 등이 참여하는 공...",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "두 달 만의 실전서 사발렌카와 풀세트 혈투... 세계 1위 리바키나 \"한국 팬들 호응에 분위기도 좋았다, 전반적으로 만족\" [인천 현장]",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-26 17:39 KST",
+   "url": "https://www.mt.co.kr/sports/2026/12/26/2026122616255868428",
+   "summary": "여자 테니스 세계랭킹 1위 엘레나 리바키나(27·카자흐스탄)가 두 달 만의 실전에서 치열한 승부를 펼치며 한국 팬들에게 수준 높은 경기력을 선보였다. 리바키나는 26일 인천 네이버 아레나 앳 인스파이어에서 열린 '네이버-현대카드 더 식스(THE SIX)' 준결승에서 세계랭킹 3위 아리나 사발렌카(벨라루스)에게 세트스코어 1-2(7-5, 3-6, 4-6)로 역전패했다. 리바키나는 올해 최고의 시즌을 보낸 선수다. 호주오픈과 US오픈 결승에서 모두 사발렌카를 꺾고 정상에 올랐다. 지난 2022년 윔블던 우승을 포함해 메이저대회 단식에서 세 차례 우승했다. 올해 여자프로테니스(WTA) 투어에서 네 차례 우승을 차지했고, 생애 처음으로 연말 세계랭킹 1위에 오르는 기쁨도 맛봤다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "'GG' 정은원과 '다크호스' 박정현, 한화 치열한 2루 4파전... 페어차일드-문현빈 짝꿍 후보 '오재원 VS 최인호' 경쟁도 뜨겁다",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-26 17:21 KST",
+   "url": "https://www.mt.co.kr/sports/2026/12/26/2026122615384689123",
+   "summary": "한화 이글스가 메이저리그(MLB) 출신 중견수 스튜어트 페어차일드(30)를 품에 안으며 2027시즌 도약을 위한 승부수를 던졌다. 하지만 굵직한 퍼즐 조각 하나를 맞췄음에도 여전히 류지현 신임 감독의 고심을 깊게 만드는 물음표 두 개가 남아 있다. 한화는 지난 23일 페어차일드와 계약금 10만 달러, 연봉 40만 달러, 옵션 30만 달러 등 총액 80만 달러(약 10억 7200만원)에 계약했다고 공식 발표했다. 두 번째 한화에서 시즌을 보낸 요나단 페라자를 대신해 수준급 중견수 수비와 일발장타를 갖춘 호타준족 페어차일드를 데려왔다. 한국행 배경만큼이나 영입 자체가 큰 화제를 모았다. 미국인 아버지와 대만인 어머니 사이에서 태어난 페어차일드는 지난 3월 열린 2026 월드베이스볼클래식(WBC) 대만 대표팀으로 출전해 4경기 타율 0.250(12타수 3안타) 2홈런 6타점 5득점 3도루 4볼넷, 출루율 0.438, 장타율 0.750, OPS(출루율+장타율) 1.188로 맹활약했다. 한국",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "日기쿠치 아내, 기모노 공개 \"오타니 아내 본받아라, 조용히 내조나 해라\" 현지 뭇매",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-26 17:05 KST",
+   "url": "https://www.mt.co.kr/sports/2026/12/26/2026122616384546907",
+   "summary": "미국 프로야구 메이저리그(MLB) LA 에인절스 소속 기쿠치 유세이(35)의 아내이자 사업가인 기쿠치 루미(40)가 근황을 공개한 가운데, 이를 둘러싼 일본 현지 네티즌들의 갑론을박이 가라앉지 않고 있다. 루미 씨는 25일 늦은 오후 자신의 인스타그램 스토리에 노란색을 기조로 한 화려한 기모노 차림의 셀카를 게재했다. 이어 정장을 입은 남편 기쿠치와 다정하게 기대어 찍은 부부 투샷을 연달아 업로드하며 변함없는 사이를 과시했다. 해당 소식이 일본 현지 스포니치 아넥스 등 언론을 통해 보도되자, 포털 사이트 댓글창에는 루미 씨의 행보와 외모에 대해 냉소적인 시선을 보내는 네티즌들의 반응이 쏟아졌다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "\"저런 집을 내놓다니\" 집주인 비판 받자…박경혜 직접 해명",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-26 17:03 KST",
+   "url": "https://www.mt.co.kr/entertainment/2026/12/26/2026122616533262386",
+   "summary": "배우 박경혜(33)가 이사한 새집 곳곳에 하자가 있어 집주인에게 비난의 화살이 쏟아진 가운데 박경혜가 직접 해명에 나섰다. 박경혜는 최근 자기 유튜브 채널에 구독자들 질문에 답하는 영상을 올렸다. 구독자가 '이사한 집에서 떨어진 문이 위험해 보이던데 해결됐는지 궁금하다\"고 하자 박경혜는 \"다행히 집주인 분이 좋은 분이어서 집에 필요한 전체적인 보수들을 책임져주고 계시다. 보수 작업이 거의 완료됐다\"고 밝혔다. 이와 함께 공개된 사진에는 누수 자국이 남은 벽지와 창문, 방충망 등을 새것으로 교체한 모습이 담겼다. 특히 구독자 걱정을 샀던 베란다 문에 대해 박경혜는 \"안전하게 고쳐주셔서 이젠 잘 열리고 잘 닫힌다\"며 안심시켰다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "20% 오른 현대차 미련 없이 팔더니…개미들 갈아탄 종목 [한경우의 돈 되는 데이터]",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-26 17:00 KST",
+   "url": "https://www.hankyung.com/article/2026122411216",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "운전 중 의식 잃은 버스기사…'산타'처럼 나타난 비번 경찰, 목숨 구했다",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-26 16:51 KST",
+   "url": "https://www.mt.co.kr/society/2026/12/26/2026122616310153758",
+   "summary": "크리스마스이브에 시내버스를 운행하다 의식을 잃은 기사가 인근을 지나던 비번 경찰관의 응급처치로 목숨을 구했다. 26일 뉴스1에 따르면 지난 24일 오전 11시15분쯤 경북 경산시 하양읍 금락지하차도에서 50대 시내버스 기사 A씨가 운행 중 의식을 잃는 사고가 발생했다. A씨가 의식을 잃으면서 제어력을 잃은 버스는 중앙분리대를 타고 올라간 뒤 멈춰 섰다. 당시 자신의 차량을 몰고 해당 도로를 지나던 경산경찰서 상황실 소속 진요한 경위(46)는 승객들이 A씨를 흔들어 깨우는 모습을 목격했다. 곧바로 버스 앞에 차를 세운 진 경위는 외부 비상 개폐장치를 이용해 버스 안으로 들어갔다. 당시 A씨는 의식과 호흡이 모두 없는 상태였다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "아뿔싸! '철인' 39세 이정현, 767경기 연속 출전 대기록 '끝내' 마침표",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-26 16:27 KST",
+   "url": "https://www.mt.co.kr/sports/2026/12/26/2026122616144224285",
+   "summary": "KBL을 대표하는 '철인' 이정현(39·원주 DB프로미)의 연속 경기 출전 대기록이 767경기에서 멈췄다. 원주 DB는 26일 원주 DB 프로미 아레나에서 열린 2026-2027 KCC 프로농구 정규시즌 안양 정관장과의 홈경기에서 71-76으로 패했다. KBL에 따르면 이정현은 이날 출전 엔트리에 포함됐지만 끝내 코트를 밟지 못했다. 이로써 오랫동안 이어온 KBL 역대 최다 연속 경기 출전 기록은 767경기로 마침표를 찍었다. 이정현은 2010년 10월 15일부터 지난 24일 부산 KCC전까지 무려 16년 2개월 동안 단 한 경기도 거르지 않고 정규리그 코트를 누비며 자기관리의 진수를 보여줬다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "[의료산업 10대 뉴스①] 마운자로 신드롬 속 국산 반격…2조 비만약 시장 경쟁 본격화",
    "source": "청년의사",
    "lang": "ko",
@@ -212,6 +311,28 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "'굿파트너2' 장나라, 파격 조정안...김혜윤 동공지진",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-26 16:22 KST",
+   "url": "https://www.mt.co.kr/entertainment/2026/12/26/2026122616227292613",
+   "summary": "'굿파트너2' 장나라가 김혜윤, 박해진도 놀랄 파격적인 제안을 한다. 26일 SBS 금토드라마 '굿파트너2' 측은 이날 12회 방송에 앞서 차은경(장나라 분)과 김석훈(권해효 분) 사이 팽팽한 대립이 담긴 현장을 공개했다. 여기에 예상치 못한 조정안을 둘러싼 차은경, 강혜성(김혜윤 분), 박태수(박해진 분)의 엇갈린 반응이 어떤 일이 벌어졌는지 궁금증을 자아낸다. 앞서 방송에서 김석훈에 의해 법무법인 리봄은 위기를 맞았다. 서로를 지키려는 진심에도 불구하고 차은경과 강혜성이 엇갈린 가운데, 차은경은 강일준(최홍일 분) 사건의 공동 변론을 결심했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "성남시의료원서 흉기 들고 배회한 60대, 화장실서 검거…해명 '황당'",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-26 16:18 KST",
+   "url": "https://www.mt.co.kr/society/2026/12/26/2026122616103364466",
+   "summary": "경기 성남시의료원에서 흉기를 든 채 돌아다니던 60대 남성이 경찰에 붙잡혔다. 26일 뉴스1·뉴시스에 따르면 성남수정경찰서는 공공장소 흉기 소지 혐의로 60대 남성 A씨를 붙잡아 조사하고 있다. A씨는 지난 24일 오후 9시쯤 성남시 수정구 태평동 성남시의료원에서 흉기를 들고 배회한 혐의를 받는다. A씨가 흉기를 타인에게 휘두르지는 않아 인명피해는 발생하지 않았다. 목격자 신고를 받고 출동한 경찰은 의료원 화장실에서 과도를 소지하고 있던 A씨를 현행범 체포했다. 조사 결과 A씨는 병원 환자나 간병인이 아닌 인근 거주민으로 파악됐다. 경찰 조사에서 A씨는 '유통기한이 지난 두유를 버리기 위해 흉기를 챙겨 왔다'는 취지로 진술했다. 실제로 A씨는 유통기한이 지난 두유를 갖고 있었던 것으로 전해졌다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "[의료계 10대 뉴스①] 의대 정원 다시 늘린다…수급추계부터 지역의사제까지",
    "source": "청년의사",
    "lang": "ko",
@@ -219,6 +340,17 @@
    "published": "2026-12-26 16:14 KST",
    "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045727",
    "summary": "2026년은 ‘결정’의 해였다. 의대 정원과 의대 3곳 신설, 수가체계 개편, 도수치료 관리급여가 잇따라 확정됐다. 그러나 결정됐다고 해결된 건 아니었다. 책임과 부담을 누가 질지를 두고 현장은 여전히 들끓었다. 청년의사는 의료계를 뒤흔든 ‘10대 뉴스’와 작지 않은 파장을 남긴 ‘언저리 뉴스’로 2026년을 정리했다.2026년은 의사인력 수급추계를 둘러싼 논란 끝에 의대 정원 확대 규모가 확정되고 지역의사제까지 도입되면서 의사 양성체계에 큰 변화가 시작된 해였다.의사인력 수급추계위원회는 2035년 의사 부족 규모를 1535~492",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Are influencers changing the way we see car boot sales?",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-26 16:11 KST",
+   "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
+   "summary": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -241,6 +373,17 @@
    "published": "2026-12-26 16:02 KST",
    "url": "https://www.mk.co.kr/news/stock/12243092",
    "summary": "코스닥 산타랠리 평균 수익률 2.5% 올해는 수급·반도체 투자 관건연말 증시에서 코스닥이 코스피보다 강한 흐름을 보일 것이라는 전망이 나왔다. 과거 20년간 연말·연초 산타랠리 기..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "눈 뜨자마자 커튼만 걷으면 끝…예약 폭주한 '해돋이 명당'",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-26 16:00 KST",
+   "url": "https://www.hankyung.com/article/202612240704g",
+   "summary": "",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -322,6 +465,28 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "1억 넣어 8400만원 날릴 판인데…상폐 공포까지 덮쳤다 [이수의 ETF줌인]",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-26 15:00 KST",
+   "url": "https://www.hankyung.com/article/2026122493436",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+   "source": "CNBC top news",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-26 15:00 KST",
+   "url": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+   "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "'필름을 입힌 파스'… 신신제약, 2030 시장에 도전장",
    "source": "히트뉴스",
    "lang": "ko",
@@ -329,39 +494,6 @@
    "published": "2026-12-26 15:00 KST",
    "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82033",
    "summary": "[히트뉴스=최선재 기자] 파스가 작아지고 투명해졌다. 신신제약이 기존 제품보다 크기를 줄이고 피부색이 비치는 소재를 적용한 신제품을 선보이며 젊은 소비층 공략에 나섰다. 파스 특유의 외관과 냄새에 대한 부담을 낮춰 중장년층 중심이었던 파스 소비층을 2030세대로 넓히겠다는 전략이다.신신제약은 최근 '신신파스 뉴젠플라스타'를 출시했다. 이 제품은 지름 28㎜, 부착 면적 약 6.16㎠의 원형 파스로, 기존 대형 파스와 달리 필요한 부위에 작게 붙일 수 있는 것이 특징이다. 신신제약의 대표 제품인 신신파스아렉스의 최대 규격인 10×14",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "하프 뛰고 \"풀코스 2시간39분\" 자랑…韓인플루언서, 대만서 망신",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:53 KST",
-   "url": "https://www.mt.co.kr/society/2026/12/26/2026122614211375830",
-   "summary": "대만에서 열린 마라톤 대회에 참가한 한국인 인플루언서가 하프코스를 달린 뒤 풀코스를 완주한 것처럼 행세했다가 적발됐다. SNS(소셜미디어)에 완주 기록과 기념 배지까지 자랑했던 해당 인플루언서는 결국 기록 취소와 출전 금지 처분을 받았다. 26일 뉴스1·뉴시스 등에 따르면 팔로워 약 1만2000명을 보유한 한국인 남성 인플루언서 A씨는 지난 20일 열린 타이베이 마라톤 대회에 참가했다. A씨는 당초 풀코스(42.195㎞)에 참가 신청을 했지만 이날 하프코스(21.0975㎞) 참가자들과 함께 출발했다. 이후 결승선을 앞두고 풀코스 주행 경로에 합류해 완주 메달을 받았다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Korea's esports industry grows, but teams struggle financially",
-   "source": "Korea Times business",
-   "lang": "en",
-   "section": "korea",
-   "published": "2026-12-26 14:52 KST",
-   "url": "https://www.koreatimes.co.kr/business/others/20261226/koreas-esports-industry-grows-but-teams-struggle-financially?utm_source=rss",
-   "summary": "Korea, long regarded as an esports powerhouse, saw its esports industry continue to grow steadily, though uncertainties persist as teams struggle to stay financially afloat. The 2026 Survey on the Korean Esports Industry, conducted by the Korea Creative Content Agency, covered 43 esports businesses and facilities, 393 players and coaching staff, and 1,500 viewers. The survey found that the industry expanded 11.8 percent in 2025 from the previous year to an estimated 321 billion won ($240 million",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "李대통령 \"지방도 대한민국 일부, 공공기관은 국가발전 위해 존재\"",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:49 KST",
-   "url": "https://www.mt.co.kr/politics/2026/12/26/2026122614475123795",
-   "summary": "[the300] 이재명 대통령이 공공기관 지방 이전과 관련해 \"지방도 대한국민이 사는 대한민국의 일부이고 공공기관은 국가발전과 국민을 위해 존재하는 것이니 이해와 수용바란다\"고 밝혔다. 이 대통령은 26일 X(엑스)에 ''신의 직장' 예보 신입공채 합격자 5명 중 1명 입사 포기'라는 제목의 기사를 공유하고 이같이 밝혔다. 해당 기사에는 100대 1이 넘는 경쟁률을 뚫고 예금보험공사 신입사원 공개채용에 합격한 지원자들이 첫 출근을 앞두고 입사를 대거 포기한 것으로 나타났다는 내용이 담겼다. 신입공채를 합격한 35명(고졸 2명, 대졸 33명)에 최종합격 통지가 이뤄졌지만 이 중 대졸 6명이 입사 포기 의사를 회사 측에 전달했다는 내용이다. 기사에는 '예보가 세종시 이전 기관에 포함된 영향 아니냐는 말이 나온다'는 내용도 함께 담겼다....",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -377,134 +509,24 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "'결혼+혼전임신' 허경환, '시청자 기만' 논란 갈림길…\"돈만 벌면 되나?\" 비판도 [핫피플]",
-   "source": "조선비즈",
+   "title": "\"엔비디아 천하 저문다\"…'빅쇼트' 주인공이 찍은 다음 승자",
+   "source": "한국경제 경제",
    "lang": "ko",
    "section": "korea",
-   "published": "2026-12-26 14:45 KST",
-   "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/GNTGGYJSMMZDMMRQMUYWMNTGG4/",
-   "summary": "개그맨 허경환이 결혼과 혼전임신 소식을 함께 전한 뒤 축하와 의심을 동시에 받고 있다. 연애 고민을 털어놓던 방송 속 모습이 '시청자 기만'이었는지를 두고 시선이 엇갈리는 가운데, 그가 직접 입을 열기로 하면서 이번 방송이 논란의 갈림길이 될 전망이다.허경환은 지난 21일 개인 채널에 자필 편지를 올려 비연예인 여성과 결혼을 준비하던 중 새 생명이 찾아왔다",
+   "published": "2026-12-26 14:38 KST",
+   "url": "https://www.hankyung.com/article/202612262983i",
+   "summary": "",
    "text": "",
    "text_status": "not_fetched"
   },
   {
-   "title": "[사진]코트로 입장하는 엘레나 리바키나",
-   "source": "조선비즈",
+   "title": "3만원에 팔고 8000원에 다시 샀다…폭락장에 돌아온 임원들",
+   "source": "한국경제 증권",
    "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:44 KST",
-   "url": "https://biz.chosun.com/sports/sports_photo/2026/12/26/MU4DAZRVGU2WIMBVHA2GEZBUHA/",
-   "summary": "현대카드 컬처프로젝트 32: 네이버 X 현대카드 THE SIX’(이하 더 식스) 엘레나 리바키나와 아리나 사발렌카의 준결승이 26일 인천 영종도 네이버 아레나 앳 인스파이어에서 열렸다.더 식스는 25일부터 27일까지 인천 영종도 네이버 아레나 앳 인스파이어에서 열린다. 총상금은 110만 달러, 우승 상금은 50만 달러다.엘레나 리바키나가 입장하고 있다.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "北 5800억 암호화폐 탈취 전말…제미나이·클로드·챗GPT·그록 사용",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:32 KST",
-   "url": "https://www.mt.co.kr/world/2026/12/26/2026122613281786835",
-   "summary": "美 AI가 해킹 도구로 북한 해커들이 세계 최대 암호화폐 거래소 바이낸스 등을 겨냥한 사이버 공격에 오픈AI의 챗GPT 등 미국산 인공지능(AI) 모델을 활용한 것으로 드러났다. 25일(현지시간) 월스트리트저널(WSJ)은 북한 해킹 조직의 지난 1년간 웹사이트 방문 기록, 검색 내역, AI 챗봇 대화 제목 등을 분석한 결과 이들이 미국산 AI 도구를 활용해 1400명 이상을 공격했다고 보도했다. 미 연방수사국(FBI)에 따르면 해당 조직이 탈취한 암호화폐는 4억달러(약 5800억원)를 넘는다. 해커들은 △구글 제미나이 △앤트로픽 클로드 △오픈AI 챗GPT △xAI 그록 등 미국 기술기업의 AI 모델을 해킹에 활용했다. 피해자를 유인하는 것부터 악성코드 제작, 탈취한 데이터 분석 등 해킹 전 과정에 AI를 동원한 것으로 파악됐다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "멜로망스 김민석, \"뉴스 인터뷰했는데 기자가 못 알아봐\"…유재석 \"잘 나왔어\" (놀뭐)",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:32 KST",
-   "url": "https://biz.chosun.com/entertainment/tv/2026/12/26/GE3DOZBUGE4DQODDMRTDSMBVMQ/",
-   "summary": "멜로망스 김민석이 95 서울가요제 수상 후 맞은 뉴스 데뷔 경사를 이야기한다. 26일(오늘) 방송되는 MBC 예능프로그램 ‘놀면 뭐하니?’에서는 유재석, 하하, 허경환, 주우재가 ’95 서울가요제 참가자들과 함께 애프터 파티를 즐기는 모습이 그려진다.그 가운데 가요제에서 금상도 타고 뉴스 방송도 탄 김민석의 근황이 관심을 집중시킨다. 강원도 대관령에 눈 구",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "백지영♥정석원, '국제학교' 학부모 현실..\"3천만원 생기면? 딸 등록금 내야\"",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:30 KST",
-   "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/HBRTKNJXG5TGGMJVGAYGINBYGE/",
-   "summary": "배우 정석원이 자신이 가진 자산을 모두 가족에게 넘긴다고 밝혔다.26일 백지영 유튜브 채널에는 \"백지영은 2026년도에 몇 번이나 행사에 섭외됐을까? (정석원 300만원 미입금)\"이라는 제목의 영상이 업로드 됐다.이날 정석원은 백지영과의 내기에서 연달아 이겨 300만원을 벌게 됐다. 이어 자신이 유튜브에 출연하기 시작한 뒤로 구독자가 10만명이 늘었다는 소",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "\"여중생 제자 합의\" 결론 뒤집었다...성범죄 드러난 기간제 교사 '실형'",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:22 KST",
-   "url": "https://www.mt.co.kr/society/2026/12/26/2026122614053710729",
-   "summary": "제자를 상대로 수십차례 성범죄를 저지른 중학교 기간제 교사가 실형을 선고받았다. 26일 뉴시스에 따르면 전주지법 군산지원 제1형사부(부장판사 백상빈)는 아동·청소년의 성 보호에 관한 법률 위반(위계 등 간음) 등 혐의로 기소된 A씨에게 징역 4년을 선고했다. 아울러 40시간의 성폭력 치료프로그램 이수와 10년간 관련 기관 취업제한도 명령했다. 기간제 교사였던 A씨는 지난해 12월부터 약 2개월 동안 20여차례에 걸쳐 위력을 이용해 제자인 B양을 간음·추행한 혐의로 재판에 넘겨졌다. 재판부는 \"피고인은 교사로서 청소년의 건전한 발전을 위해 노력해야 함에도 이를 망각해 범행했다\"며 \"수사 단계에서 위력에 의한 행위를 일부 부인하거나 증거 일부를 삭제하기도 했다\"고 지적했다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "성탄선물 사러 나갔는데...\"엄마가 미안해\" 장흥 삼남매 빈소 눈물바다",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:22 KST",
-   "url": "https://www.mt.co.kr/society/2026/12/26/2026122614045980113",
-   "summary": "전남 광주 장흥군의 한 주택에서 부모가 외출한 사이 불이 나 숨진 어린 세 남매의 빈소에서 친모가 \"엄마가 미안해\"라며 연신 눈물을 쏟았다. 26일 뉴스1·뉴시스에 따르면 이날 오전 전남광주 장흥군의 한 장례식장 지하에는 세 남매의 빈소가 마련됐다. 현장에는 아이들이 함께 찍은 영정사진이 놓였다. 세 남매의 아빠는 아이들의 마지막 얼굴을 보고 싶었다며 위패를 하염없이 쓰다듬었고 엄마는 아이들의 이름을 거듭 부르며 \"엄마가 미안해. 애기들을 못 봐줬어\"라는 말을 반복하며 울었다. 할아버지는 사고 당시 아이들의 부모가 성탄절 선물을 사기 위해 마트에 다녀오는 길이었던 것 같다고 말했다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "‘장민욱과 재혼’ 강성연, 가녀린 쇄골에 반쪽 얼굴..\"지독하게 힘겨웠던\"",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:20 KST",
-   "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MRSDQNJWGFRDGYTCMMZTSNBWGY/",
-   "summary": "배우 강성연이 최근 건강 악화로 힘든 시간을 보냈다고 고백한 뒤, 한층 야윈 모습이 담긴 근황 사진을 직접 공개했다.강성연은 오늘(26일) 자신의 소셜 계정을 통해 여러 장의 근황 사진을 게재하며 팬들과 소통했다. 공개된 사진 속 강성연은 스퀘어넥 라인의 올블랙 상·하의를 입고 거울 셀카를 찍고 있다. 깊게 파인 넥라인 아래로 앙상할 정도로 가녀린 쇄골과",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "공명, 폭행 사건 가해자 지목..'첫사랑' 한효주와 경찰서 재회 ('너의 그라운드')",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:16 KST",
-   "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/MNRDOY3GMU2WIZTFGA2TQNLCMU/",
-   "summary": "'너의 그라운드' 한효주와 공명이 13년 만에 경찰서에서 재회한다.26일 방송되는 MBC 금토드라마 ‘너의 그라운드’(극본 황해연, 연출 이상엽 강채원)에서는 폭행 사건의 가해자가 된 강해환(공명)의 법률대리인으로 나선 서희승(한효주)의 활약이 펼쳐진다.이날 공개된 스틸에는 경찰서에서 마주한 서희승과 강해환의 모습이 담겼다. 강해환을 단번에 알아본 서희승과",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "조국 5촌 조카, 횡령 혐의로 6년 만에 기소됐지만 1심서 면소",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:13 KST",
-   "url": "https://biz.chosun.com/topics/law_firm/2026/12/26/W3XDEAZH6ZCY5ASVXG6SCPGESU/",
-   "summary": "회사 자금 6억여원을 빼돌린 혐의로 고소된 조국 조국혁신당 혁신정책연구원장의 5촌 조카 조범동씨가 6년 만에 재판에 넘겨졌으나 1심에서 면소 판결을 받았다. 26일 법조계에 따르면 서울중앙지법 형사합의30부(박옥희 부장판사)는 지난달 26일 특정경제범죄가중처벌법상 횡령 혐의로 기소된 조씨와 공범 이모씨에게 면소를 선고했다. 함께 기소된 하도급 업체 대표 이모씨에게는 징역 1년 6개월에 집행유예 3년을 선고했다. 면소는 확정판결이 존재하는 등 법률이 정한 사유에 따라 유무죄를 판단하지 않고 재판을 종결하는 판결이다. 조씨 등은 2019년 2월 사모펀드 운용사 코링크프라이빗에쿼티(코링크PE)가 인수한 이차전지 업체 더블유에프엠(WFM)의 음극재 생산설비 공사 과정에서 허위 하도급 계약을 체결하도록 한 뒤 공사대금 6억4900만원을 빼돌린 혐의로 기소됐다. 조씨 측은 WFM이 2020년 4월 고소장을 제출했는데도 검찰이 수사를 진행하지 않다가 조 원장이 국회의원 출마를 선언한 올해 4월에",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "정석원, ♥백지영 행사 60개씩 뛰는데 \"30년만 더하자\"..\"빨대 꽂냐\" 악플 '억울'",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:10 KST",
-   "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/26/GBRDMODCME2TGMTCMQZGCYZXGY/",
-   "summary": "배우 정석원이 백지영 공연에 들었던 슬로건 탓에 악플을 받았던 경험을 털어놨다.26일 백지영 유튜브 채널에는 \"백지영은 2026년도에 몇 번이나 행사에 섭외됐을까? (정석원 300만원 미입금)\"이라는 제목의 영상이 업로드 됐다.이날 영상에서 제작진은 \"올해 백지영은 행사 몇개정도 하셨을까?\"라는 퀴즈를 냈다. 이에 백지영은 \"근데 가수는 5월, 10월에 거",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "與 \"국민의힘, 조희대 지키는 정성 절반만 청년 일자리에 쏟길\"",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:06 KST",
-   "url": "https://www.mt.co.kr/politics/2026/12/26/2026122613442546226",
-   "summary": "[the300] 李대통령, SNS에 '필버 철회' 공개 요청 민주당 \"29일 본회의서 일몰 법안 처리 협조를\" 더불어민주당이 조희대 대법원장 탄핵소추에 반발해 일몰을 앞둔 법안들에 필리버스터(무제한 토론)를 예고한 국민의힘을 향해 \"민생법안에 대한 필리버스터 방침을 즉각 철회하라\"고 촉구했다. 이용우 민주당 대변인은 26일 서면브리핑을 통해 \"오늘 이재명 대통령은 국민의힘 지도부에 청년고용촉진특별법 등 일몰법안 만큼은 필리버스터를 철회해달라고 간곡히 요청했다\"며 이같이 밝혔다. 이 대변인은 \"기업구조조정촉진법(기촉법) 한 건에만 필리버스터를 하겠다더니 하루 만에 말을 뒤집어 예금자보호법 등 나머지 8건까지 필리버스터를 하겠다고 나선 국민의힘\"이라며 \"그래 놓고 국회의장과 민주당 탓을 하니 적반하장도 유분수\"라고 비판했다....",
+   "section": "markets",
+   "published": "2026-12-26 14:07 KST",
+   "url": "https://www.hankyung.com/article/202612241229i",
+   "summary": "",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -516,17 +538,6 @@
    "published": "2026-12-26 14:01 KST",
    "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
    "summary": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "韓 프리미어리거 21년 만에 '충격 전멸' 현실화... '마지막 희망' 김지수마저 1월 임대 유력 \"병역특례·A매치 데뷔 이뤘는데 왜?\"",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 14:01 KST",
-   "url": "https://www.mt.co.kr/sports/2026/12/26/2026122611164293694",
-   "summary": "잉글랜드 프리미어리그(EPL) 수비수 김지수(22·브렌트포드)가 출전 기회 부족으로 다가오는 겨울 이적시장에서 임대를 떠날 전망이다. 영국 '이브닝 스탠다드'는 24일(한국시간) \"브렌트포드는 올 시즌 남은 기간 김지수와 벤저민 프레드릭을 임대 보낼 의향이 있다\"고 보도했다. 이어 \"두 선수 모두 1군 무대에서 꾸준히 뛰길 원하고 있다\"고 덧붙였다. 김지수가 EPL 밖으로 이동할 경우 한국 축구의 프리미어리거 계보도 끊길 위기에 놓인다. 손흥민이 미국 메이저리그사커(MLS)로 향했고, 황희찬마저 독일 샬케 04로 이적하면서 김지수는 현재 유일한 한국인 프리미어리거로 남아 있다. 2005년 박지성의 맨체스터 유나이티드 입단 이후 21년간 이어온 명맥이 중단될 수 있는 상황이다....",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -619,18 +630,7 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "故이선균 사망 전날 통화한 김민재...\"제주 오겠다고 했는데\"",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 13:43 KST",
-   "url": "https://www.mt.co.kr/entertainment/2026/12/26/2026122613220750121",
-   "summary": "배우 김민재가 고(故) 이선균의 3주기를 하루 앞두고 고인을 추모했다. 26일 김민재는 자신의 인스타그램에 이선균과 함께 찍었던 과거 사진들을 엮은 영상과 장문의 글을 게재했다. 김민재는 \"삼 년 전 오늘 밤, 선균이 형과 통화를 했다. 형은 제주에 오겠다고 했다\"며 \"조금만 지나면 따뜻한 제주에 내려와 우리 같이 연극 한 편 하자고. 그런 이야기를 나눴다. 그리고 내일이면 형의 삼주기다. 시간이 참 빠르다\"고 적었다. 김민재는 \"형이 떠나고 달라진 현실은 하나도 없는 것 같다. 장례식장에서 느꼈던 두려움과 분노도 여전히 그 자리에 있다\"고 먹먹한 마음을 전했다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "\"평생 함께하자\"더니 손절 통보…나이키의 속내 알고 보니 [김소연의 얼굴전략]",
+   "title": "비싼 돈 주고 모셨는데 번번이…'찐팬' 찾아 나선 기업들 [김소연의 얼굴전략]",
    "source": "한국경제 경제",
    "lang": "ko",
    "section": "korea",
@@ -685,7 +685,7 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "35조 확정하고도 최대 75조 더?…삼성전자 주주들 '두근' [분석+]",
+   "title": "삼성전자 주주들 기다리는 1월…75조 '돈 보따리' 풀리나 [분석+]",
    "source": "한국경제 증권",
    "lang": "ko",
    "section": "markets",
@@ -746,17 +746,6 @@
    "section": "korea",
    "published": "2026-12-26 10:00 KST",
    "url": "https://www.hankyung.com/article/202612241516i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "체감 영하 20도에 보일러 풀가동?…난방비 줄이는 '꿀팁'",
-   "source": "한국경제 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2026-12-26 09:50 KST",
-   "url": "https://www.hankyung.com/article/2026122629377",
    "summary": "",
    "text": "",
    "text_status": "not_fetched"
@@ -861,34 +850,12 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "말 한마디에도 밤잠 설치더니…삭발한 '한은맨' 국회 뒤집나 [여의도는 지금]",
-   "source": "한국경제 증권",
-   "lang": "ko",
-   "section": "markets",
-   "published": "2026-12-26 08:00 KST",
-   "url": "https://www.hankyung.com/article/202612252503i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "\"현대차·2차전지, 미워도 다시 한 번?\"…고수들은 '○○○' 풀베팅 [액티브 ETF로 보는 최신 트렌드]",
    "source": "한국경제 증권",
    "lang": "ko",
    "section": "markets",
    "published": "2026-12-26 08:00 KST",
    "url": "https://www.hankyung.com/article/202612241290i",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "\"아직 시간 남았어요\"…연말정산서 '최대 198만원' 절세하려면",
-   "source": "한국경제 증권",
-   "lang": "ko",
-   "section": "markets",
-   "published": "2026-12-26 08:00 KST",
-   "url": "https://www.hankyung.com/article/202612240794i",
    "summary": "",
    "text": "",
    "text_status": "not_fetched"
@@ -1026,6 +993,17 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "AI 해킹에 잇단 정보유출 … 사이버보험 찾는 기업 급증",
+   "source": "매일경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-26 02:15 KST",
+   "url": "https://www.mk.co.kr/news/economy/12242998",
+   "summary": "인공지능(AI)을 악용한 해킹으로 개인정보 유출 사고가 잇따르면서 기업들의 사이버보험 가입이 늘어난 것으로 나타났다. 25일 보험업계에 따르면 올 들어 11월까지 삼성화재·현대해상..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "미래에셋 가상자산거래소 디지털X 300억 출자 취소",
    "source": "매일경제 증권",
    "lang": "ko",
@@ -1147,6 +1125,17 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "로봇산업 기대감에…현대차 주가 20% ‘껑충’ [이주의 Bull기둥]",
+   "source": "매일경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-25 22:26 KST",
+   "url": "https://www.mk.co.kr/news/stock/12242782",
+   "summary": "이번주 4거래일 연속 상승 ‘아틀라스’ 영상 공개로 미래산업 기대감 높아져로봇과 자율주행과 같은 미래 사업에 대한 기대감에 현대차 주가가 치솟고 있다. 정의선 현대자동차그룹 회장이..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "Options After Progression on Osimertinib Plus Chemotherapy",
    "source": "OncLive",
    "lang": "en",
@@ -1202,6 +1191,17 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "CAR T-Cell Eligibility, Sequencing With Bispecifics, and Community Referral",
+   "source": "OncLive",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-25 22:00 KST",
+   "url": "https://www.onclive.com/view/car-t-cell-eligibility-sequencing-with-bispecifics-and-community-referral",
+   "summary": "Caron A. Jacobson, MD, MMSc, of Dana-Farber Cancer Institute, asks who should not be referred for chimeric antigen receptor (CAR) T-cell therapy for follicular lymphoma.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "일하랬더니 키스만 44번…AI의 기상천외한 '돌발 행동'",
    "source": "한국경제 IT",
    "lang": "ko",
@@ -1214,9 +1214,9 @@
   },
   {
    "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "source": "CNBC top news",
+   "source": "CNBC technology",
    "lang": "en",
-   "section": "markets",
+   "section": "ai",
    "published": "2026-12-25 21:00 KST",
    "url": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
    "summary": "Artificial intelligence is changing the game for cybersecurity experts, but hackers are still using familiar break-in tactics.",
