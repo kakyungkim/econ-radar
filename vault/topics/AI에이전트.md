@@ -2,7 +2,7 @@
 type: moc
 tags: [AI, AI에이전트]
 aliases: [AI-agent-platform]
-updated: 2026-12-22
+updated: 2026-12-28
 ---
 # 🗂 AI 에이전트 — 주제 지도(MOC)
 
@@ -10,6 +10,7 @@ updated: 2026-12-22
 > 기반 모델 경쟁은 [[topics/AI]] 참조. 반도체·인프라는 [[topics/AI반도체]] 참조.
 
 ## 핵심 흐름
+- 두산로보틱스는 부품에 따라 로봇이 작업 조건을 정하고 연마 결과까지 검사하는 기술을 선보인다. [연합인포맥스](https://news.einfomax.co.kr/news/articleView.html?idxno=4451517) | [경향신문](https://www.khan.co.kr/article/202612280935001/)
 - KAT는 AI 비서와 고객센터를 직접 연결하고 이용자가 맡긴 업무의 범위를 통화 전에 알리는 기능을 개발한다.
 - 네이버는 AI가 예약할 시간을 찾고 이용자가 최종 승인하는 절차를 버드에 적용했다.
 - 금융회사 내부에서는 부서장의 판단 기준을 정리해 AI가 업무를 제안하는 데 쓰기 시작했다. 적용 효과는 사람이 검토하는 시간까지 포함해 판단해야 한다.
@@ -19,6 +20,9 @@ updated: 2026-12-22
 - **기존 흐름(유지)**: Anthropic Inference Hooks 베타, 엔터프라이즈 거버넌스 vs 비용 효율 분화, Meta Hatch 소비자 구독 실험은 후속 관찰 대상으로 남긴다.
 
 ## 타임라인
+
+### 2026-12-28 [[daily/2026-12-28]]
+- 두산로보틱스가 CES 2027에서 협동로봇 M0617이 자동차 문에 표시된 부위를 찾아 다듬는 과정을 시연할 계획이다. [연합인포맥스](https://news.einfomax.co.kr/news/articleView.html?idxno=4451517) | [경향신문](https://www.khan.co.kr/article/202612280935001/) → [[topics/AI]]
 
 ### 2026-12-22 [[daily/2026-12-22]]
 - 한국에이아이통신(KAT)이 자사 회선을 쓰는 AI 비서와 AI 고객센터를 직접 연결하는 시범 서비스를 준비한다. [머니투데이](https://www.mt.co.kr/future/2026/12/22/2026122210290084622) → [[topics/AI]]
