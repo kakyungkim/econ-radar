@@ -1,0 +1,1524 @@
+{
+ "date": "2026-12-29",
+ "window_start": "2026-12-28T12:00:00+09:00",
+ "window_end": "2026-12-29T18:00:00+09:00",
+ "feeds": {
+  "연합뉴스 경제": {
+   "fetched": 120,
+   "kept": 6,
+   "error": ""
+  },
+  "한국경제 경제": {
+   "fetched": 50,
+   "kept": 6,
+   "error": ""
+  },
+  "한국경제 IT": {
+   "fetched": 50,
+   "kept": 5,
+   "error": ""
+  },
+  "한국경제 증권": {
+   "fetched": 50,
+   "kept": 5,
+   "error": ""
+  },
+  "매일경제 경제": {
+   "fetched": 50,
+   "kept": 6,
+   "error": ""
+  },
+  "매일경제 증권": {
+   "fetched": 50,
+   "kept": 6,
+   "error": ""
+  },
+  "머니투데이": {
+   "fetched": 100,
+   "kept": 6,
+   "error": ""
+  },
+  "조선비즈": {
+   "fetched": 100,
+   "kept": 6,
+   "error": ""
+  },
+  "Korea Times business": {
+   "fetched": 18,
+   "kept": 6,
+   "error": ""
+  },
+  "한국은행 보도자료": {
+   "fetched": 100,
+   "kept": 1,
+   "error": ""
+  },
+  "히트뉴스": {
+   "fetched": 50,
+   "kept": 6,
+   "error": ""
+  },
+  "청년의사": {
+   "fetched": 50,
+   "kept": 6,
+   "error": ""
+  },
+  "CNBC top news": {
+   "fetched": 30,
+   "kept": 6,
+   "error": ""
+  },
+  "CNBC economy": {
+   "fetched": 30,
+   "kept": 1,
+   "error": ""
+  },
+  "CNBC health": {
+   "fetched": 30,
+   "kept": 1,
+   "error": ""
+  },
+  "CNBC technology": {
+   "fetched": 30,
+   "kept": 1,
+   "error": ""
+  },
+  "MarketWatch top stories": {
+   "fetched": 10,
+   "kept": 5,
+   "error": ""
+  },
+  "MarketWatch MarketPulse": {
+   "fetched": 30,
+   "kept": 0,
+   "error": ""
+  },
+  "FT home": {
+   "fetched": 11,
+   "kept": 5,
+   "error": ""
+  },
+  "WSJ markets": {
+   "fetched": 20,
+   "kept": 0,
+   "error": ""
+  },
+  "WSJ world": {
+   "fetched": 20,
+   "kept": 0,
+   "error": ""
+  },
+  "WSJ tech": {
+   "fetched": 20,
+   "kept": 0,
+   "error": ""
+  },
+  "BBC Business": {
+   "fetched": 50,
+   "kept": 5,
+   "error": ""
+  },
+  "NYT Business": {
+   "fetched": 50,
+   "kept": 5,
+   "error": ""
+  },
+  "Economist finance": {
+   "fetched": 300,
+   "kept": 1,
+   "error": ""
+  },
+  "Federal Reserve press": {
+   "fetched": 20,
+   "kept": 0,
+   "error": ""
+  },
+  "ECB press": {
+   "fetched": 15,
+   "kept": 0,
+   "error": ""
+  },
+  "SEC press": {
+   "fetched": 25,
+   "kept": 0,
+   "error": ""
+  },
+  "Fierce Biotech": {
+   "fetched": 10,
+   "kept": 1,
+   "error": ""
+  },
+  "Fierce Pharma": {
+   "fetched": 10,
+   "kept": 0,
+   "error": ""
+  },
+  "Endpoints News": {
+   "fetched": 24,
+   "kept": 1,
+   "error": ""
+  },
+  "STAT": {
+   "fetched": 20,
+   "kept": 5,
+   "error": ""
+  },
+  "pharmaphorum": {
+   "fetched": 10,
+   "kept": 4,
+   "error": ""
+  },
+  "OncLive": {
+   "fetched": 30,
+   "kept": 5,
+   "error": ""
+  },
+  "BioPharma Dive": {
+   "fetched": 10,
+   "kept": 0,
+   "error": ""
+  },
+  "Nature Biotechnology": {
+   "fetched": 0,
+   "kept": 0,
+   "error": "RuntimeError: curl 22"
+  },
+  "TechCrunch AI": {
+   "fetched": 20,
+   "kept": 3,
+   "error": ""
+  },
+  "The Verge AI": {
+   "fetched": 10,
+   "kept": 4,
+   "error": ""
+  },
+  "MIT Technology Review": {
+   "fetched": 10,
+   "kept": 2,
+   "error": ""
+  }
+ },
+ "items": [
+  {
+   "title": "제놀루션, 237억원 마곡 사옥 매각… 송도로 거점 통합",
+   "source": "히트뉴스",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2026-12-29 17:52 KST",
+   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82129",
+   "summary": "[히트뉴스=이은필 기자] 그린바이오 기업 제놀루션은 서울 237억원 규모 마곡 사옥을 매각하고 인천 송도로 사업 거점을 일원화한다고 29일 밝혔다. 지난 28일 공시에 따르면 이번 계약에 따른 양도금액은 237억5000만원이다. 최근 사업연도 말 연결 자산총액의 25.3%에 해당한다. 소유권 이전 예정일은 2027년 3월 2일이며, 마곡 사옥 상주 인력은 같은 해 2월까지 송도 사옥으로 이전할 계획이다.제놀루션은 분리돼 있던 사업 거점을 송도로 통합해 부서 간 협업과 의사결정 효율을 높인다는 방침이다. 경영관리와 연구개발, 생산 인",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "또 불거진 오픈AI 매출 논란 ... 코어위브 주가는 선방했다",
+   "source": "매일경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-29 17:16 KST",
+   "url": "https://www.mk.co.kr/news/business/12244725",
+   "summary": "불앤베어 플러스파이낸셜타임스(FT)가 오픈AI의 매출 성장세가 둔화되고 있다는 소식을 전하면서 코어위브 주가는 프리마켓에서 한때 5% 넘게 하락했습니다. 그런데 정작 정규장이 열리..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "하나증권 “포스코인터, 가스전 지분 인수로 밸류체인 강화”…투자의견 ‘매수’",
+   "source": "매일경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-29 16:52 KST",
+   "url": "https://www.mk.co.kr/news/stock/12244722",
+   "summary": "하나증권은 29일 포스코인터내셔널에 대해 인도네시아 가스전 지분 인수로 액화천연가스(LNG) 밸류체인이 강화될 것으로 예상된다며 투자의견 ‘매수’와 목표주가 10만5000원을 유지..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Man who sofa surfed for two years calls for housing action",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-29 16:10 KST",
+   "url": "https://www.bbc.co.uk/news/articles/c34gnz0z52jko?at_medium=RSS&at_campaign=rss",
+   "summary": "Barry Gelling sought help from charity Housing Matters before securing a home in Ramsey.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "자동차가 바꾸는 통신 시장… 차량용 회선 84%가 알뜰폰",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:09 KST",
+   "url": "https://biz.chosun.com/it-science/ict/2026/12/29/EYC2ZNJKSFCSDKWN4RQVXY7JLQ/",
+   "summary": "자동차 산업의 디지털 전환이 국내 통신 시장의 성장 구조와 경쟁 방식을 바꾸고 있다. 완성차 업체의 통신 사업 진출과 커넥티드카 서비스 확대가 이어지는 가운데 국내 차량관제용 회선 10개 중 8개 이상이 알뜰폰(MVNO) 회선으로 집계됐다. 완성차 업체가 통신 서비스 운영을 주도하고 이동통신사가 통신망을 공급하는 산업 간 분업 구조가 확대되고 있다. ◇ 차량관제용 회선 84%가 알뜰폰… 자동차가 새 성장축 29일 과학기술정보통신부의 유·무선통신서비스 가입 현황을 분석한 결과 올해 10월 말 기준 국내 차량관제용 회선에서 알뜰폰이 차지하는 비중은 84.2%로 집계됐다. 2020년 말 58.8%와 비교하면 25.4%포인트(P) 확대됐다. 전체 차량관제용 회선은 1146만9582개로 전년 동기 대비 10% 증가했다. 2020년 말 364만여개와 비교하면 3배 이상 늘어난 규모다. 최근 1년간 알뜰폰 차량관제용 회선이 129만여개 증가한 반면 이통 3사의 직접 회선은 25만여개 감소했다. ",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "LS Electric leads power equipment peers in operating margin gains",
+   "source": "Korea Times business",
+   "lang": "en",
+   "section": "korea",
+   "published": "2026-12-29 16:07 KST",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261229/ls-electric-leads-power-equipment-peers-in-operating-margin-gains?utm_source=rss",
+   "summary": "LS Electric is emerging as a leader in Korea's power equipment industry, posting the steepest margin improvement among the country's three major players as North American demand for distribution equipment surges. LS Electric is gaining ground with a balanced transmission and distribution portfolio, backed by U.S. investment. Its operating margin reached 12.4 percent in the third quarter, up 4.1 percentage points year-on-year, outperforming HD Hyundai Electric and Hyosung Heavy Industries. Its po",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Nongshim rewards top-performing CoCo ICHIBANYA franchisees for excellence",
+   "source": "Korea Times business",
+   "lang": "en",
+   "section": "korea",
+   "published": "2026-12-29 16:07 KST",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261229/nongshim-rewards-top-performing-coco-ichibanya-franchisees-for-excellence?utm_source=rss",
+   "summary": "Nongshim recognized three top-performing outlets of its curry restaurant franchise, CoCo ICHIBANYA, on Dec. 23, as part of an ongoing initiative to elevate operational standards and strengthen mutual growth with franchise partners. The recipients — the National Assembly Station outlet in Seoul, along with the Gwacheon Visang Education outlet and the Songtan Sinjang outlet in Gyeonggi Province — were selected following a comprehensive, yearlong evaluation of 25 franchisees that began in January. ",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Seoul's tougher antitrust push risks tit-for-tat with Washington",
+   "source": "Korea Times business",
+   "lang": "en",
+   "section": "korea",
+   "published": "2026-12-29 16:07 KST",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261229/seouls-tougher-antitrust-push-risks-tit-for-tat-with-washington?utm_source=rss",
+   "summary": "Seoul’s increasingly aggressive antitrust crackdown on Coupang could emerge as a new flashpoint in trade relations with Washington, as the country’s antitrust chief defended the recent sanctions imposed on the U.S.-listed e-commerce firm. Fair Trade Commission (FTC) Chairman Ju Biung-ghi on Monday dismissed U.S. concerns that the watchdog’s enforcement actions against Coupang amounted to discrimination against American companies. “We are definitely not violating the joint fact sheet agreed upon ",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Mirae Asset Global Investments seeks bigger role for robo-advisers in retirement pension market",
+   "source": "Korea Times business",
+   "lang": "en",
+   "section": "korea",
+   "published": "2026-12-29 16:07 KST",
+   "url": "https://www.koreatimes.co.kr/business/banking-finance/20261229/mirae-asset-global-investments-seeks-bigger-role-for-robo-advisers-in-retirement-pension-market?utm_source=rss",
+   "summary": "Mirae Asset Global Investments is seeking to expand the use of robo-advisers in Korea’s retirement pension market, as financial firms compete for a growing pool of retirement savings, the asset manager said Tuesday. Robo-advisers use algorithms and large datasets to build portfolios tailored to investors’ risk profiles, automatically adjusting them through diversification and rebalancing. Financial regulators are considering allowing robo-advisers to manage defined-contribution retirement plans ",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "42dot brings virtual test vehicles to engineers' desktops",
+   "source": "Korea Times business",
+   "lang": "en",
+   "section": "korea",
+   "published": "2026-12-29 16:07 KST",
+   "url": "https://www.koreatimes.co.kr/business/companies/20261229/42dot-brings-virtual-test-vehicles-to-engineers-desktops?utm_source=rss",
+   "summary": "As automakers shift toward software-defined vehicles (SDVs), the ability to develop and validate vehicle software quickly and efficiently is becoming a key competitive advantage. Hyundai Motor Group's autonomous driving and mobility software arm, 42dot, is addressing this challenge with Meta SDV, a virtual platform designed to let engineers develop and test vehicle software without relying on physical test cars. Modern vehicles integrate increasingly complex electronic systems, including operati",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Korea to invest $172 bil. in 10-year railway plan",
+   "source": "Korea Times business",
+   "lang": "en",
+   "section": "korea",
+   "published": "2026-12-29 16:07 KST",
+   "url": "https://www.koreatimes.co.kr/business/20261229/korea-to-invest-1724-bil-in-10-year-railway-plan?utm_source=rss",
+   "summary": "Korea will invest a record 230.5 trillion won ($172.4 billion) over the next decade through 2035 to improve nationwide rail connectivity and promote balanced regional development, the transport ministry said Tuesday. The investment under the fifth National Railway Network Construction Plan nearly doubles the 119.8 trillion won allocated under the previous 10-year plan, according to the Ministry of Land, Infrastructure and Transport. The latest plan, under the vision of \"Connecting Everyone by Ra",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "헌재, 국회에 조희대 탄핵소추사유 구체화 요구…계엄 대응·대통령 재판 등",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:06 KST",
+   "url": "https://www.mt.co.kr/society/2026/12/29/2026122915424077354",
+   "summary": "헌재, 조희대 탄핵심판 변론준비기일 시작 헌법재판소가 조희대 대법원장 탄핵심판의 첫 변론준비기일에서 국회 측에 6개 탄핵소추사유를 보다 더 구체화해 달라고 요구했다. 비상계엄 당시 대법원장이 해야 할 의무와 이재명 대통령 공직선거법 사건의 기록 검토 지시 주체, 대통령의 대법관 임명제청 반려 권한 등을 쟁점으로 짚었다. 헌재는 29일 오후 3시 헌재 소심판정에서 수명재판관을 맡은 정형식·정계선 재판관 심리로 조 대법원장 탄핵심판의 첫 변론준비절차를 진행했다. 정형식 재판관이 가운데 앉아 절차를 안내하고 주심으로 알려진 정계선 재판관은 정형식 재판관의 우측에 앉아 쟁점과 양측 주장에 대해 묻고 살폈다. 조 대법원장은 이날 불출석했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "이억원 위원장, 공릉동 도깨비시장 방문 \"서민에 다가가는 금융\"",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:06 KST",
+   "url": "https://www.mt.co.kr/finance/2026/12/29/2026122916020463694",
+   "summary": "이억원 금융위원장이 29일 서울 노원구 공릉동도깨비시장을 방문해 민생현장을 살피고 최근 관계부처 합동으로 발표한 3대 민생프로젝트 중 서민금융 분야 대책인 '서민에게 다가가는 금융'의 주요 지원방안 소개 및 현장 의견을 청취했다. 이 위원장은 시장 내 상점을 방문해 온누리 상품권으로 견과류, 어묵, 과일 등을 직접 구입하는 한편 시장상인들로부터 최근 전통시장 경기와 경제적 어려움 등 현장의 목소리를 청취했다. 이후 공릉동도깨비시장 상인회 사무실로 이동해 정책서민금융 및 채무조정 제도 이용자 등과 함께 시장에서 구매한 다과류를 나눠 먹으며 '서민에게 다가가는 금융'의 주요 지원방안을 소개하고, 정책 수요자로부터 금융애로사항 등을 직접 청취하기 위한 자리를 마련했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "주진우, '조희대 탄핵' 첫 준비기일에 헌재로…반대 서명 68만건",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:06 KST",
+   "url": "https://www.mt.co.kr/politics/2026/12/29/2026122915160663609",
+   "summary": "[the300] 지난 17일 '탄핵 반대 서명' 50만건 이어 18만건 추가 제출…목표 100만명 \"曺 복귀 늦어질수록 국민 고통 늘어…민주당 사법부 마비에 장단 맞춰서야\" 주진우 국민의힘 의원이 29일 조희대 대법원장 탄핵 심판 첫 변론준비기일에 맞춰 헌법재판소를 찾아 탄핵 반대 서명 18만건을 제출했다. 주 의원이 헌법재판소에 제출한 조 대법원장 탄핵 반대 서명은 총 68만건에 달한다. 주 의원은 이날 오후 2시 서울 종로구 헌법재판소를 방문해 대법원장 탄핵 반대 서명부를 제출했다. 이날 주 의원이 제출한 서명은 18만건이다. 앞서 주 의원은 지난 17일 헌법재판소를 찾아 50만명의 탄핵 반대 서명부를 1차로 제출한 바 있다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "청년고용·지방세 감면 등 일몰법 3건 통과…남은 5건 '필버 대치'",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:05 KST",
+   "url": "https://www.mt.co.kr/politics/2026/12/29/2026122915075252457",
+   "summary": "公기관 청년 의무고용 3년 연장…해외 파병 연장안 처리 지방세기본법부터 필리버스터…연내 추가 의결 2건 전망 李 대통령 \"야당 협조받아 입법 추진에 속도내야\" 공공기관 청년 의무고용과 지방세 감면 혜택 등을 연장하는 일몰 법안 3건이 국회 문턱을 넘었다. 청해부대 등 해외 파병 연장 동의안 4건도 국회 본회의에서 처리됐다. 다만 국민의힘이 조희대 대법원장 탄핵소추에 반발해 나머지 민생법안 5건에 대한 필리버스터(무제한 토론)를 고수하면서 올해 마지막 날까지 여야 대치가 이어질 전망이다. 여야는 29일 오후 서울 여의도 국회 본관에서 본회의를 열어 청년고용촉진특별법·예금자보호법·지방세특례제한법 개정안과 한빛·동명·아크·청해부대의 해외 파병 연장 동의안 등 총 7건의 안건을 의결했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "\"범죄경력 떼오라는 예비장인에 무례해\"…알고 보니 음주운전男 '역풍'",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:05 KST",
+   "url": "https://www.mt.co.kr/society/2026/12/29/2026122914540250799",
+   "summary": "결혼을 앞두고 여자친구 아버지로부터 범죄경력을 확인할 수 있는 서류를 가져오라는 요구를 받은 남성이 온라인에 불만을 토로했다. 그러나 과거 음주운전 사실을 털어놓으면서 오히려 누리꾼들 비판을 받았다. 29일 온라인 커뮤니티 네이트판에는 '결혼 전에 범죄사실 있는지 떼오라는 예의 없는 여자친구 아빠'라는 제목의 글이 올라왔다. 글쓴이 A씨는 \"너무 화나는 일이 있어 가족 아이디로 글을 써본다\"며 \"주말에 여자친구 집에 인사하러 갔다가 여자친구 아빠가 범죄사실 관련 서류를 떼오라고 하는데 이게 맞는 거냐\"고 토로했다. 그러면서 \"예의 없는 것 아니냐\"면서도 \"제가 음주운전이 있긴 해서요. 혹시 음주운전도 나오나요?\"라고 물었다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "“나도 성과급 500%씩 쏴주고 싶지만”…기업 체감경기 2년 만에 최대 폭 하락",
+   "source": "매일경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:04 KST",
+   "url": "https://www.mk.co.kr/news/economy/12244694",
+   "summary": "연말 재고 조정·내수 부진 겹쳐 기업심리지수 전월 대비 2.8P↓반도체 호황에도 기업 체감경기가 2년 만에 가장 큰 폭으로 하락했다. 연말 재고 조정에 내수 부진까지 겹치면서 기업..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "여수정보고 김민지 학생, 백혈병 딛고 관세직 공무원 합격",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:04 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261229136600054",
+   "summary": "(전남광주=연합뉴스) 형민우 기자 = 전남광주 여수 이주 배경 가정에서 성장한 학생이 백혈병을 딛고 관세직 공무원에 합격했다.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "'데이터 수집·연계 솔루션' 에이데이타, 'R&D혁신 분야' 5년 연속상",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:04 KST",
+   "url": "https://www.mt.co.kr/industry/2026/12/29/2026122817410181516",
+   "summary": "에이데이타(대표 이동혁)가 머니투데이 주최의 '2026 제12회 대한민국 기업대상' 시상식에서 5년 연속상으로 '데이터 수집·연계 솔루션' 부문 'R&D혁신 분야 대상'을 수상했다. 에이데이타는 지능형 데이터 통합·분석 기업이다. 올해 노코드 데이터 연계 솔루션 'SCV v2.0'으로 GS(굿소프트웨어) 인증 1등급과 데이터 품질인증 최고 등급 '클래스 A'를 획득했다. 서울형 R&D(연구·개발) 과제에서 성공 판정도 받았다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "최준희, 결혼 반년만 '새출발' 선언..\"행복하지 않은 곳에 머무르기 싫어\"[전문]",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:04 KST",
+   "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/GQZTSMRYGUYDSOBXMQ3DAYZRGA/",
+   "summary": "배우 故최진실의 딸 최준희가 기존에 협업을 이어오던 회사를 떠나 새로운 출발에 나선다.29일 최준희는 자신의 소셜 계정에 \"2026년의 끝자락에서 오랜 고민 끝에 한가지 소식을 전하려 합니다!\"라며 장문의 글을 올렸다.그는 \"저는 지난 4~5년간 함께해온 기존 회사와의 협업을 마무리 하고 새로운 출발을 하기로 결정했습니다! 단순히 제품을 판매하는 인플루언서",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "신차 네 대 중 한 대는 전기차…내연기관 시대 저문다",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:02 KST",
+   "url": "https://www.hankyung.com/article/2026122976551",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "공유, 소아암 환아 위해 1억 원 기부..재단 기부액만 2억 원 [공식]",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:01 KST",
+   "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/29/GM2GGYZSHE2GCZBYMU3GKYTDG4/",
+   "summary": "배우 공유가 소아암 치료비 지원을 위해 1억 원을 기부했다.28일 한국백혈병어린이재단은 배우 공유가 소아암 치료비 1억 원을 지원했다고 밝혔다. 이는 공유가 2017년 1억 원을 지원한 데 이어 두 번째 후원이다.공유의 기부금 전액은 소아암 및 희귀난치성 질환을 진단받고 치료 중인 어린이들의 치료비로 전액 지원될 예정이다.이와 함께 공유의 팬클럽 ‘YOO&",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "현대차그룹, 10대 시장 중 6곳서 중국에 밀려…\"2~3년이 고비다\"",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:00 KST",
+   "url": "https://www.hankyung.com/article/2026122976581",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "이억원, 전통시장서 민생대책 직접 소개…\"성장 온기 골목까지\"",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:00 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261229130900002",
+   "summary": "(서울=연합뉴스) 배영경 기자 = 이억원 금융위원장이 29일 전통시장을 방문해 민생현장을 살피고 정부가 추진하는 서민금융지원 방안들을 직접 소개...",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "금융통화위원회 의사록(2026년 제24차)(2026.12.10)",
+   "source": "한국은행 보도자료",
+   "lang": "ko",
+   "section": "policy",
+   "published": "2026-12-29 16:00 KST",
+   "url": "https://www.bok.or.kr/portal/bbs/P0000559/view.do?nttId=11068166&menuNo=",
+   "summary": "undefined",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "韓国、低信用者向け融資を拡充 自営業者の債務調整も",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:00 KST",
+   "url": "https://biz.chosun.com/jp/jp-finance/2026/12/29/IYT4UT22EFFW5PADVBWQKURX6Q/",
+   "summary": "信用度が下位50%以下で年収が3500万ウォン以下の人に、最大200万ウォンを年4.5%の金利で最長10年間貸し付ける「民生守りクレジット」が登場する。来年から、ヘッサルローン特例保証の融資を延滞なく返済した人には、支払った利息の半分が還付される。 金融委員会は29日、「3大民生プロジェクト」のうち、庶民金融分野のこうした支援策を紹介した。民生守りクレジットは、緊急の生活資金を必要とする庶民が違法な貸金業者に頼らずに済むようにするための商品だ。 この商品は当初100万ウォンを貸し付け、6カ月間真面目に返済すれば、さらに100万ウォンを貸し付ける。100万ウォンを10年間借りると、毎月元利金1万ウォンを返済することになる。年間の供給規模は6000億ウォンで、政府と民間が半分ずつ負担する。返済をきちんと続けた人は、1年後にミソ金融の生活資金（500万ウォン）、2年後に銀行の信用ローンであるチンゴムダリローン（3000万ウォン）を利用する機会を得る。 ヘッサルローン特例保証の現在の金利は年12.5%だ。1000万ウォンを返済期間3年で借り、延滞なく返済すると、3年間の利息95万ウォンが還付さ",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "'안세영 새 라이벌 등장하나' 2년 전 10-21, 6-21로 완패했던 17세 日 여고생, 15점제서 야마구치 꺾었다",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:00 KST",
+   "url": "https://biz.chosun.com/sports/sports_general/2026/12/29/MI2GEYTDMM4WKOLGME4GGNJUGA/",
+   "summary": "'배드민턴 여제' 안세영(24, 삼성생명)의 새로운 경쟁자가 일본에서 등장한 것일까. 17세 여고생이 일본 여자 배드민턴 간판 야마구치 아카네(29)를 무너뜨렸다.마쓰모토 사키(17)는 29일 일본 도쿄 게이오 아레나에서 열린 제80회 전일본종합배드민턴선수권대회 여자 단식 준결승에서 야마구치에 2-1(13-15, 17-15, 15-13)로 역전승을 거뒀다.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "저신용자에 최대 200만원 연 4.5%로 대출… 햇살론 잘 갚으면 이자 절반 환급",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 16:00 KST",
+   "url": "https://biz.chosun.com/stock/finance/2026/12/29/FTJAOBKODFGLFBGETGY2O32S7U/",
+   "summary": "신용 하위 50% 이하이면서 연 소득 3500만원 이하인 사람에게 최대 200만원을 연 4.5% 금리로 최장 10년간 빌려주는 ‘민생지킴크레딧’이 나온다. 내년부터 햇살론 특례보증을 연체 없이 갚은 사람은 낸 이자의 절반을 돌려받는다. 금융위원회는 29일 ‘3대 민생 프로젝트’ 가운데 서민금융 분야의 이 같은 지원 방안을 소개했다. 민생지킴크레딧은 긴급한 생계 자금이 필요한 서민이 불법 사금융에 빠지지 않도록 하기 위한 상품이다. 이 상품은 처음에 100만원을 빌려주고, 6개월간 성실하게 갚으면 100만원을 추가로 빌려준다. 100만원을 10년간 빌리면 매월 원리금 1만원을 갚게 된다. 연간 공급 규모는 6000억원으로, 정부와 민간이 절반씩 부담한다. 성실 상환자는 1년 후 미소금융 생계자금(500만원), 2년 후 은행권 신용대출인 징검다리론(3000만원)을 이용할 기회를 얻는다. 햇살론 특례보증의 현재 금리는 연 12.5%다. 1000만원을 3년 만기로 빌려 연체 없이 갚으면 3",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "교차로 앞, 지금 가도 될까…'바뀐 교통법' 차가 알려준다",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 15:58 KST",
+   "url": "https://www.hankyung.com/article/2026122976611",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "라이브 커머스 경연 '엑스더리그' 글로벌 서밋 개최",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 15:58 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261229137100371",
+   "summary": "(서울=연합뉴스) 강성철 기자 = 라라스테이션(대표 이철호)과 한국아태경제협회(이사장 지영모)는 내년 1월 6일 서울에서 글로벌 커머스 경연인 ...",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "삼성카드 '조건 없이' 해외 결제액 3.5% 할인",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 15:57 KST",
+   "url": "https://www.hankyung.com/article/2026122976601",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "SC제일은행, 자산 10억 넘는 고객 전담 서비스",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 15:56 KST",
+   "url": "https://www.hankyung.com/article/2026122976591",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "차세대 전기차 'GLB' 상륙…10분 충전으로 260㎞ 질주",
+   "source": "한국경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 15:55 KST",
+   "url": "https://www.hankyung.com/article/2026122976651",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "신한은행 올해 성과급 350%+α…최대 520% 전망",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 15:53 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261229135800002",
+   "summary": "(서울=연합뉴스) 채새롬 기자 = 신한은행이 직원들에게 역대 최대 수준의 경영성과급을 지급한다.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[특징주] 삼전, 배당락에도 1%대 상승 마감…하닉은 2.0%↑(종합)",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 15:52 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261229040051008",
+   "summary": "(서울=연합뉴스) 황철환 기자 = 삼성전자[005930]와 SK하이닉스[000660]가 29일 각각 1%와 2%대의 상승률을 기록한 채 정규장 ...",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "AI가 의사 역할 얼마나 대체하나…의료 AI 수가 논의 핵심 쟁점",
+   "source": "청년의사",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2026-12-29 15:44 KST",
+   "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045888",
+   "summary": "의료 AI를 건강보험에 정식 등재하는 논의를 두고 산업계와 정부의 시각차가 드러났다. 산업계는 제품의 임상적 가치에 따라 수가를 차등 가산해야 한다고 제안했지만, 정부는 AI가 의료진의 역할을 얼마나 보조하거나 대체하는지에 따라 보상 방식을 세밀하게 따져야 한다며 신중한 입장을 보였다.한국의료기기산업협회는 지난 28일 국회 보건복지위원회 이인영·남인순 의원(더불어민주당)과 의원회관에서 '의료AI의 지속가능한 발전과 국민 의료혁신을 위한 건강보험 정식등재 방안'을 주제로 정책 토론회를 개최했다.뷰노 이예하 대표와 루닛 김기환 전무는",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "공공부문 청년 3% 이상 의무고용, 3년 연장…국회 본회의 통과",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 15:44 KST",
+   "url": "https://www.yna.co.kr/view/AKR20261229131100530",
+   "summary": "(서울=연합뉴스) 옥성구 기자 = 공공부문의 청년 의무 고용률을 정원의 3% 이상으로 규정한 청년의무고용제의 유효기간이 3년 연장됐다.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Cost of living increases raise debt concerns",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-29 15:28 KST",
+   "url": "https://www.bbc.co.uk/news/articles/cwkgg05kpddmo?at_medium=RSS&at_campaign=rss",
+   "summary": "One charity says it is expecting \"record numbers of clients coming to register for help\".",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "부정행위 적발에도 전원 재시험 택한 조선의대…왜?",
+   "source": "청년의사",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2026-12-29 15:28 KST",
+   "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045886",
+   "summary": "조선의대가 시험 부정행위가 적발된 학생들에 대한 별도 징계 없이 전체 수강생을 대상으로 재시험을 실시해 논란이 일고 있다. 부정행위와 무관한 학생들까지 시험을 다시 치르게 되면서 평가의 공정성을 둘러싼 불만도 나오고 있다.조선대에 따르면 조선의대는 오는 1월 5일 부정행위가 발생한 본과 2학년 전공필수 과목인 순환기학 수강생 전체를 대상으로 재시험을 실시할 예정이다.앞서 지난 10월 컴퓨터 기반 시험(CBT)으로 치러진 순환기학 시험에서 문항에 포함된 사진이 누락돼 시험이 20여분간 중단됐다. 이 과정에서 일부 학생이 인터넷에 접속",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[의료계 10대 뉴스⑤] 비급여에 칼 댄 정부…첫 타깃은 도수치료",
+   "source": "청년의사",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2026-12-29 15:27 KST",
+   "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045825",
+   "summary": "2026년은 ‘결정’의 해였다. 의대 정원과 의대 3곳 신설, 수가체계 개편, 도수치료 관리급여가 잇따라 확정됐다. 그러나 결정됐다고 해결된 건 아니었다. 책임과 부담을 누가 질지를 두고 현장은 여전히 들끓었다. 청년의사는 의료계를 뒤흔든 ‘10대 뉴스’와 작지 않은 파장을 남긴 ‘언저리 뉴스’로 2026년을 정리했다.대표적인 비급여 항목인 도수치료가 건강보험 관리체계 안으로 들어왔다. 정부가 비급여 진료의 오남용을 줄이기 위해 도입한 관리급여의 첫 적용 사례다. 의료기관마다 달랐던 도수치료 가격을 통일하고 치료 횟수까지 제한하면서",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[언저리뉴스⑤] 실수 알렸더니 면허정지…“누가 보고하겠나”",
+   "source": "청년의사",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2026-12-29 15:27 KST",
+   "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045756",
+   "summary": "2026년은 ‘결정’의 해였다. 의대 정원과 의대 3곳 신설, 수가체계 개편, 도수치료 관리급여가 잇따라 확정됐다. 그러나 결정됐다고 해결된 건 아니었다. 책임과 부담을 누가 질지를 두고 현장은 여전히 들끓었다. 청년의사는 의료계를 뒤흔든 ‘10대 뉴스’와 작지 않은 파장을 남긴 ‘언저리 뉴스’로 2026년을 정리했다.한 의사는 이미 쓴 빈 주사기를 새것으로 착각했다. 다른 의사는 유효기한이 하루 지난 백신을 놓았다. 둘 다 고의가 아니었고, 환자에게 감염이나 부작용은 확인되지 않았다. 두 의사 모두 환자 측에 실수를 알렸다. 그래",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[의료산업 10대 뉴스⑤] 진격의 K-바이오…2년 연속 기술수출 20조 시대",
+   "source": "청년의사",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2026-12-29 15:26 KST",
+   "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045782",
+   "summary": "2026년 국내 제약바이오산업은 비만치료제와 뷰티·더마 시장으로 외연을 넓히고 기술수출 20조원 시대를 열었다. 그러나 불투명한 공시와 근거가 부족한 비급여 치료는 신뢰라는 해묵은 과제를 다시 드러냈고, 약가제도 개편까지 맞물리며 산업은 규모를 넘어 연구개발의 질과 정보의 투명성, 임상적 근거로 평가받게 됐다. 청년의사는 올해 제약바이오산업의 성과와 이면의 균열을 보여준 10대 뉴스를 선정했다.국내 제약바이오 산업이 2년 연속 기술수출 20조 원 고지를 밟으며 글로벌 신약 개발 시장에서 두각을 드러냈다. 지난해 사상 처음으로 18조",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "건강정보 찾는 3명 중 1명, 생성형 AI 활용…60대도 33%",
+   "source": "청년의사",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2026-12-29 15:25 KST",
+   "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045887",
+   "summary": "건강정보를 찾는 국민 3명 중 1명은 생성형 인공지능(AI)을 주요 탐색 경로로 활용하는 것으로 나타났다. 건강정보 탐색 경로로 생성형 AI를 선택한 비율이 1년 새 14.7%p 증가하면서 인터넷 포털과 온라인 동영상 플랫폼에 이어 3위에 올랐다.한국건강증진개발원은 지난 28일 이같은 내용이 담긴 ‘2026년 건강정보 인식조사’ 결과를 발표했다.이번 조사는 국민의 건강정보 이용 현황과 이해·활용 수준을 파악하기 위해 지난해에 이어 두 번째로 실시됐다. 지난 10월 29일부터 11월 3일까지 만 19~79세 성인 1,000명을 대상으",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
+   "source": "CNBC top news",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-29 15:20 KST",
+   "url": "https://www.cnbc.com/2026/12/29/global-markets-year-in-charts.html",
+   "summary": "From oil and jet fuel to Nvidia, gold and government bonds, eight charts show how the Iran war and the AI boom reshaped global markets in 2026.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "뻥튀기된 임원 보수 공시 손질···퇴직금, 근무기간따라 반영한다",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-29 15:15 KST",
+   "url": "https://www.hankyung.com/article/202612298646i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "강진두 KB증권 대표, '사람 살리는 금융' 캠페인 동참",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-29 15:14 KST",
+   "url": "https://www.hankyung.com/article/2026122986476",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "올해만 230조 넘게 팔아치운 외국인…‘이 숫자’ 때문에 믿질 못한다",
+   "source": "매일경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-29 15:12 KST",
+   "url": "https://www.mk.co.kr/news/stock/12244670",
+   "summary": "韓 공포지수 두달째 최고치 외국인 코스피 복귀에 걸림돌연일 고공행진을 이어가고 있는 코스피 시장 변동성지수가 하향 안정화돼야 외국인 투자자가 시장에 복귀할 것이라는 분석이 나왔다...",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "밖에서 사먹는 건 ‘커피’ 뿐입니다…식당·숙박업소, 코로나 때보다 줄어",
+   "source": "매일경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 15:11 KST",
+   "url": "https://www.mk.co.kr/news/economy/12244667",
+   "summary": "5년새 심화된 韓산업 양극화 전체 사업체 35만개 늘었지만 영세 제조·건설은 경기 직격탄 전체 종사자는 107만명 증가 절반 이상이 고령층 돌봄인력지난해 내수경기가 크게 위축되면서..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "코스피에 삼전닉스 빼면 뭐가 남죠?…“대만의 호국신산은 여럿입니다”",
+   "source": "매일경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-29 15:11 KST",
+   "url": "https://www.mk.co.kr/news/stock/12244666",
+   "summary": "반도체 쏠림 적은 대만 증시 AI 서버 제조·냉각 장비 약진 TSMC 뺀 상장사 이익 92%↑ 대형주 50개 담은 대표ETF TSMC 주주보다 투자자 많아 하락장때 더 사는 ‘월급..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "약가 인하, P-CAB 판도 변화, IPO시장 해빙... 새해 제약 관전 포인트 10",
+   "source": "히트뉴스",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2026-12-29 15:08 KST",
+   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82016",
+   "summary": "2027년 제약바이오업계는 연초부터 시험대에 오른다. 1월 케이캡, 4월 HLB 간암 신약이 미국 허가의 갈림길에 서고, 4월에는 약 1만2000개 품목의 약값 조정이 시작된다. 안방에서는 비만약과 위식도역류질환 치료제 시장의 자리다툼이 거세지고, 얼어붙은 공모시장은 봄을 기다린다. 약값은 깎이고 경쟁자는 느는 새해, 제약사는 무엇으로 먹고살까. 가 내년 산업계의 판을 가를 이슈 10개를 짚었다. 1 4월 약가 인하1만1953개 품목의 희비 갈린다내년 4월 제약업계에는 폭풍우가 몰아친다. 정부의 약가제도 개편에 따라 기등",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "새 원료의약품은 올해도 '메이드 인 친디아'였다",
+   "source": "히트뉴스",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2026-12-29 15:06 KST",
+   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82022",
+   "summary": "올해도 지난해와 마찬가지로 식품의약품안전처에 등록된 원료의약품 가운데 80% 이상이 인도산이거나 중국산이다. 중국에서는 만성질환약과 비만약의 원료가, 인도에서는 특허가 남은 신약의 원료가 들어왔다. 지난 8월부터 자체 합성 원료 의약품의 약가를 가산하고 있지만 국산은 41건에 그쳤다. 올해 895건의 신규 등록 현황에서 약가인하를 맞은 제약업계의 속내를 읽어봤다. 새 원료 중 84%, 인도와 중국에서 왔다원료의약품 등록(DMF)은 약에 쓸 원료를 누가 어디서 만드는지 식약처에 올려두는 제도로 제약사의 개발 현황을 엿볼 수 있다.20",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "급여 문턱 높은데 신약 봇물… 다국적사 새해 생존전략은?",
+   "source": "히트뉴스",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2026-12-29 15:05 KST",
+   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82114",
+   "summary": "[히트뉴스=최선 기자] 2027년 국내 다국적제약사들은 신약의 신규 진입과 기존 블록버스터의 급여 확대가 맞물리며 성장 전략에 전환점을 맞을 전망이다. 비만과 알츠하이머병처럼 새로운 치료 시장을 형성하는 신약들이 국내 시장 진입을 앞두고 있는 가운데, 항암제와 면역질환 치료제는 적응증 확대와 건강보험 급여를 통해 환자 접근성을 높이는 데 주력하고 있다. 여기에 폐섬유증과 혈액암, 난임 등 미충족 수요가 큰 분야에서도 새로운 기전과 제형을 앞세운 경쟁이 이어질 것으로 보인다.특히 2027년은 글로벌 제약사들이 확보한 차세대 성장 품목",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "씨투스건조시럽 제네릭 8종 내년 1월 급여 출격",
+   "source": "히트뉴스",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2026-12-29 15:05 KST",
+   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82110",
+   "summary": "[히트뉴스=이현주 기자] 알레르기 비염 치료에 사용되는 삼아제약의 '씨투스건조시럽'(성분 프란루카스트) 제네릭 8개 품목이 내년 1월 건강보험 급여권에 진입한다.추가 허가를 받은 4개 품목까지 등재되면 다품목 등재관리 적용을 피할 수 있는 진입 문은 사실상 닫히게 된다.28일 관련 업계에 따르면 건강보험정책심의위원회는 서면심의를 통해 내년 1월 1일자로 프란루카스트 건조시럽 제네릭 8개 품목에 대해 급여를 결정했다.자체 생물학적동등성시험과 등록 원료의약품(DMF) 사용 등 기준요건 2개를 모두 충족한 팜젠사이언스 '프란루건조시럽'과",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "항균제 '타우로리딘'의 역주행… 삼진이 키운 시장에 12개사 참전",
+   "source": "히트뉴스",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2026-12-29 15:04 KST",
+   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82115",
+   "summary": "[히트뉴스=최선재 기자] 오래된 항균제 성분이 제약업계의 새로운 격전지로 떠올랐다. 삼진제약이 홀로 키워온 타우로리딘 시장에 후발 제약사들이 잇따라 뛰어들면서다. 수술 현장에서 오랫동안 사용된 성분이 최근 정형외과 수술 수요 변화와 비급여 시장 확대를 타고 다시 성장하자, 제약사들이 새로운 사업 기회를 포착한 모습이다. 특히 무균 주사제 생산 역량을 갖춘 수탁업체들이 시장 진입의 발판을 마련하면서 삼진제약 중심의 시장 구도에도 변화가 예고된다.28일 식품의약품안전처 품목허가 정보에 따르면 올해 들어 타우로리딘 성분 주사제 12개 품",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "美 쿠바 공습 명분 된 '드론'…트럼프가 찍자 6646억 잭팟",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-29 15:01 KST",
+   "url": "https://www.hankyung.com/article/202612298453i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[단독] 큐로셀 CAR-T 치료제 국내 환자 첫 투약 개시",
+   "source": "한국경제 IT",
+   "lang": "ko",
+   "section": "ai",
+   "published": "2026-12-29 14:54 KST",
+   "url": "https://www.hankyung.com/article/202612298561i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "안 추운 겨울의 역습…\"백화점 '빅3' 목표주가 하향 조정\"",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-29 14:40 KST",
+   "url": "https://www.hankyung.com/article/202612298374i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[오후시황] 태양광株 급등에 코스닥 2% 넘게 상승…HD현대에너지솔루션 26%↑",
+   "source": "한국경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-29 14:37 KST",
+   "url": "https://www.hankyung.com/article/202612298497i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[단독] 전태연 알테오젠 대표 \"내년에도 빅딜 추진…2031년 SC 제품 11개 상업화\"",
+   "source": "한국경제 IT",
+   "lang": "ko",
+   "section": "ai",
+   "published": "2026-12-29 14:34 KST",
+   "url": "https://www.hankyung.com/article/202612298340i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "'국민 메신저' 카카오톡마저 제쳤다…한국인들 푹 빠진 앱",
+   "source": "한국경제 IT",
+   "lang": "ko",
+   "section": "ai",
+   "published": "2026-12-29 14:30 KST",
+   "url": "https://www.hankyung.com/article/202612298474g",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "We fear our 401(k) will run out — so why do we treat our paychecks as infinite?",
+   "source": "MarketWatch top stories",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-29 14:30 KST",
+   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Opinion: STAT+: Why I’m so hopeful about the future of dementia",
+   "source": "STAT",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-29 14:30 KST",
+   "url": "https://www.statnews.com/2026/12/29/dementia-experience-mind-theory-autonomy-holidays/?utm_campaign=rss",
+   "summary": "“I think we’re getting closer to talking about dementia for what it is: a problem of the mind,” writes Jason Karlawish.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+   "source": "CNBC top news",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-29 14:17 KST",
+   "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+   "summary": "Dozens of vessels were attacked in and around Hormuz from Dec. 14. Iran says direct talks hinge on Washington meeting its demands.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "The ‘Netanyahu Intifada’",
+   "source": "FT home",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-29 14:00 KST",
+   "url": "https://www.ft.com/content/7215d45b-7f17-4ace-9317-7b24581d9b2d",
+   "summary": "Gadi Eisenkot’s new Israeli government is facing a domestic crisis spurred on by former premier Benjamin Netanyahu",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "European IPOs buck global trend to shrink in 2026",
+   "source": "FT home",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-29 14:00 KST",
+   "url": "https://www.ft.com/content/5325fdfe-333f-47cc-89df-28e8b371a901?syn-25a6b1a6=1",
+   "summary": "Many candidates shifted plans due to volatile geopolitics and turmoil in key sectors such as software and defence",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Gibraltar’s new leader refuses to negotiate sovereignty with Spain",
+   "source": "FT home",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-29 14:00 KST",
+   "url": "https://www.ft.com/content/d321217d-99f2-4c7c-a071-36e114930b6c?syn-25a6b1a6=1",
+   "summary": "The Rock’s British status is a visceral issue for many on the Spanish right",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "내년엔 4500피? 7800피? … ‘위대한 투자자’ 7인의 증시 대예측",
+   "source": "매일경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-29 14:00 KST",
+   "url": "https://www.mk.co.kr/news/stock/12244206",
+   "summary": "2027 증시 대예측 ① 시장 전망2027년 주식시장은 어떤 흐름일까. 상고하저일까, 상저하고일까. 매경플러스가 국내 자산운용업계를 대표하는 펀드매니저 7명에게 새해 증시 전망을 ..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "40대 김차장의 30년 뒤 모습? … 퇴직연금·연금저축·ISA ‘세 바구니’에 달려",
+   "source": "매일경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-29 14:00 KST",
+   "url": "https://www.mk.co.kr/news/stock/12244198",
+   "summary": "세후 1%포인트가 30년 뒤를 가른다2027년을 앞두고 포트폴리오를 이야기하면 대부분 “뭐 사야 해요?”라고 묻는다. S&P500인지 나스닥100인지, 금인지 미 국채인지를 고민한..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
+   "source": "CNBC top news",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-29 13:42 KST",
+   "url": "https://www.cnbc.com/2026/12/29/chip-export-bill-us-china.html",
+   "summary": "The export-controls legislation comes after a six-month extension of the trade truce between Washington and Beijing.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "source": "MarketWatch top stories",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-29 13:25 KST",
+   "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "summary": "The National Security Agency warned that AI’s ability to improve itself could overwhelm current security defenses.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+   "source": "CNBC top news",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-29 12:44 KST",
+   "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+   "summary": "The Iran war disrupted Dubai's crypto industry, but exchange flows recovered within weeks. Oil prices and U.S. sanctions could shape what happens in 2027.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "컴퓨터 속까지 들여다본 클로드…논란 일자 결국 기능 삭제",
+   "source": "한국경제 IT",
+   "lang": "ko",
+   "section": "ai",
+   "published": "2026-12-29 12:11 KST",
+   "url": "https://www.hankyung.com/article/202612298201i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+   "source": "CNBC top news",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-29 11:47 KST",
+   "url": "https://www.cnbc.com/2026/12/28/trump-cuba-strikes-press-conference.html",
+   "summary": "Trump called the strike on Cuba a \"complete success,\" but suggested that further U.S. military action was still on the table.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "장명호 지아이이노베이션 대표 “약 두 개 효과를 하나로…차세대 알레르기 신약 도전”",
+   "source": "한국경제 IT",
+   "lang": "ko",
+   "section": "ai",
+   "published": "2026-12-29 11:39 KST",
+   "url": "https://www.hankyung.com/article/202612297982i",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Who really is in charge in Cuba?",
+   "source": "FT home",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-29 11:22 KST",
+   "url": "https://www.ft.com/content/5153bebc-6f3d-48c0-adc4-ad0711c36b72?syn-25a6b1a6=1",
+   "summary": "Communist regime’s complex power structure has hampered negotiations with the US",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "source": "MarketWatch top stories",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-29 10:30 KST",
+   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
+   "source": "MarketWatch top stories",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-29 10:15 KST",
+   "url": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "summary": "“He has given them until March 2027 to move out.”",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Kansas City’s Taylor Swift Era Has Been Good for Business",
+   "source": "NYT Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-29 10:09 KST",
+   "url": "https://www.nytimes.com/2026/12/28/business/media/taylor-swift-kansas-city.html",
+   "summary": "The pop princess pledged her loyalty to Travis Kelce’s team and vibes. Their love story has created a mini industry for boutiques, hair salons and even a look-alike.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Chinese stock markets hit by ‘absolutely brutal’ tech sell-off in 2026",
+   "source": "FT home",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-29 10:00 KST",
+   "url": "https://www.ft.com/content/170875c3-557b-4b06-a8a9-0150c325d6c0?syn-25a6b1a6=1",
+   "summary": "CSI 300 index on track for its biggest annual slide since the pandemic",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Sound smart this holiday season with these conversation starters around AI, wealth and more",
+   "source": "MarketWatch top stories",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-29 09:50 KST",
+   "url": "https://www.marketwatch.com/story/sound-smart-at-your-holiday-table-with-these-conversation-starters-around-ai-wealth-and-more-0300d163?mod=mw_rss_topstories",
+   "summary": "Worried about awkward silence? Make small talk with the best of MarketWatch.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "section": "ai",
+   "published": "2026-12-29 07:30 KST",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "summary": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+   "source": "CNBC top news",
+   "lang": "en",
+   "section": "markets",
+   "published": "2026-12-29 07:02 KST",
+   "url": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+   "summary": "U.S. investors, dealt a regulatory blow after funding Indian online gaming companies, are now backing domestic prediction markets instead.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Can a word-guessing game keep AI under control?",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "section": "ai",
+   "published": "2026-12-29 06:27 KST",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+   "source": "TechCrunch AI",
+   "lang": "en",
+   "section": "ai",
+   "published": "2026-12-29 05:33 KST",
+   "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+   "summary": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
+   "source": "CNBC technology",
+   "lang": "en",
+   "section": "ai",
+   "published": "2026-12-29 05:06 KST",
+   "url": "https://www.cnbc.com/investingclub/2026/12/28/were-starting-positions-in-what-jim-cramer-calls-two-generational-stocks.html",
+   "summary": "Here's why Jim wanted to pull the trigger on this year's two largest IPOs on Monday morning.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Only 1 in 7 Biopharma Launches Breaks Out…",
+   "source": "Fierce Biotech",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-29 05:05 KST",
+   "url": "https://www.fiercebiotech.com/resource/only-1-7-biopharma-launches-breaks-out",
+   "summary": "Only 1 in 7 Biopharma Launches Breaks Out… More than half fall short of expectations, and the molecule is rarely the reason. This white paper draws on nearly 400 launches to show what the winners do differently. pesurya Mon, 12/28/2026 - 15:05 Blue Matter Consulting Resource Type Whitepaper Blue Matter Mon, 12/28/2026 - 15:05 Biotech Landing Page Url Learn More Byline Presented by Blue Matter, strategic consultants in the life sciences",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "iM금융지주 황병우 회장 연임",
+   "source": "매일경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 04:08 KST",
+   "url": "https://www.mk.co.kr/news/economy/12244489",
+   "summary": "황병우 iM금융지주 회장(사진)이 연임에 성공했다. 28일 iM금융지주 회장후보추천위원회는 회의를 열고 차기 회장 후보로 황 회장을 추천했다고 밝혔다. 회추위는 앞서 지난 9월 ..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Singapore Charges Megaspeed in Nvidia Chip Diversion Case",
+   "source": "NYT Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-29 04:03 KST",
+   "url": "https://www.nytimes.com/2026/12/28/business/singapore-megaspeed-charges.html",
+   "summary": "The city-state is under mounting pressure to demonstrate that it is not a conduit for advanced American technology that Washington is trying to keep out of China’s hands.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[단독] “공무원도 9천피는 못참죠”…마통 빚투 4년만에 늘었다는데",
+   "source": "매일경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 03:54 KST",
+   "url": "https://www.mk.co.kr/news/economy/12244488",
+   "summary": "4년간 줄었던 공무원 사용액 올해 상반기에 6% 넘게 증가 직장인 포함 총 10조원 돌파줄곧 감소하던 공무원 마이너스통장 사용이 올해 늘어난 것으로 나타났다. 상반기 증시 활황에 ..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Lutnick’s Department Was Used to Move TikTok Funds to Trump’s Projects",
+   "source": "NYT Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-29 03:52 KST",
+   "url": "https://www.nytimes.com/2026/12/28/us/politics/tiktok-settlement-payment.html",
+   "summary": "Democratic senators said the social media giant provided details on a legal settlement that was routed to President Trump’s Washington makeover without congressional approval.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[단독] “저기는 성과급 520% 준대요”…눈치싸움 시작된 ‘호실적’ 은행권",
+   "source": "매일경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 03:48 KST",
+   "url": "https://www.mk.co.kr/news/economy/12244487",
+   "summary": "신한銀, 성과급 520% 축포 쏘자 역대급 실적 다른 은행원도 기대 작년 350%보다 최대 170%P ↑ 대신 임금인상률은 3%로 제한해신한은행 노사가 역대 최대 수준인 ‘520..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "AI is making recruiters return to old talent-hunting ways",
+   "source": "Economist finance",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-29 03:44 KST",
+   "url": "https://www.economist.com/finance-and-economics/2026/12/28/ai-is-making-recruiters-return-to-old-talent-hunting-ways",
+   "summary": "Bot-generated CVs are eroding the value of digital applications",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "U.S. Cities Turn to Public Power Amid Outages and Poor Service",
+   "source": "NYT Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-29 03:18 KST",
+   "url": "https://www.nytimes.com/2026/12/28/business/energy-environment/electric-utilities-local-power.html",
+   "summary": "Residents and local leaders in some places are responding to poor service and rising electricity costs by seeking to break up with the investor-owned utilities that serve most Americans.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "DN솔루션즈, BNK경남은행과 협력기업 금융지원",
+   "source": "매일경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2026-12-29 03:16 KST",
+   "url": "https://www.mk.co.kr/news/society/12244476",
+   "summary": "200억원 규모 협력사 금융지원 대출금리 최대 3.5%P 감면DN솔루션즈가 BNK경남은행와 손잡고 중소기업의 금융비용 부담 완화와 성장 기반 강화에 나선다 28일 DN솔루션즈는 B..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Former HHS spokesperson calls Trump administration 'a joke'",
+   "source": "Endpoints News",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-29 03:00 KST",
+   "url": "https://endpoints.news/former-hhs-spokesperson-calls-trump-administration-a-joke/",
+   "summary": "Andrew Nixon, a former spokesperson for President Donald Trump’s health department, went scorched earth in a series of tweets over the weekend criticizing current senior officials. At the center of his frustrations is Stefanie Spear ...",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Bone Marrow Transplant From Highly Matched Unrelated Donors Outperforms Immunosuppressive Therapy in Children and Young Adults With Severe Aplastic Anemia in Randomized Trial",
+   "source": "OncLive",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-29 01:00 KST",
+   "url": "https://www.onclive.com/view/bone-marrow-transplant-from-highly-matched-unrelated-donors-outperforms-immunosuppressive-therapy-in-children-and-young-adults-with-severe-aplastic-anemia-in-randomized-trial",
+   "summary": "Matched unrelated donor transplant improved failure-free survival vs immunosuppressive therapy in young patients with severe aplastic anemia.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "source": "The Verge AI",
+   "lang": "en",
+   "section": "ai",
+   "published": "2026-12-29 00:13 KST",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relationship with China.\" […]",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Building a Culture That Lasts: Daniel J. George, MD, and the Art of Balance",
+   "source": "OncLive",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-29 00:00 KST",
+   "url": "https://www.onclive.com/view/building-a-culture-that-lasts-daniel-j-george-md-and-the-art-of-balance",
+   "summary": "With a collaborative spirit and a focus on building a culture that endures, Daniel J. George, MD, has shaped one of the nation’s leading genitourinary oncology programs and advanced research in prostate, kidney, and bladder cancers.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Finding the Right Current: Redefining Care for BRAF-Mutant CRC Through Serendipity and Team Science",
+   "source": "OncLive",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-28 23:00 KST",
+   "url": "https://www.onclive.com/view/finding-the-right-current-redefining-care-for-braf-mutant-crc-through-serendipity-and-team-science",
+   "summary": "Scott Kopetz, MD, PhD, has spent 2 decades proving that the biggest advances in the field come from strong frameworks, collaboration, and a willingness to follow the science.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Ongoing Trials and the Future of Small Cell Lung Cancer Care",
+   "source": "OncLive",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-28 22:05 KST",
+   "url": "https://www.onclive.com/view/ongoing-trials-and-the-future-of-small-cell-lung-cancer-care",
+   "summary": "Panelists look ahead to ongoing trials that may further reshape small cell lung cancer treatment.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "I’m ready to hand my inbox over to AI",
+   "source": "The Verge AI",
+   "lang": "en",
+   "section": "ai",
+   "published": "2026-12-28 22:00 KST",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "summary": "I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Managing an inbox is a chore that's rarely worth the effort. But I think the time is near […]",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Target Engagement and Tumor Microenvironment Biomarkers",
+   "source": "OncLive",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-28 22:00 KST",
+   "url": "https://www.onclive.com/view/target-engagement-and-tumor-microenvironment-biomarkers",
+   "summary": "John M. Kaczmar, MD, explains that pembrolizumab, when it works, produces the durable responses that form the tail of the survival curve in human papillomavirus (HPV)-negative head and neck cancer.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "The year AI broke our faith in the written world",
+   "source": "The Verge AI",
+   "lang": "en",
+   "section": "ai",
+   "published": "2026-12-28 21:30 KST",
+   "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+   "summary": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely generated, or perhaps assisted, by large language models. […]",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Big Deals Dominated 2026. Can 2027 Repeat That Success?",
+   "source": "NYT Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-28 21:13 KST",
+   "url": "https://www.nytimes.com/2026/12/28/business/dealbook/year-in-deals.html",
+   "summary": "Giant takeovers and I.P.O.s, largely tied to the artificial intelligence boom, helped drive the year in deal-making. But major challenges loom.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Moderna/Recordati mRNA drug hits the mark in rare disease PA",
+   "source": "pharmaphorum",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-28 21:09 KST",
+   "url": "https://pharmaphorum.com/news/modernarecordati-mrna-drug-hits-mark-rare-disease-pa",
+   "summary": "Moderna/Recordati mRNA drug hits the mark in rare disease PA Phil.Taylor Mon, 28/12/2026 - 12:09",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "The AI race to where?",
+   "source": "The Verge AI",
+   "lang": "en",
+   "section": "ai",
+   "published": "2026-12-28 21:00 KST",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+   "summary": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards and accelerating the development […]",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+   "source": "CNBC health",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-28 20:00 KST",
+   "url": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
+   "summary": "The spread of measles in the U.S. threatens business and the economy in addition to public health, Jay Timmons and Jerome Adams write.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "AZ pays Ionis $374m for opt-out of Wainua alliance",
+   "source": "pharmaphorum",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-28 19:57 KST",
+   "url": "https://pharmaphorum.com/news/az-pays-ionis-374m-opt-out-wainua-alliance",
+   "summary": "AZ pays Ionis $374m for opt-out of Wainua alliance Phil.Taylor Mon, 28/12/2026 - 10:57",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "This invisible light could make indoor air safer",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "section": "ai",
+   "published": "2026-12-28 19:00 KST",
+   "url": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
+   "summary": "Hitching a ride on a microscopic respiratory particle, an influenza virus ventures from an infected person’s lungs. Before anyone else breathes it in, an air filter might capture it, ventilation might carry it outside, or—if new disease-zapping lamps catch on—a beam of invisible ultraviolet light could kill it. These lamps, which use a light called…",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "What’s next in space for 2027",
+   "source": "MIT Technology Review",
+   "lang": "en",
+   "section": "ai",
+   "published": "2026-12-28 19:00 KST",
+   "url": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
+   "summary": "In 2027 the world will mark 70 years since the dawn of the space age. It was in October 1957 that the Soviet Union launched Sputnik 1, the first human-made satellite. The USSR had dashed plans for a more sophisticated satellite in lieu of the simple, beachball-size Sputnik, which survived in Earth’s orbit for only…",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "ICH E6(R3) one year in: Sponsors learn to show their reasoning",
+   "source": "pharmaphorum",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-28 19:00 KST",
+   "url": "https://pharmaphorum.com/rd/ich-e6r3-one-year-sponsors-learn-show-their-reasoning",
+   "summary": "ICH E6(R3) one year in: Sponsors learn to show their reasoning Nicole.Raleigh Mon, 28/12/2026 - 10:00",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "AIs often abandon sound medical advice if patients resist",
+   "source": "pharmaphorum",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-28 18:45 KST",
+   "url": "https://pharmaphorum.com/news/ais-often-abandon-sound-medical-advice-if-patients-resist",
+   "summary": "AIs often abandon sound medical advice if patients resist Phil.Taylor Mon, 28/12/2026 - 09:45",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Opinion: PCOS is now PMOS. Insurance still calls one of its treatments cosmetic",
+   "source": "STAT",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-28 18:30 KST",
+   "url": "https://www.statnews.com/2026/12/28/unwanted-hair-growth-hirsutism-pmos-pcos-insurance-coverage-electrolysis/?utm_campaign=rss",
+   "summary": "“Access to electrolysis therapy for hirsutism should not be contingent on financial privilege.”",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Opinion: HIV prevention is being held back by American health policy",
+   "source": "STAT",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-28 18:30 KST",
+   "url": "https://www.statnews.com/2026/12/28/hiv-prevention-prep-yearly-injection-policy-insurance-coverage/?utm_campaign=rss",
+   "summary": "“HIV should never be a testing ground for whether American health policy can keep up with biopharmaceutical innovation.”",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "California extending genetic privacy protections to life and disability insurance on Jan. 1",
+   "source": "STAT",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-28 18:30 KST",
+   "url": "https://www.statnews.com/2026/12/28/california-safeguarding-genetic-information-act-closes-federal-loophole/?utm_campaign=rss",
+   "summary": "A California law going into effect on January 1 will make it the second state to close major gaps left by federal rules against genetic discrimination by insurers.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "STAT+: 3 major trends to watch in telehealth",
+   "source": "STAT",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-28 18:30 KST",
+   "url": "https://www.statnews.com/2026/12/28/3-major-telehealth-trends-to-watch-in-2027/?utm_campaign=rss",
+   "summary": "3 major trends to watch in telehealth: insurance coverage policy, what's next after the drug-first marketing trend, and the role of AI.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-28 18:25 KST",
+   "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+   "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-28 17:29 KST",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
+   "source": "CNBC economy",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-28 12:51 KST",
+   "url": "https://www.cnbc.com/2026/12/24/south-korea-ai-boom-2026.html",
+   "summary": "South Korea’s AI boom reshaped chip workers’ pay, drew students to semiconductor degrees and brought AI into public services and pop culture.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-28 12:37 KST",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "text": "",
+   "text_status": "not_fetched"
+  }
+ ]
+}
