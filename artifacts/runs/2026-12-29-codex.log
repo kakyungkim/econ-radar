@@ -1,0 +1,30 @@
+**2026-12-29 데일리 작성 완료** — `codex` 제공자 기록, 양식 검사와 공통 계약 검사 모두 통과했습니다.
+
+### 생성 파일
+
+| 파일 | 크기 |
+|---|---:|
+| `vault/raw/news-2026-12-29.md` | 2,418B |
+| `vault/analysis/market-2026-12-29.md` | 1,879B |
+| `vault/analysis/company-2026-12-29.md` | 1,482B |
+| `vault/daily/2026-12-29.md` | 16,051B |
+
+주제 노트 5개, 최근 7일 헤드라인, 데일리 인덱스도 갱신했습니다.
+
+### 확인한 핵심 수치
+
+- [철도 투자계획](https://www.korea.kr/news/policyNewsView.do?newsId=148978925) 230조 5천억 원, 최초 반영 사업 49개
+- [12월 기업심리지수](https://news.einfomax.co.kr/news/articleView.html?idxno=4451599) 100.7, 전월 대비 2.8포인트 하락
+- [청년 의무고용](https://www.ngonews.kr/news/articleView.html?idxno=247407) 정원 3% 이상, 2029년 말까지 연장안 통과
+- [차량관제용 알뜰폰 회선](https://biz.chosun.com/it-science/ict/2026/12/29/EYC2ZNJKSFCSDKWN4RQVXY7JLQ/) 비중 84.2%
+- [제놀루션 마곡 사옥 매각](https://www.hitnews.co.kr/news/articleView.html?idxno=82129) 237억 5천만 원
+
+### 확인 불가 항목
+
+철도 최종 고시와 개별 발주액, 기관별 실제 채용 규모, 차량 서비스 유료 전환율, 제놀루션 통합 후 비용 절감액은 확인 필요로 남겼습니다.
+
+date=2026-12-29
+provider=codex
+started_at=2026-12-29T12:30:08.169566+00:00
+finished_at=2026-12-29T12:34:36.904381+00:00
+returncode=0
