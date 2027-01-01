@@ -5,7 +5,7 @@
  "feeds": {
   "연합뉴스 경제": {
    "fetched": 120,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   },
   "한국경제 경제": {
@@ -25,28 +25,28 @@
   },
   "매일경제 경제": {
    "fetched": 50,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   },
   "매일경제 증권": {
    "fetched": 50,
-   "kept": 8,
+   "kept": 10,
    "error": ""
   },
   "머니투데이": {
    "fetched": 100,
-   "kept": 8,
+   "kept": 10,
    "error": ""
   },
   "조선비즈": {
    "fetched": 100,
-   "kept": 8,
+   "kept": 4,
    "error": ""
   },
   "Korea Times business": {
    "fetched": 0,
    "kept": 0,
-   "error": "RuntimeError: curl 22"
+   "error": ""
   },
   "한국은행 보도자료": {
    "fetched": 100,
@@ -55,17 +55,17 @@
   },
   "히트뉴스": {
    "fetched": 50,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   },
   "청년의사": {
    "fetched": 50,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   },
   "CNBC top news": {
    "fetched": 30,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   },
   "CNBC economy": {
@@ -75,17 +75,17 @@
   },
   "CNBC health": {
    "fetched": 30,
-   "kept": 0,
+   "kept": 1,
    "error": ""
   },
   "CNBC technology": {
    "fetched": 30,
-   "kept": 3,
+   "kept": 2,
    "error": ""
   },
   "MarketWatch top stories": {
    "fetched": 10,
-   "kept": 8,
+   "kept": 1,
    "error": ""
   },
   "MarketWatch MarketPulse": {
@@ -94,8 +94,8 @@
    "error": ""
   },
   "FT home": {
-   "fetched": 9,
-   "kept": 8,
+   "fetched": 10,
+   "kept": 7,
    "error": ""
   },
   "WSJ markets": {
@@ -115,12 +115,12 @@
   },
   "BBC Business": {
    "fetched": 51,
-   "kept": 8,
+   "kept": 9,
    "error": ""
   },
   "NYT Business": {
-   "fetched": 44,
-   "kept": 8,
+   "fetched": 41,
+   "kept": 9,
    "error": ""
   },
   "Economist finance": {
@@ -170,7 +170,7 @@
   },
   "OncLive": {
    "fetched": 30,
-   "kept": 7,
+   "kept": 9,
    "error": ""
   },
   "BioPharma Dive": {
@@ -194,12 +194,34 @@
    "error": ""
   },
   "MIT Technology Review": {
-   "fetched": 10,
-   "kept": 1,
-   "error": ""
+   "fetched": 0,
+   "kept": 0,
+   "error": "ParseError: not well-formed (invalid token): line 262, column 245"
   }
  },
  "items": [
+  {
+   "title": "이럴수가! 16년 만에 나란히 멈춘 농구 철인들, 일단 드로잔은 '결별 엔딩', 이정현은?",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 18:00 KST",
+   "url": "https://www.mt.co.kr/sports/2027/01/01/2026122907311264147",
+   "summary": "태평양을 사이에 두고 미국프로농구(NBA)와 한국프로농구(KBL)을 대표하는 두 '철인'이 2026년 12월, 데칼코마니처럼 닮은 마침표를 찍었다. 무려 16년 동안 한 번도 멈추지 않았던 덴버 너게츠 더마 드로잔(37)의 '연속 선발'과 원주 DB 이정현(39)의 '연속 출전' 기록이 같은 달, 나란히 벤치에서 멈춰 선 것이다. 먼저 결말이 난 쪽은 NBA 통산 득점 16위 드로잔이다. 그는 지난 16시즌 동안 자신이 뛴 1187경기에 빠짐없이 선발로 나선 자타공인 '베스트5의 상징'이었다. 하지만 이번 여름 베테랑 미니멈 계약으로 덴버 유니폼을 입은 뒤 운명이 꼬였다. 데이비드 아델만 감독이 그를 세컨드 유닛 리더로 낙점하면서 18년 커리어 처음으로 벤치 멤버가 된 것이다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "It's now easier to end a subscription - here's how to do it",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2027-01-01 17:59 KST",
+   "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
+   "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
   {
    "title": "中 저가공세 끝 보이나…사흘새 36% 급등한 이 종목 [이주의 Bull기둥]",
    "source": "매일경제 증권",
@@ -208,6 +230,61 @@
    "published": "2027-01-01 17:59 KST",
    "url": "https://www.mk.co.kr/news/stock/12247622",
    "summary": "HD현대에너지솔루션 코스피 상승률 1위 태양광 종목들 ‘동반 질주’ 中 상반기 태양광 모듈 생산량 35% ‘뚝’ 보급 확대도 호재...목표가 12만8000원올해 마지막 주 국내 증..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "キューバのラウル・カストロ氏、新年声明で団結呼びかけ",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 17:58 KST",
+   "url": "https://biz.chosun.com/jp/jp-international/2027/01/01/2SPUNK6PVNAVXKT25N4DOC6AEE/",
+   "summary": "キューバのラウル・カストロ前国家評議会議長（95）は「義務と原則のもとに団結し、我々が前進し、あらゆる障害を乗り越えると確信している」と述べた。 キューバ国営メディアなどによると、カストロ前議長は1日（現地時間）に公表した新年の声明で「より良い2027年が可能だと信じ、新年とキューバ革命勝利68周年を迎え、皆さんに心から祝福を送る」として、このように述べた。 カストロ前議長の今回の声明は、先月28日に米軍がキューバを空爆してから4日後に出された初の公のメッセージだ。カストロ前議長は米国の空爆について直接言及しなかった。 カストロ前議長は兄のフィデル・カストロとともに1959年のキューバ共産革命を主導した人物だ。革命直後に就いた国防相の座を2008年まで守り、約49年間在任した。 その後、兄が務めていた国家元首に相当する国家評議会議長職を引き継ぎ、2008年から2018年まで務めた。その後、2021年に正式に引退したが、今もキューバ軍部を動かす影の実力者とされる。 カストロ前議長は1996年にキューバ亡命者団体の小型機2機を撃墜した事件を巡り、米国で殺人罪で起訴されている。",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "‘쿠바 실세’ 라울 카스트로 “단결해 모든 장애물 극복할 것”",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 17:58 KST",
+   "url": "https://biz.chosun.com/international/international_general/2027/01/01/YCZ73OE53JASBL6ZP2GIR4TYDY/",
+   "summary": "라울 카스트로(95) 전 쿠바 국가평의회 의장이 “의무와 원칙으로 단결해 우리가 앞으로 나아가고 모든 장애물을 극복할 것이라고 확신한다”고 말했다. 1일(현지 시각) 쿠바 국영 언론 등에 따르면 카스트로 전 의장은 이날 공개한 신년 성명을 통해 “더 나은 2027년이 가능하다는 믿음으로, 새해와 쿠바 혁명 승리 68주년을 맞아 모든 분들께 진심으로 축복을 전한다”며 이같이 밝혔다. 카스트로 전 의장의 이번 성명은 지난달 28일 미군이 쿠바를 공습한 지 나흘 만에 나온 첫 공개 메시지다. 그는 미국의 공습에 대해서는 직접적으로 언급하지는 않았다. 카스트로 전 의장은 형인 피델 카스트로와 함께 1959년 쿠바 공산 혁명을 이끈 인물이다. 혁명 직후 오른 국방부장관 자리를 2008년까지 지키며 약 49년을 재임했다. 이후 형이 맡던 국가 원수 격인 국가평의회 의장직을 물려 받아 2008년부터 2018년까지 지냈다. 이후 2021년 공식 은퇴했지만 여전히 쿠바 군부를 움직이는 막후 실세로 ",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "\"안세영이라는 높은 산, 조금 낮아질 수도 있다\"... 中 언론 15점제에 희망회로, 천위페이·왕즈이 반격 기대",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 17:52 KST",
+   "url": "https://www.mt.co.kr/sports/2027/01/01/2027010115440287486",
+   "summary": "한국 배드민턴 '여제' 안세영(24·삼성생명)의 압도적인 독주를 지켜봤던 중국 언론이 새로운 점수제에 기대감을 드러냈다. 중국 신민만보는 지난달 29일(한국시간) 15점제 시대 개막을 앞두고 중국 배드민턴 대표팀의 종목별 경쟁력을 분석했다. 특히 매체는 여자단식에 대해 \"한국의 정상급 선수이자 세계랭킹 1위인 안세영은 여전히 높은 산과 같은 존재다. 하지만 15점제가 이 산을 조금 낮아지게 할 수도 있다\"고 전망했다. 세계배드민턴연맹(BWF)은 지난해 4월 15점제 도입을 확정했다. 이로써 지난 20년간 이어져 온 21점제가 막을 내리고 올해부터 국제대회에 15점제가 적용된다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "급식카드 안 된 아이들에 공짜 치킨…전국서 '선결제' 쏟아지자 \"전액 기부\" [오따뉴]",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 17:49 KST",
+   "url": "https://www.mt.co.kr/society/2027/01/01/2027010116511658418",
+   "summary": "우리가 사는 세상은 아직 따뜻합니다. 살만합니다. [오따뉴 : 오늘의 따뜻한 뉴스]를 통해 그 온기와 감동을 만나보세요. 대구의 한 치킨집 부부가 아동급식카드로 결제하지 못한 아이들에게 치킨을 무료로 건넨 사연이 알려지자 전국에서 선결제 주문이 잇따랐다. 부부는 선결제로 받은 돈을 전부 기부하겠다고 밝혔다. 1일 대구시에 따르면 달성군 다사읍에서 '삼계꿀치킨 다사점'을 운영하는 허정우 대표는 지난달 18일 매장을 찾은 아이 2명이 아동급식카드로 치킨값을 결제하려다 실패하자 치킨을 무료로 내줬다. 해당 매장은 아동급식카드 가맹점으로 등록돼 있지 않았다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "새해 첫날 꽁꽁 얼어붙었다…설악산 체감 -38.5도, 서울도 -12도",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 17:42 KST",
+   "url": "https://www.mt.co.kr/society/2027/01/01/2027010117292676874",
+   "summary": "새해 첫날인 1일 전국에 강한 한파가 몰아치면서 강원 설악산의 기온이 영하 23.9도까지 떨어졌다. 강한 바람까지 불면서 설악산의 체감온도는 영하 38.5도를 기록했다. 서울도 아침 최저기온이 영하 12도까지 떨어진 가운데 중부지방 곳곳이 한낮에도 영하권에 머물렀다. 기상청에 따르면 이날 오후 3시까지 전국에서 가장 낮은 기온을 기록한 곳은 설악산으로 영하 23.9도였다. 강원 향로봉(영하 22.5도), 광덕산(영하 22.3도), 철원 임남(영하 21.7도) 등도 영하 20도 아래로 내려갔다. 강원 구룡령(영하 19.7도)과 전북 무주 설천봉(영하 19.3도), 평창 용산(영하 18.2도), 대관령(영하 17.8도) 등에서도 매서운 추위가 이어졌다....",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -234,6 +311,28 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "새해 첫날 영동고속도로서 사고 잇따라…5중 추돌에 버스 충돌까지",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 17:06 KST",
+   "url": "https://www.mt.co.kr/society/2027/01/01/2027010116563585041",
+   "summary": "새해 첫날 강원 평창군 영동고속도로에서 차량 5중 추돌사고 등 교통사고 2건이 잇따라 발생해 6명이 다쳤다. 1일 강원특별자치도소방본부에 따르면 이날 오후 2시27분쯤 평창군 진부면 영동고속도로 강릉 방향 진부1·2터널 인근에서 교통사고 2건이 발생했다는 신고가 접수됐다. 사고는 승용차 5중 추돌사고와 버스·스포츠유틸리티차량(SUV) 투싼 간 충돌사고로 파악됐다. 5중 추돌사고로 4명이 다쳤고 버스와 투싼 간 충돌사고로 투싼 탑승자 2명이 부상을 입었다. 부상자 6명은 모두 병원으로 이송됐다. 경찰은 정확한 사고 경위와 피해 규모를 조사할 예정이다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+   "source": "CNBC top news",
+   "lang": "en",
+   "section": "markets",
+   "published": "2027-01-01 17:05 KST",
+   "url": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+   "summary": "A June deal unraveled. The U.S. and Iran are at odds over sanctions and a naval blockade, and analysts differ on the prospects for a ceasefire in 2027",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "희귀질환자 '병원 순례' 끝내려면…국가희귀질환센터 법제화 논의",
    "source": "청년의사",
    "lang": "ko",
@@ -241,6 +340,61 @@
    "published": "2027-01-01 17:04 KST",
    "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3046000",
    "summary": "희귀질환 환자가 진단과 치료를 위해 여러 의료기관을 찾아다니는 부담을 줄이기 위해 국가 차원의 통합 관리체계를 구축해야 한다는 주장이 나왔다. 국가희귀질환센터를 설치해 관련 정보와 전문성을 모으고 정책을 총괄하자는 취지다.서울대병원 권용진 교수는 지난 31일 국회의원회관에서 더불어민주당 정태호 의원 등이 주최한 국가희귀질환센터 설치 관련 토론회에서 '희귀질환 관리의 쟁점과 국가희귀질환센터 법제화 방향'을 주제로 발표하며 이같이 밝혔다.권 교수는 \"희귀질환 개별 질환 단위가 아닌 다양한 질환군과 환자 상태를 고려해 관리해야 하는 영역",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "文 \"경제 성과, 당내 분란에 뭍혀\"…김민석 \"리더십 발휘하겠다\"",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 17:04 KST",
+   "url": "https://www.mt.co.kr/politics/2027/01/01/2027010116252592542",
+   "summary": "[the300] 김민석, 새해 첫날 故노무현 묘역 참배…\"사람 사는 세상 뜻 이어갈 것\" \"청년 포함한 국민과 전면적인 소통하기 위해 더 노력\" 김민석 더불어민주당 대표가 1일 새해를 맞아 문재인 전 대통령 부부를 예방했다. 문 전 대통령은 \"이재명 정부의 경제 성과가 당내 분란에 묻히고 있어서 안타깝다\"며 \"무엇보다 당내 단결이 우선이 돼야 한다\"고 당부했다. 김 대표는 \"민주당이 활발하게 움직일 수 있도록 리더십을 발휘하겠다\"고 답했다. 박성준 민주당 수석대변인은 1일 경남 양산 평산마을에서 문 전 대통령 예방을 마친 뒤 기자들과 만나, 이 같은 내용의 환담 결과를 전했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "'보검 매직컬2' 박보검, 이젠 화장까지 해준다",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 17:02 KST",
+   "url": "https://www.mt.co.kr/entertainment/2027/01/01/2027010117027270659",
+   "summary": "'보검 매직컬2' 박보검이 헤어 시술에 이어 메이크업에도 도전한다. 오는 3일 방송하는 tvN 예능 프로그램 '보검 매직컬2' 6회에서는 섬마을 출장을 마치고 통영 바다 마을 2호점으로 돌아온 박보검과 이상이가 영업을 이어간다. 이날 박보검은 처음으로 손님의 메이크업을 맡는다. 시즌1 당시 손님들에게 머리 손질뿐 아니라 메이크업도 해주고 싶다는 생각을 했던 그는 시즌2를 앞두고 이를 실현하기 위해 준비해 왔다. 박보검은 합격률이 낮기로 알려진 미용사 국가자격증을 준비하는 와중에도 틈틈이 메이크업 기술을 익혔다. 실제 자신의 메이크업을 담당하는 원장에게 직접 배우며 손님들에게 한층 다양한 서비스를 제공하고자 노력했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "\"곧 전세 만기인데 어쩌나\" 전문가 95% 상승 전망…서울시 대책은",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 17:00 KST",
+   "url": "https://www.mt.co.kr/estate/2027/01/01/2027010116214498569",
+   "summary": "전문가 10명 중 8명이 올해 서울 전월세 가격이 5% 이상 오를 것으로 전망한 가운데 서울시가 임대차 시장 안정에 정책 역량을 집중한다. 정비사업 이주 시기 조정 대상 사업장을 두 배 이상으로 늘려 특정 지역에 이주 수요가 몰리는 것을 막고 공공·민간임대주택 공급을 확대한다. 정부에는 주택 공급과 임대차 시장 안정을 위한 규제 완화도 촉구했다. 서울시는 1일 '전월세 안정 4대 대책'을 발표했다. 서울시가 학계·금융·주택시장·건설업계 등 전문가 42명으로 구성된 모니터링단을 대상으로 설문조사를 실시한 결과 응답자의 76%가 올해 서울 아파트 매매가격 상승을, 95%가 전셋값 상승을 전망했다. 전월세 가격이 5% 이상 오를 것으로 내다본 응답자는 78%에 달했다. 특히 올해는 2025년 계약갱신청구권을 사용한 약 6만5000가구의 임대차 계약이 만료될 예정이어서 임대차 시장 불안이 커질 것으로 우려했다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "에스파 윈터, 새해 첫날 생일 맞아 2억 기부…군인·환자 지원",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 16:53 KST",
+   "url": "https://www.mt.co.kr/entertainment/2027/01/01/2027010116060258374",
+   "summary": "그룹 에스파(aespa) 멤버 윈터가 새해 첫날 자신의 생일을 맞아 2억원을 기부했다. 1일 소속사 SM엔터테인먼트에 따르면 윈터는 이날 호국장학재단과 삼성서울병원 환자행복기금에 각각 1억원씩 총 2억원을 기부했다. 군인 가족인 윈터는 국가 수호와 국민 안전을 위해 헌신하는 군인들에게 존경과 감사의 뜻을 전하고 순직·부상 군인과 그 가족들을 돕기 위해 호국장학재단에 기부했다. 팬들의 사랑에 보답하기 위해 '마이'(MY·에스파 공식 팬덤명)의 이름으로 삼성서울병원 환자행복기금에도 1억원을 기부했다. 기부금은 경제적 어려움으로 치료비 부담을 겪는 환자들의 의료비 지원에 쓰일 예정이다....",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "\"월세 안 내면 나가라\"는 말에 살던 집에 불 지른 20대 여성…징역 2년",
+   "source": "머니투데이",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 16:51 KST",
+   "url": "https://www.mt.co.kr/society/2027/01/01/2027010116194861218",
+   "summary": "밀린 월세를 내라는 건물 관리인의 말에 앙심을 품고 자신이 살던 집에 불을 지른 20대 여성이 실형을 선고받았다. 1일 인천지법 형사13부(재판장 김기풍)에 따르면 현주건조물방화 혐의로 기소된 A씨(29)에게 징역 2년을 선고했다. A씨는 지난해 8월28일 오후 1시40분쯤 인천 미추홀구의 한 5층 건물에서 자신이 거주하던 집에 불을 질러 6650만원 상당의 재산 피해를 낸 혐의로 재판에 넘겨졌다. 조사 결과 A씨는 건물 관리인으로부터 밀린 월세를 내지 않으면 퇴거해야 한다는 말을 듣고 화가 나 범행을 저지른 것으로 파악됐다. A씨가 거실에서 지른 불은 매트리스와 벽면 등을 거쳐 주택 내부 30.3㎡ 전체로 번졌다....",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -256,50 +410,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "北 “탄도미사일 요격 성공” 주장… 신형 지대공미사일 생산시설 공개",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:55 KST",
-   "url": "https://biz.chosun.com/policy/politics/2027/01/01/CS52VD44UBBCVMFEDEAAARGFJU/",
-   "summary": "북한이 신형 지대공미사일 생산시설을 공개하며 탄도미사일 요격 시험에 성공했다고 주장했다. 북한이 탄도미사일 요격 성공을 주장한 것은 이번이 처음으로 보인다. 한미 연합군의 공중 공격과 미사일 타격에 대응하기 위해 방공 능력 강화에 나선 것으로 풀이된다. 조선중앙통신은 김정은 북한 국무위원장이 지난달 30일 노동당 중앙지도기관 간부들과 함께 주요 군수공장을 시찰했다고 1일 보도했다. 공장의 구체적인 위치는 공개하지 않았다. 김정은은 “지난 12월 16일 이 공장에서 개발 생산한 반항공(대공)미사일종합체는 각이한 탄도미사일에 대한 요격에 성공하였다”며 “매우 높은 명중률을 보여주었다”고 주장했다. 이어 탄도미사일 요격과 관련해 “우리는 관건적인 돌파구를 열었으며 매우 높은 첨단 군사기술력에 도달했다”고 했다. 지난달 16일은 북한이 평안북도 정주 일대에서 서해상으로 근거리 탄도미사일(CRBM)을 포함한 발사체 여러 발을 발사한 날이다. 북한은 당시 관련 보도를 내놓지 않았다가 이번 김정",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "앤더블 장하오, ‘2026 케이팝 포럼’ 퀴즈 1위..자타공인 ‘케이팝 박사’",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:54 KST",
-   "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GEYWMODDMEZWEMTGGE3DIOJTGI/",
-   "summary": "그룹 앤더블(AND2BLE)의 장하오가 지난달 31일 방송된 Mnet '2026 케이팝 포럼'에서 해박한 지식과 유쾌한 입담을 뽐내며 '케이팝 박사'다운 면모를 유감없이 드러냈다.한 해를 마무리하며 케이팝에 진심인 이들이 모여 담론을 나눈 이날 방송에서 장하오는 첫 자기소개 주자로 나서 \"2026년 5월 26일 데뷔한 앤더블 장하오다. 케이팝 박사다\"라고",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "외국인 여성 2명 둔기에 맞아 사상…용의자는 자택서 숨진 채 발견",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:53 KST",
-   "url": "https://www.mt.co.kr/society/2027/01/01/2027010115045872199",
-   "summary": "전북 익산에서 외국인 여성 2명이 둔기에 맞아 숨지거나 다쳤다. 경찰이 용의자로 특정한 외국인 남성도 숨진 채 발견됐다. 1일 뉴스1과 전북경찰청에 따르면 전날 익산시 신동의 한 주택에서 \"지인이 둔기를 휘둘러 사람이 죽었다\"는 신고가 112에 접수됐다. 현장에 출동한 경찰은 숨진 A씨(20대·인도 국적)와 머리를 크게 다친 B씨(20대·네팔 국적)를 발견했다. B씨는 인근 병원으로 옮겨져 치료받고 있으며 생명에는 지장이 없는 것으로 알려졌다. 경찰은 피해자들과 일면식이 있는 C씨(40대·우간다 국적)를 용의자로 특정했으나 C씨는 인근 자택에서 숨진 채 발견됐다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "'김부장' 주상욱의 연기대상 트로피, 차예련 학폭 의혹과 관련짓지는 말아야...[Oh!쎈 이슈]",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:52 KST",
-   "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/MJSDAOJVGI2WGNJWGQZTCODBHE/",
-   "summary": "부부는 일심동체라고 한다. 기쁨도 같이 누리고 욕도 같이 먹는다. 그렇다고 상까지 같이 심판받아야 하는지는 다른 문제다.배우 주상욱 이야기다. 그는 지난달 31일 서울 상암동 SBS 프리즘타워에서 열린 '2026 SBS 연기대상'에서 남자 베스트 캐릭터상을 받았다. 최고 시청률 23.1%(닐슨코리아 전국 기준)를 찍은 금토드라마 '김부장'의 악역 주강찬 역",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "1조 클럽 ETF, 1년새 19개 늘었다…이 펀드 담았다면 수익률 84%",
    "source": "매일경제 증권",
    "lang": "ko",
@@ -307,50 +417,6 @@
    "published": "2027-01-01 15:51 KST",
    "url": "https://www.mk.co.kr/news/stock/12247586",
    "summary": "대장ETF, 66개서 85개로 늘어나 순자산규모 20조 넘는 상품도 2종 조선·방산·中 전기차는 타이틀 반납 HANARO Fn K-반도체 수익률 1위2026년 국내 증시에서 반도체..",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "꿈에 임영웅 나온 뒤 복권 1등 당첨…\"콘서트 꼭 가고 싶어요\"",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:50 KST",
-   "url": "https://www.mt.co.kr/society/2027/01/01/2027010115421856255",
-   "summary": "가수 임영웅이 꿈에 나온 뒤 구매한 즉석복권으로 5억원에 당첨된 사연이 공개됐다. 동행복권은 지난달 29일 홈페이지 '당첨자 이야기' 게시판에 스피또1000 114회차 1등 당첨자 A씨를 인터뷰한 내용을 올렸다. 서울 송파구 잠실역 8번출구 앞 가판에서 복권을 구매했다는 A씨는 \"당첨 며칠 전 꿈에 임영웅씨가 나타나 장사가 잘되게 해주겠다며 행운을 빌어줬다\"고 밝혔다. A씨는 \"신기하게도 그날 장사가 잘돼 기분이 좋았다\"며 \"일을 마친 뒤 가족들에게 줄 연말 선물로 로또를 사고 남은 돈으로 스피또1000을 구매했다\"고 회상했다. 이후 복권을 확인한 A씨는 처음에는 5000원에 당첨된 것으로 생각했지만 실제 당첨금이 5억원이라는 사실을 알고 크게 놀랐다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "OWIS \"걱정은 조금만, 행복은 양껏\"..유쾌한 새해 덕담",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:49 KST",
-   "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/GY2DIZTGHFSTCZJQGZSWENJRMQ/",
-   "summary": "5인조 버추얼 걸그룹 OWIS가 새해 첫날부터 특별한 인사를 전한다.버추얼 걸그룹 OWIS(오위스, 세린·하루·썸머·소이·유니)는 오늘(1일)부터 오는 15일까지 서울 강남구 삼성동 K팝 광장 일대에 설치된 강남아이즈의 대형 전광판을 통해 2027년 새해 인사 영상과 데뷔 타이틀곡 'MUSEUM'(뮤지엄) 무대 영상을 송출한다.공개된 영상 속 OWIS는",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "새해 첫날 거실에서 고기 구워 먹다가…일가족 3명 병원행, 왜?",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:42 KST",
-   "url": "https://www.mt.co.kr/society/2027/01/01/2027010115174429303",
-   "summary": "새해 첫날 집 안에서 숯불에 고기를 구워 먹은 일가족 3명이 일산화탄소(CO) 중독 의심 증세로 병원에 이송됐다. 1일 소방당국에 따르면 이날 오전 3시9분쯤 강원 삼척시 하장면 중봉리의 한 주택에서 일산화탄소 중독 의심 사고가 발생했다. 출동한 소방대원들은 의식이 저하된 A씨(53)와 B양(13), C군(11) 등 일가족 3명을 원주의 한 대학병원으로 이송했다. 이들은 거실에서 숯불에 고기를 구워 먹은 뒤 방에서 잠든 것으로 파악됐다. 소방당국은 정확한 사고 경위를 조사 중이다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "장나라, ‘굿파트너’ 대상 2년 뒤 최우수상…故 김현이 이름 부르다 울컥 “잊지 않고 감사하겠다” [핫피플]",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:42 KST",
-   "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/MM2TMYZUGZQTANBQMM3DQOLGGU/",
-   "summary": "장나라가 ‘굿파트너’로 생애 첫 연기대상을 받은 지 2년 만에 후속작으로 최우수연기상을 품에 안았다. 장나라는 수상 소감을 전하던 중 세상을 떠난 스턴트 배우 고(故) 김현이의 이름을 부르며 눈시울을 붉혔다.장나라는 지난해 12월 31일 서울 마포구 상암동 SBS 프리즘타워에서 열린 ‘2026 SBS 연기대상’에서 ‘굿파트너2’로 미니시리즈 휴먼·판타지 부",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -366,39 +432,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "“시장 그만두고 전대 나올 거냐”는 장동혁에… 오세훈 “법적 제약 없어”",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:38 KST",
-   "url": "https://biz.chosun.com/policy/politics/2027/01/01/H4NX7ZRUXZF43E3X2UR6ZERYLY/",
-   "summary": "오세훈 서울시장은 1일 국민의힘 지도부 교체 요구와 관련해 “비대위도 하나의 방법일 수 있고, 임시 지도부도 방법일 수 있다”고 했다. 장동혁 대표가 조기 퇴진 요구를 일축한 가운데 내년 총선을 앞두고 당의 노선과 지도부 거취를 둘러싼 두 사람의 입장차가 뚜렷해지고 있다. 오 시장은 이날 서울 여의도 국민의힘 중앙당사에서 열린 서울시당 신년인사회에 참석한 뒤 기자들과 만나 장 대표가 자신의 전당대회 출마 가능성을 언급한 데 대해 “농반진반(농담 반 진담 반)으로 말하면 법적으로 출마하는 데 제약은 없다”고 웃으며 받아넘겼다. 그러면서도 “그런데 그런 일은 없길 바란다”며 “장 대표도 해가 바뀌었으니 넓은 마음으로 포용력을 발휘해 주는 한 해가 되길 바란다”고 했다. 앞서 장 대표는 이날 뉴데일리 유튜브 채널에 출연해 당내 퇴진 요구에 “8월까지 임기를 반드시 채우겠다”고 했다. 보수 통합과 노선 변경을 요구해 온 오 시장을 향해서는 “장동혁 얼굴로 총선을 치르지 못한다고 하는데 그럼",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "1월1일 열애설 없고 결혼 터졌다..주인공은 이관희♥유시은 \"연내 목표\" [Oh!쎈 이슈]",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:37 KST",
-   "url": "https://biz.chosun.com/entertainment/enter_general/2027/01/01/G44DEYTCGAZTAOJXGNRTEOLDG4/",
-   "summary": "2027년 새해 첫날, 매년 연예계를 달구던 '1월 1일 열애설' 대신 깜짝 결혼 발표가 화제를 모으고 있다. 프로농구 선수 이관희와 미스코리아 출신 모델 유시은이 연내 결혼설이 불거진 당일 직접 유튜브를 통해 결혼 계획을 인정하며 '솔로지옥' 1호 부부 탄생을 공식화했다.1일 오전 두 사람의 연내 결혼설이 보도된 직후, 이관희의 소속팀 서울 삼성 썬더스",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "テスラ、人型ロボット第3世代公開 自律作業能力を強化",
-   "source": "조선비즈",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:36 KST",
-   "url": "https://biz.chosun.com/jp/jp-industry/2027/01/01/XCEQLBXNEFBNFHIPVUAJBL2XZA/",
-   "summary": "テスラが人型ロボット「オプティマス第3世代」を公開した。2023年12月の第2世代公開以来、約3年ぶりに披露した新型モデルで、2台のロボットがサッカーをしたり、突発的な事態に自ら対処したりするなど、より精緻になった自律作業能力をアピールした。 テスラは31日（現地時間）、X（旧ツイッター）を通じて約2分39秒のオプティマス第3世代のデモ動画を公開した。 テスラは「動画内のすべての動作は遠隔操作なしに自律的に行われている」とし、「ロボット自体のカメラとAIを基に動いている」と説明した。 動画で最も注目を集めたのは、オプティマス2台がサッカーをする場面だ。ボールをドリブルして守備するだけでなく、シュートも試みるなど、より精緻になった動きを見せた。 突発的な事態に対処する能力も披露した。エンジニアがテーブルの上の赤いボールを床に落とすと、姿勢を変えて拾い上げたほか、鉄製の棚に置かれたレモンと水筒をかごに移す作業もこなした。工場や物流現場での活用可能性を示す場面だ。 オプティマスのエンジニア、サヒル氏は「オプティマスに期待するのは、様々な失敗から自力で立ち直る能力だ」と強調した。 テスラは20",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "[신간] 약이 듣지 않는 세계",
    "source": "청년의사",
    "lang": "ko",
@@ -406,17 +439,6 @@
    "published": "2027-01-01 15:34 KST",
    "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045957",
    "summary": "항생제가 듣지 않는 세상이 오면 제왕절개나 인공관절 치환술, 장기이식은 물론 항암치료까지 위태로워진다. 세균 감염을 치료할 수 있다는 전제 아래 가능해진 현대 의학의 성취들이기 때문이다.신간 〈약이 듣지 않는 세계〉는 항생제의 발견과 개발에 얽힌 이야기부터 내성균의 출현과 확산, 새로운 항생제 개발을 가로막는 과학적·경제적 장벽까지 짚는다.책은 인류가 항생제를 사용하기 훨씬 전부터 항생제 내성이 존재했다는 사실에 주목한다. 약 3만년 전 영구동토층에서 항생제 내성 유전자가 발견됐고 유럽 고슴도치에서 발견된 메티실린 내성 황색포도상구",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "'호키-왕빈 꽁꽁' 연승 끊겼던 대한항공, 2027년 '승점 3'으로 시작했다 [인천 현장리뷰]",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:33 KST",
-   "url": "https://www.mt.co.kr/sports/2027/01/01/2027010113411879094",
-   "summary": "꼴찌팀에 발목을 잡히며 연승이 끊겼던 인천 대한항공이 새해 벽두부터 열린 순위 경쟁전에서 대전 삼성화재를 잡아내며 2위로 도약했다. 대한항공은 1일 인천 계양체육관에서 열린 삼성화재와 2026-2027 HK흥국금융 V리그 남자부 3라운드 홈경기에서 세트스코어 3-0(25-21, 25-16, 25-23)으로 이겼다. 지난 경기에서 최하위 KB손해보험에 패하며 연승 행진을 5경기에서 마감해야 했던 대한항공은 이날 승리로 승점 3을 따내며 10승 6패, 승점 30으로 천안 현대캐피탈(승점 29)를 제치고 2위로 올라섰다. 선두 수원 한국전력(승점 32)와 격차도 크게 줄였다....",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -454,17 +476,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "산꼭대기 사찰에 '3억대' 마이바흐 포착…차주는 주지 스님?",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:19 KST",
-   "url": "https://www.mt.co.kr/world/2027/01/01/2027010114393459009",
-   "summary": "태국의 한 사찰에서 3억원이 넘는 고급 외제차가 발견돼 논란이 일었다. 지난달 26일(이하 현지 시간) 태국 더 타이거 등 현지 매체 보도에 따르면 최근 펫차분주 롬까오 지역의 해발 약 1780m 고산지대에 있는 사찰 '왓 파 푸탑벅'에서 흰색 메르세데스-벤츠 마이바흐 차량이 포착됐다. 논란은 지난달 23일 해당 사찰을 방문한 한 인플루언서가 SNS(소셜미디어)에 영상을 공개하면서 시작됐다. 영상에는 인플루언서가 고급 스테인리스 스틸 소재로 지어진 차고 안에서 흰색 마이바흐를 발견하고 놀라는 모습이 담긴 영상을 공개하면서 시작됐다. 토요타 알파드로 추정되는 밴도 함께 포착됐다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "Could you be entitled to a £100 energy payment?",
    "source": "BBC Business",
    "lang": "en",
@@ -472,17 +483,6 @@
    "published": "2027-01-01 15:18 KST",
    "url": "https://www.bbc.co.uk/news/videos/cq5y1nr00r2mo?at_medium=RSS&at_campaign=rss",
    "summary": "Up to 20 million households in England will get a £100 payment to help with their energy bills this month. From January, a typical energy bill is will rise by 26%. Therefore many people will still feel worse off despite the payment.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "'극적 잔류' 광주FC, 새해 첫날 아이데일 등 선수 13명과 결별 발표... 정작 리영직은 \"처음 들었습니다\"",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:15 KST",
-   "url": "https://www.mt.co.kr/sports/2027/01/01/2027010114374266623",
-   "summary": "극적으로 K리그1 잔류에 성공한 광주FC가 새해 첫날부터 무려 13명의 선수와 결별을 발표하며 대규모 선수단 개편에 나섰다. 광주는 1일 구단 공식 사회관계망서비스(SNS)를 통해 \"광주FC가 권성윤, 리영직, 문민서, 민상기, 박태준, 신창무, 아이데일, 안혁주, 유제호, 임승겸, 최경록, 프리드욘슨, 홍용준 선수와의 동행을 마무리한다\"고 발표했다. 이어 \"함께하는 동안 팀을 위해 보여주신 노력과 헌신에 깊이 감사드리며, 앞으로의 여정을 응원하겠다\"고 전했다. 광주는 팀을 떠나는 선수들의 사진과 함께 '굿 럭(행운을 빈다)'이라는 메시지도 남겼다....",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -553,17 +553,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "'화폐개혁' 허남준, 5만원권 불태웠다",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 15:01 KST",
-   "url": "https://www.mt.co.kr/entertainment/2027/01/01/2027010115017276497",
-   "summary": "'화폐개혁' 허남준이 거대한 유산을 둘러싼 상속 게임에 뛰어든다. SBS는 지난달 31일 열린 '2026 SBS 연기대상'에서 올해 하반기 방송 예정인 새 금토드라마 '화폐개혁'의 스페셜 티저를 처음 공개했다. '화폐개혁'은 돈 몇 푼에 인생이 무너진 남자가 천문학적인 유산을 남긴 재벌 친부의 상속 자격 검증 테스트에 뛰어드는 이야기다. 동명의 인기 카카오웹툰을 원작으로 '모범택시' 시리즈의 오상호 작가와 '조각도시'의 박신우 감독이 다시 의기투합했다. 허남준, 장근석, 박희순이 주연을 맡았다. 공개된 티저는 5만 원권 지폐가 가득 쌓인 어두운 창고에서 시작된다. 이어 검은색 슈트 차림으로 드넓은 농경지를 가로지르는 허남준의 모습과 수많은 칩이 오가는 도박장, 고층 빌딩이 즐비한 도시의 풍경이 교차한다. 서로 다른 공간을 관통하는 공통점은 돈이다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "[연합뉴스 이 시각 헤드라인] - 15:00",
    "source": "연합뉴스 경제",
    "lang": "ko",
@@ -597,17 +586,6 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "\"단호히 대응\"…중국, 美 중국차 금지법에 보복 예고",
-   "source": "머니투데이",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 14:50 KST",
-   "url": "https://www.mt.co.kr/world/2027/01/01/2027010114374494567",
-   "summary": "중국 상무부 \"적절한 시기에 대응책 발표\" 중국이 최소 2042년까지 중국산 자동차의 시장 진입을 금지하는 미국의 법안에 반발하며 1일 보복 조치를 예고했다. 이날 로이터통신에 따르면 중국 상무부 대변인은 \"중국은 도널드 트럼프 미국 대통령이 서명한 해당 법안에 단호히 반대했으며 국가 주권과 안보, 발전 이익을 확고히 수호하기 위해 단호히 대응 조치를 취할 것\"이라고 밝혔다. 이어 그는 \"적절한 시기에 조치를 발표할 것\"이라고 덧붙였다. 다만 구체적인 보복 조치의 내용이나 발표 시점은 언급하지 않았다. 앞서 트럼프 대통령은 지난해 말 '커넥티드 차량 안보 법안'(CVSA)에 서명했다. 미 상·하원을 통과한 이 법안은 미 국가안보 위협 차단과 일자리 보호를 이유로 중국산 완성차의 미국 내 수입과 판매를 금지하는 것이 골자다. 미국 완성차 업체들은 중국 경쟁사들이 상당한 시장 점유율을 확보해 미국 제조업 일자리를 위협할 수 있다며 이 법안을 지지해왔다....",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "불륜으로 떠들썩했지만 “사랑해요 젠슨” … 대만인들이 그를 감쌀 수 밖에 없는 이유",
    "source": "매일경제 증권",
    "lang": "ko",
@@ -631,9 +609,9 @@
   },
   {
    "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-   "source": "CNBC technology",
+   "source": "CNBC top news",
    "lang": "en",
-   "section": "ai",
+   "section": "markets",
    "published": "2027-01-01 14:01 KST",
    "url": "https://www.cnbc.com/2027/01/01/el-nino-shipping-costs-food-prices-2027.html",
    "summary": "The strongest El Niño since 1950 could raise shipping costs and food prices in 2027 as weather disrupts crop production and complicates freight routes.",
@@ -652,24 +630,24 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "This is the year to celebrate our humanity",
-   "source": "FT home",
-   "lang": "en",
-   "section": "macro",
-   "published": "2027-01-01 14:00 KST",
-   "url": "https://www.ft.com/content/e834d4ed-d851-4947-9afc-7841bb86be4c?syn-25a6b1a6=1",
-   "summary": "Growing demand for bespoke ‘experiences’ suggests people crave a sense of agency",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "Did we misread the youth mental health crisis?",
    "source": "FT home",
    "lang": "en",
    "section": "macro",
    "published": "2027-01-01 14:00 KST",
    "url": "https://www.ft.com/content/c5fcd454-3558-4c20-998f-03db45ed1fd8?syn-25a6b1a6=1",
-   "summary": "Shifts in norms around discussing and interpreting mental health make trends in prevalence hard to unpick",
+   "summary": "It is not clear that labelling phantom trends as spiralling problems has helped those worst affected",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Big economies set to withstand AI jobs disruption in 2027, FT poll finds",
+   "source": "FT home",
+   "lang": "en",
+   "section": "macro",
+   "published": "2027-01-01 14:00 KST",
+   "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
+   "summary": "Survey shows economists believe younger workers are vulnerable, and a pullback in AI investment poses a risk to global growth",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -692,17 +670,6 @@
    "published": "2027-01-01 14:00 KST",
    "url": "https://www.ft.com/content/b93639d7-f57a-4c93-a54e-03868903eb49?syn-25a6b1a6=1",
    "summary": "Chief executive Luca de Meo has let the cat out of the bag in bad-mouthing customers",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Major economies set to withstand AI jobs disruption in 2027, FT poll finds",
-   "source": "FT home",
-   "lang": "en",
-   "section": "macro",
-   "published": "2027-01-01 14:00 KST",
-   "url": "https://www.ft.com/content/be786d1e-2ac9-4f7f-a899-f5fbe545ae13?syn-25a6b1a6=1",
-   "summary": "Survey shows economists believe younger workers are vulnerable, and AI over-investment and cyber attacks pose risks to global growth",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -773,13 +740,13 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+   "title": "Trump says ‘nothing imminent’ on Iran",
    "source": "FT home",
    "lang": "en",
    "section": "macro",
-   "published": "2027-01-01 12:19 KST",
-   "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
-   "summary": "US president’s decision draws rebuke from Mark Carney and threatens to inflame an affordability crisis",
+   "published": "2027-01-01 11:55 KST",
+   "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+   "summary": "Oil prices rose on Thursday amid speculation that the US plans a new wave of strikes",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -850,68 +817,24 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-   "source": "NYT Business",
-   "lang": "en",
-   "section": "macro",
-   "published": "2027-01-01 10:39 KST",
-   "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
-   "summary": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+   "title": "[연합뉴스 이 시각 헤드라인] - 10:30",
+   "source": "연합뉴스 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 10:30 KST",
+   "url": "https://www.yna.co.kr/view/AKR20270101030300011",
+   "summary": "■ [르포] 영하 10도 뚫고 맞이한 붉은 양의 해…\"모든 순간이 꽃길이길\"",
    "text": "",
    "text_status": "not_fetched"
   },
   {
-   "title": "Will I get the £100 energy payment and when will I receive it?",
-   "source": "BBC Business",
-   "lang": "en",
-   "section": "macro",
-   "published": "2027-01-01 10:36 KST",
-   "url": "https://www.bbc.co.uk/news/articles/c35yn8x748e9o?at_medium=RSS&at_campaign=rss",
-   "summary": "Here is what you need to know about the payment that millions will receive from January.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Four things to consider as energy prices soar",
-   "source": "BBC Business",
-   "lang": "en",
-   "section": "macro",
-   "published": "2027-01-01 10:34 KST",
-   "url": "https://www.bbc.co.uk/news/articles/crm4rygl4m3o?at_medium=RSS&at_campaign=rss",
-   "summary": "Household energy bills are about to increase but there are ways to keep a lid on your expenditure.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Businesses must now make it easier to cancel an unwanted subscription - here's how",
-   "source": "BBC Business",
-   "lang": "en",
-   "section": "macro",
-   "published": "2027-01-01 09:15 KST",
-   "url": "https://www.bbc.co.uk/news/articles/cq62p151y2exo?at_medium=RSS&at_campaign=rss",
-   "summary": "Firms must warn customers when an renewal payment is due, giving them time to decide whether to end the contract.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "source": "MarketWatch top stories",
-   "lang": "en",
-   "section": "markets",
-   "published": "2027-01-01 08:45 KST",
-   "url": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "summary": "“It’s far easier to live off a pile of money than to wonder if you will even earn that pile.”",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "source": "MarketWatch top stories",
-   "lang": "en",
-   "section": "markets",
-   "published": "2027-01-01 08:31 KST",
-   "url": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "summary": "Other popular letters concerned the future of Social Security and a marital dispute over an $8,000 trip to Italy.",
+   "title": "[인사] 대웅그룹",
+   "source": "청년의사",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2027-01-01 08:26 KST",
+   "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3046002",
+   "summary": "대웅제약▲부사장 박은경 ▲부사장 이승하 ▲부사장(개발본부장) 임효영대웅▲부사장 서종원이상 2027년 1월 1일 자",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -923,28 +846,6 @@
    "published": "2027-01-01 08:22 KST",
    "url": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
    "summary": "The White House said Trump's latest tariff action against Canada was taken in response to Canadian actions that undermine U.S. national security.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
-   "source": "MarketWatch top stories",
-   "lang": "en",
-   "section": "markets",
-   "published": "2027-01-01 08:15 KST",
-   "url": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
-   "summary": "“He charges between 0.75% and 1% of the value of a client’s portfolio, depending on its size.”",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
-   "source": "MarketWatch top stories",
-   "lang": "en",
-   "section": "markets",
-   "published": "2027-01-01 08:07 KST",
-   "url": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
-   "summary": "Four of MarketWatch’s top 10 personal-finance stories this year were about buying, selling or owning a home. The most popular offered readers a way to see how their wealth stacks up.",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -982,6 +883,28 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "1주택자도 실거주 따라 세금·대출 갈린다… 6월엔 토허제 분수령",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 06:00 KST",
+   "url": "https://biz.chosun.com/real_estate/real_estate_general/2027/01/01/F6TCF7R24NBNFOBN5GPMF3WFQU/",
+   "summary": "올해부터 집을 한 채만 보유하고 있어도 실제로 그 집에 사느냐에 따라 세금과 대출 조건이 달라진다. 실거주 1주택자의 종합부동산세(종부세) 기본공제액은 2억원 늘어나지만, 수도권 등에 아파트를 사놓고 한 번도 거주하지 않은 채 임대한 1주택자는 전세대출을 받기 어려워진다. 정부는 부동산감독원 신설을 추진해 투기성 거래에 대한 감시도 강화한다. 주택 공급을 늘리기 위해 정비사업 규제는 일부 완화하지만 재건축초과이익환수제(재초환)를 둘러싼 갈등이 변수다. 서울 전역과 경기 12개 지역의 토지거래허가구역(토허구역) 지정 기한이 끝나는 6월이 올해 주택 시장의 분수령이 될 전망이다. ◇ 같은 1주택자라도 종부세 공제 2억원 차이 올해부터 실거주 1세대 1주택자의 종부세 기본공제액은 기존 12억원에서 14억원으로 오른다. 보유한 주택에 거주하지 않는 1주택자의 기본공제액은 12억원으로 유지된다. 단독명의 1세대 1주택자는 실거주 여부와 관계없이 공시가격이 14억원을 넘어야 종부세 부과 대상이",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "韓国住宅政策、実居住で税・融資に差 6月に規制期限",
+   "source": "조선비즈",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 06:00 KST",
+   "url": "https://biz.chosun.com/jp/jp-realestate/2027/01/01/BCJ42YEAKJDEZEB7CCZVOIHPM4/",
+   "summary": "今年から住宅を1戸だけ保有していても、実際にその家に住んでいるかどうかで税金や融資の条件が変わる。実際に居住する1住宅保有者の総合不動産税（宗合不動産税）の基礎控除額は2億ウォン増える一方、首都圏などにマンションを購入し、一度も住まずに賃貸している1住宅保有者はチョンセ（韓国特有の賃貸制度）ローンを受けにくくなる。 韓国政府は不動産監督院の新設を進め、投機的な取引の監視も強化する。住宅供給を増やすため、再開発・建て替え事業の規制を一部緩和するが、建て替え超過利益還収制度（再建築超過利益還収制度）を巡る対立が不確定要因だ。ソウル全域と京畿道の12地域で土地取引許可区域（同区域）の指定期限が切れる6月が、今年の住宅市場の分岐点になる見通しだ。 ◇ 同じ1住宅保有者でも宗合不動産税の控除に2億ウォンの差 今年から実際に居住する1世帯1住宅保有者の宗合不動産税の基礎控除額は、従来の12億ウォンから14億ウォンに引き上げられる。保有する住宅に住んでいない1住宅保有者の基礎控除額は12億ウォンに据え置かれる。 単独名義の1世帯1住宅保有者は、実際に住んでいるかどうかにかかわらず、公示価格が14億ウ",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
    "source": "MarketWatch top stories",
    "lang": "en",
@@ -989,17 +912,6 @@
    "published": "2027-01-01 05:59 KST",
    "url": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
    "summary": "Readers wanted to know about filing taxes and the issues bubbling with Medicare Advantage and Social Security",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-   "source": "MarketWatch top stories",
-   "lang": "en",
-   "section": "markets",
-   "published": "2027-01-01 05:35 KST",
-   "url": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-   "summary": "The chip maker has been weighed down by concerns over competition and a national-security scandal — but Nvidia’s recent moves could be enough to turn the tide.",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -1044,28 +956,6 @@
    "published": "2027-01-01 04:21 KST",
    "url": "https://www.cnbc.com/2026/12/31/copper-prices-trump-tariff.html",
    "summary": "Copper futures rallied after Trump imposed a 15% U.S. tariff on refined copper imports from Jan. 1. The duty rises to 30% in 2028.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "Mortgage rates stuck above 7% cap a tough year for home buyers. 2027 might not be much better.",
-   "source": "MarketWatch top stories",
-   "lang": "en",
-   "section": "markets",
-   "published": "2027-01-01 04:21 KST",
-   "url": "https://www.marketwatch.com/story/mortgage-rates-stuck-above-7-cap-a-tough-year-for-home-buyers-2027-might-not-be-much-better-a3e0258a?mod=mw_rss_topstories",
-   "summary": "2026 was supposed to be a reset for the housing market. It wasn’t.",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
-   "title": "The bond market is flashing a 5% warning for stocks and the economy ahead of 2027",
-   "source": "MarketWatch top stories",
-   "lang": "en",
-   "section": "markets",
-   "published": "2027-01-01 03:43 KST",
-   "url": "https://www.marketwatch.com/story/the-bond-market-is-flashing-a-5-warning-for-stocks-and-the-economy-ahead-of-2027-5c24b740?mod=mw_rss_topstories",
-   "summary": "“At some point, something is going to crack,” says one economist — and that’s when the bond market is going to rally.",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -1125,13 +1015,13 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-   "source": "CNBC top news",
-   "lang": "en",
-   "section": "markets",
-   "published": "2027-01-01 02:37 KST",
-   "url": "https://www.cnbc.com/2026/12/31/-us-ai-post-quantum-cryptography-upgrade-guidance.html",
-   "summary": "Following a warning from the NSA on the need for companies to upgrade their security systems, NEC Director said risks of come down of late.",
+   "title": "반도체 꺾이면 단숨에 위기…새로운 '알파' 찾아야 [초기술강국 α 알파코리아]",
+   "source": "매일경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 02:14 KST",
+   "url": "https://www.mk.co.kr/news/economy/12247216",
+   "summary": "최근 한국은행이 반도체 호황에 힘입어 올해 국내총생산(GDP)이 4.1% 성장할 것으로 내다봤다. 주요 선진국들 잠재성장률(물가 상승을 일으키지 않고 달성할 수 있는 성장률)이 하..",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -1147,23 +1037,23 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "[표] 외국환율고시표",
-   "source": "매일경제 경제",
-   "lang": "ko",
-   "section": "korea",
-   "published": "2027-01-01 02:08 KST",
-   "url": "https://www.mk.co.kr/news/economy/12247191",
-   "summary": "",
-   "text": "",
-   "text_status": "not_fetched"
-  },
-  {
    "title": "[표] 당좌거래정지",
    "source": "매일경제 경제",
    "lang": "ko",
    "section": "korea",
    "published": "2027-01-01 02:08 KST",
    "url": "https://www.mk.co.kr/news/economy/12247192",
+   "summary": "",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[표] 외국환율고시표",
+   "source": "매일경제 경제",
+   "lang": "ko",
+   "section": "korea",
+   "published": "2027-01-01 02:08 KST",
+   "url": "https://www.mk.co.kr/news/economy/12247191",
    "summary": "",
    "text": "",
    "text_status": "not_fetched"
@@ -1209,6 +1099,17 @@
    "published": "2027-01-01 01:54 KST",
    "url": "https://www.mk.co.kr/news/stock/12247140",
    "summary": "연예기획사 하이브가 백상예술대상을 주관하고 패션 잡지 엘르 한국판을 내는 중앙그룹 계열사 에이치엘엘중앙(HLL중앙) 매각 우선협상대상자로 선정됐다. 하이브는 백상예술대상을 비롯한 ..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "[2026 증시 결산] 실적주 셀트리온만 웃었다…바이오텍은 ‘반토막’",
+   "source": "히트뉴스",
+   "lang": "ko",
+   "section": "bio",
+   "published": "2027-01-01 01:33 KST",
+   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=82244",
+   "summary": "[히트뉴스=김정일 기자] 올해 제약바이오 증시는 인공지능(AI) 반도체 랠리에 밀린 소외감과 한·미 금리 인상 기조 전환에 따른 자금조달 압박이 시장을 짓누르며 유례없이 험난한 한 해를 보냈다. 연초 이후 3월 말까지 상승 흐름을 타며 기대감을 키우기도 했지만, 코스닥 바이오주들은 금리 인상 우려가 본격화된 상반기 후반부터 하락세로 돌아서며 연고점 대비 반토막 난 종목이 속출했다.올해 마지막 거래일이었던 12월 30일 폐장일에서야 코스피 제약지수가 5.59%, 코스닥 제약지수가 4.25% 급등하며 강한 반등 불씨를 지폈으나 코스닥",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -1345,6 +1246,28 @@
    "text_status": "not_fetched"
   },
   {
+   "title": "[인사] 한양증권",
+   "source": "매일경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-31 22:42 KST",
+   "url": "https://www.mk.co.kr/news/society/12246855",
+   "summary": "겸임> 부사장 △IB총괄 兼 경영기획본부장 신훈식 승진> 전무 △AI운용부문장 윤재호 △CM부문장 박성주 상무대우 △리스크관리실장 오윤수 △경영기획실장 한연주 △경영지원실장 윤재후..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "“올해 232조 넘게 팔았다”…국장 떠난 외국인, 그래도 ‘이것’은 샀네",
+   "source": "매일경제 증권",
+   "lang": "ko",
+   "section": "markets",
+   "published": "2026-12-31 22:13 KST",
+   "url": "https://www.mk.co.kr/news/stock/12246838",
+   "summary": "외국인 순매도액 85% 삼전닉스에 집중 순매수 상위 10종목, 시장 상승률 상회 “외인 귀환 조건은 기업 이익 증가율 반등”올해 외국인 투자자들이 국내 증시에서 200조원 넘게 순..",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
    "title": "Future Directions and Key Takeaways in HER2-Mutant NSCLC",
    "source": "OncLive",
    "lang": "en",
@@ -1385,6 +1308,28 @@
    "published": "2026-12-31 22:00 KST",
    "url": "https://www.onclive.com/view/drug-interactions-and-head-to-head-darolutamide-vs-enzalutamide-data",
    "summary": "Drug-drug interactions often drive androgen receptor pathway inhibitor (ARPI) selection, the panel explains.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Choosing First-Line Therapy for HER2-Mutant NSCLC",
+   "source": "OncLive",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-31 22:00 KST",
+   "url": "https://www.onclive.com/view/choosing-first-line-therapy-for-her2-mutant-nsclc",
+   "summary": "Kyle Concannon, MD, of the University of Colorado Cancer Center, explains how patient features shape his first-line choice in HER2-mutant non–small cell lung cancer (NSCLC).",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "ZIRCON Trial Results for Girentuximab PET-CT",
+   "source": "OncLive",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-31 22:00 KST",
+   "url": "https://www.onclive.com/view/zircon-trial-results-for-girentuximab-pet-ct",
+   "summary": "The pivotal ZIRCON trial evaluated zirconium-labeled girentuximab positron emission tomography with computed tomography in patients with small renal masses scheduled for partial or radical nephrectomy, with surgical pathology as the standard of truth.",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -1444,13 +1389,13 @@
    "text_status": "not_fetched"
   },
   {
-   "title": "How Copenhagen charts a path forward for clean shipping",
-   "source": "MIT Technology Review",
+   "title": "Ferrari’s Latest Testarossa: A Dream Car for the High-Octane Set",
+   "source": "NYT Business",
    "lang": "en",
-   "section": "ai",
+   "section": "macro",
    "published": "2026-12-31 19:00 KST",
-   "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
-   "summary": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of the banana-yellow electric ferry as…",
+   "url": "https://www.nytimes.com/2026/12/31/business/ferraris-testarossa-miami-vice.html",
+   "summary": "Forty years after the Testarossa made its TV debut, on “Miami Vice,” the car is back with a turbocharged reboot (just like “Miami Vice ’85” next year).",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -1462,6 +1407,17 @@
    "published": "2026-12-31 19:00 KST",
    "url": "https://pharmaphorum.com/digital/4-trends-digital-healthcare-2027",
    "summary": "4 Trends in digital healthcare for 2027 Nicole.Raleigh Thu, 31/12/2026 - 10:00",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Rally or Roller Coaster? What Could Make or Break Markets in 2027.",
+   "source": "NYT Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-31 18:31 KST",
+   "url": "https://www.nytimes.com/2026/12/29/business/dealbook/wall-street-markets-in-2027.html",
+   "summary": "Wall Street’s forecasts largely failed to anticipate the volatile market run in 2026. Here’s what strategists are saying about the year ahead.",
    "text": "",
    "text_status": "not_fetched"
   },
@@ -1506,6 +1462,50 @@
    "published": "2026-12-31 18:30 KST",
    "url": "https://www.statnews.com/2026/12/31/trust-in-science-nick-florko-examines-2027-issues/?utm_campaign=rss",
    "summary": "The year ahead will provide clues to whether efforts to restore trust in science and public health are paying off",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Household energy bills forecast to fall in spring - but by just 1%",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-31 18:21 KST",
+   "url": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+   "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Bet365 boss gets £276m payout but profits fall",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-31 17:11 KST",
+   "url": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+   "summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "source": "BBC Business",
+   "lang": "en",
+   "section": "macro",
+   "published": "2026-12-31 16:20 KST",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "text": "",
+   "text_status": "not_fetched"
+  },
+  {
+   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+   "source": "CNBC health",
+   "lang": "en",
+   "section": "bio",
+   "published": "2026-12-31 15:00 KST",
+   "url": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+   "summary": "Pharma stocks enter 2027 with lofty valuations and looming patent cliffs, as cheaper obesity drugs and promising new cancer treatments put growth to the test.",
    "text": "",
    "text_status": "not_fetched"
   },
